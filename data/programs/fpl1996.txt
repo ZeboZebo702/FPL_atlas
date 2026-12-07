@@ -1,0 +1,57 @@
+# FPL 1996
+# source: https://dblp.org/db/conf/fpl/
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-07)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (the proceedings list the papers only); keynotes and tutorials are marked @keynote / @talk.
+# Short papers, posters, PhD forum papers and demos printed in the proceedings are counted as papers.
+# Left out: 0 records with no authors.
+Portable Pipeline Synthesis for FCCMs | Markus Weinhardt {Markus Weinhardt Dblpdaxghha}
+Performance-Directed Technology-Mapping for LUT-Based FPGAs - What Role Do Decomposition and Covering Play? | Christian Legl {Christian Legl Dblpfexchgd}; Klaus Eckl {Klaus Eckl Dblpadxdagb}; Bernd Wurth {Bernd Wurth Dblpdfxbifb}
+A Framework for Developing Parameterised FPGA Libraries | Wayne Luk {Wayne Luk Dblplxwayneluk}; Shaori Guo {Shaori Guo Dblpihxfhhf}; Nabeel Shirazi {Nabeel Shirazi Dblpdgxfcfa}; N. Zhuang {N. Zhuang Dblpgcxhabh}
+FACT: Co-evaluation Environment for FPGA Architecture and CAD System | Toshiaki Miyazaki {Toshiaki Miyazaki Dblpeixdgg}; Akihiro Tsutsui {Akihiro Tsutsui Dblpfgxgjab}; Kenji Ishii {Kenji Ishii Dblpejxghhf}; Naohisa Ohta {Naohisa Ohta Dblpafxbecd}
+A Universal CLA Adder Generator for SRAM-Based FPGAs | Jörn Stohmann {Jörn Stohmann Dblphhxccdi}; Erich Barke {Erich Barke Dblpadxegce}
+An Emulation System of the WASMII: A Data Driven Computer on a Virtual Hardware | Yuichiro Shibata {Yuichiro Shibata Dblphgxjja}; Xiao-ping Ling {Xiao-ping Ling Dblpbixcijg}; Hideharu Amano {Hideharu Amano Dblpfjxbffi}
+Custom Computing Machines vs. Hardware/Software Codesign: From a globalized point of view | Reiner W. Hartenstein {Reiner W. Hartenstein Dblphxrwhartenstein}; Jürgen Becker {Jürgen Becker Dblpbxjurgenbecker}; Rainer Kress {Rainer Kress Dblpihxgdeayc}
+The Design of a Coprocessor Board Using Xilinx's XC6200 FPGA - An Experience Report | Stefan H.-M. Ludwig {Stefan H.-M. Ludwig Dblpcgxbhia}
+RACE: Reconfigurable and Adaptive Computing Environment | Doug Smith {Doug Smith Dblpegxfbii}; Dinesh Bhatia {Dinesh Bhatia Dblpadxeddd}
+Computing 2-D DFTs Using FPGAs | Chris Dick {Chris Dick Dblpdaxbchb}
+CAPpartx: Computer Aided Prototyping Partitioning for Xilinx FPGAs, a Hierarchical Partitioning Tool for Rapid Prototyping | Ulrike Ober {Ulrike Ober Dblpfgxdajg}; Hans-Jürgen Herpel {Hans-Jürgen Herpel Dblpabxcif}; Manfred Glesner {Manfred Glesner Dblpgxmanfredglesner}
+Architectural Synthesis and Efficient Circuit Implementation for Field Programmable Gate Arrays | David W. Trainor {David W. Trainor Dblpjixdide}; Roger F. Woods {Roger F. Woods Dblpwxrogerwoods}
+RaPiD - Reconfigurable Pipelined Datapath | Carl Ebeling {Carl Ebeling Dblpexcarlebeling}; Darren C. Cronquist {Darren C. Cronquist Dblpeexbggi}; Paul Franklin {Paul Franklin Dblphaxgbbb}
+Solving Satisfiability Problems on FPGAs | Takayuki Suyama {Takayuki Suyama Dblpcexdhhh}; Makoto Yokoo {Makoto Yokoo Dblpdcxcebg}; Hiroshi Sawada {Hiroshi Sawada Dblpifxebf}
+FPGA Implementation of the Block-Matching Algorithm for Motion Estimation in Image Coding | César Sanz {César Sanz Dblpbdxbfgb}; Laura de Zulueta {Laura de Zulueta Dblpdjxfhdd}; Juan M. Meneses {Juan M. Meneses Dblpccxeade}
+Parallel CRC Computation in FPGAs | Michael Braun {Michael Braun Dblpdcxbbdyc}; Jörg Friedrich {Jörg Friedrich Dblphhxgegf}; Thomas Grün {Thomas Grün Dblpddxbdfh}; Josef Lembert {Josef Lembert Dblpjfxeaab}
+Coherent Demodulation with FPGAs | Uwe Meyer-Bäse {Uwe Meyer-Bäse Dblpabxeibc}
+The Trianus System and Its Application to Custom Computing | Stephan W. Gehring {Stephan W. Gehring Dblpadxfhgi}; Stefan H.-M. Ludwig {Stefan H.-M. Ludwig Dblpcgxbhia}
+Logic Synthesis for FPGAs Using A Mixed Exclusive-/Inclusive-OR Form | Nigel Lester {Nigel Lester Dblpahxcfbh}; Jonathan Saul {Jonathan Saul Dblpgfxfajj}
+Flexible Codesign Target Architecture for Early Prototyping of CMIST Systems | Kalle Tammemäe {Kalle Tammemäe Dblphdxfbdh}; Mattias O'Nils {Mattias O'Nils Dblpfgxgbbd}; Ahmed Hemani {Ahmed Hemani Dblpecxfbdc}
+ATTEMPT-1: A Reconfigurable Multiprocessor Testbed | Keisuke Inoue {Keisuke Inoue Dblpjexchfg}; Toru Kisuki {Toru Kisuki Dblpgaxcfbg}; Michitaka Okuno {Michitaka Okuno Dblpjcxbddf}; Etsuko Shimizu {Etsuko Shimizu Dblpibxfiaj}; Takuya Terasawa {Takuya Terasawa Dblpajxedad}; Hideharu Amano {Hideharu Amano Dblpfjxbffi}
+A Slow Motion Engine for the Analysis of FPGA-Based Prototypes | Nikolaj Janzen {Nikolaj Janzen Dblpdbxfjig}; Franz J. Rammig {Franz J. Rammig Dblprxfranzjoseframmig}
+Implementing Reconfigurable Datapaths in FPGAs for Adaptive Filter Design | Alfred Hesener {Alfred Hesener Dblpgaxdbeh}
+A Fast Constant Coefficient Multiplier for the XC6200 | Tom Kean {Tom Kean Dblpdbxfabb}; Bernie New {Bernie New Dblpcgxdfa}; Robert Slous {Robert Slous Dblpcgxdijd}
+Key Issues for User Acceptance of FPGA Design Tools | Albrecht Ditzinger {Albrecht Ditzinger Dblpggxdfed}; Ralph Remme {Ralph Remme Dblpgaxgdfa}
+Reconfigurable DSP Demonstrators for the Development of Spacecraft Payload Processors | B. L. Combridge {B. L. Combridge Dblpjgxgjii}; P. S. Cornfield {P. S. Cornfield Dblpgbxejcg}; S. Naunton {S. Naunton Dblpibxbigb}
+Reconfigurable Logic Based Fibre Channel Network Card With Sub 2 Micro-Second Raw Latency | Steve Casselman {Steve Casselman Dblpdixejie}
+An Asynchronous Transfer Mode (ATM) Stream Demultiplexer and Switch | John R. Haddy {John R. Haddy Dblpehxehda}; David J. Skellern {David J. Skellern Dblpfhxefia}
+Optically Reconfigurable FPGAs: Is this a Future Trend? | Milan Vasilko {Milan Vasilko Dblpaexcief}; Djamel Ait-Boudaoud {Djamel Ait-Boudaoud Dblpggxdchc}
+CCSimP - An Instruction-level Custom-Configurable Processor for FPLDs | Zoran A. Salcic {Zoran A. Salcic Dblpjjxdccb}; R. Bruce Maunder {R. Bruce Maunder Dblphgxfeai}
+Architectural Synthesis Techniques for Dynamically Reconfigurable Logic | Milan Vasilko {Milan Vasilko Dblpaexcief}; Djamel Ait-Boudaoud {Djamel Ait-Boudaoud Dblpggxdchc}
+Fast Reconfigurable Crossbar Switching in FPGAs | Holger Eggers {Holger Eggers Dblphbxh}; Patrick Lysaght {Patrick Lysaght Dblpaaxeiad}; Hugh Dick {Hugh Dick Dblpjexcfa}; Gordon Charles McGregor {Gordon Charles McGregor Dblpbifxgdeh}
+Growable FPGA Macro Generator | Gulsun Yasar {Gulsun Yasar Dblpiaxcbih}; Julie Devins {Julie Devins Dblpifxfije}; Yelena Tsyrkina {Yelena Tsyrkina Dblpefxceej}; Gregg Stadtlander {Gregg Stadtlander Dblpdixfifg}; Eric Millham {Eric Millham Dblphexbcc}
+Architectural Strategies for Implementing an Image Processing Algorithm on XC6000 FPGA | Jean-Paul Heron {Jean-Paul Heron Dblpefxdidi}; Roger F. Woods {Roger F. Woods Dblpwxrogerwoods}
+A Virtual Hardware Operating System for the Xilinx XC6200 | Gordon J. Brebner {Gordon J. Brebner Dblpggxfhbj}
+An Experimental Programmable Environment for Prototyping Digital Circuits | Andrej Trost {Andrej Trost Dblpddxdaff}; Roman Kuznar {Roman Kuznar Dblpcgxcffa}; Andrej Zemva {Andrej Zemva Dblpgfxchac}; Baldomir Zajc {Baldomir Zajc Dblpgaxbbbh}
+Migration from Schematic-Based Designs to a VHDL Synthesis Environment | Michael Gschwind {Michael Gschwind Dblpgxmichaelgschwind}; Christian Mautner {Christian Mautner Dblpfaxbhhf}
+ASIC Design and FPGA Design: A Unified Design Methodology Applied to Different Technologies | Alessandro Balboni {Alessandro Balboni Dblpcixddhd}; Loris Valenti {Loris Valenti Dblpacxfbac}
+FIR Filtering with FPGAs Using Quadrature Sigma-Delta Modulation Encoding | Chris Dick {Chris Dick Dblpdaxbchb}; Fred Harris {Fred Harris Dblpagxecbyb}
+A New FPGA Technology Mapping Approach by Cluster Merging | Kang Yi {Kang Yi Dblpcbxgidd}; Chu Shik Jhon {Chu Shik Jhon Dblpbfxdecb}
+An EPLD Based Transient Recorder for Simulation of Video Signal Processing Devices in an VHDL Environment Close to System Level Conditions | L. Larsson {L. Larsson Dblpdaxfdce}
+Convolutional Error Decoding with FPGAs | Uwe Meyer-Bäse {Uwe Meyer-Bäse Dblpabxeibc}
+Metastability Characteristics Testing for Programmable Logic Design | Branka Medved Rogina {Branka Medved Rogina Dblpfaxejeb}; Karolj Skala {Karolj Skala Dblpcfxgjii}; Bozidar Vojnovic {Bozidar Vojnovic Dblpdbxcdga}
+Implementing Sigma Delta Modulator Prototype Designs on an FPGA | Kevin Rowley {Kevin Rowley Dblphixdgea}; Colin Lyden {Colin Lyden Dblpahxjai}
+Design of a VME Parametrized Library for FPGAs | José Luis Ruiz {José Luis Ruiz Dblpfcxffbb}; Yago Torroja {Yago Torroja Dblpefxbfd}; José Luis García {José Luis García Dblpidxdibg}
+Development of a Telephone Answering Machine in a Lab - FPGAs in Education | Guido Schumacher {Guido Schumacher Dblpjfxebgb}; Bernhard Josko {Bernhard Josko Dblpjxbernhardjosko}; Gerhard Wagner {Gerhard Wagner Dblpbgxfci}; Martin Radetzki {Martin Radetzki Dblpjexfbh}
+FPGA Design Migration: Some Remarks | Vassilliy Tchoumatchenko {Vassilliy Tchoumatchenko Dblpijxedea}; Tania Vassileva {Tania Vassileva Dblpeixdcai}; R. Ribas {R. Ribas Dblpibxggae}; Alain Guyot {Alain Guyot Dblpjgxejai}
+Concurrent Design of Hardware/Software Dedicated Systems | Sébastien Pillement {Sébastien Pillement Dblpjjxffgh}; Lionel Torres {Lionel Torres Dblpgexgjge}; Michel Robert {Michel Robert Dblpcdxgcaj}; Gaston Cambon {Gaston Cambon Dblphfxfgfe}
+The Implementation of a Field Programmable Logic Based Co-Processor for the Acceleration of Discrete Event Simulators | Abdellah Touhafi {Abdellah Touhafi Dblpcaxbfff}; Wouter Brissinck {Wouter Brissinck Dblpbixbdhe}; Erik F. Dirkx {Erik F. Dirkx Dblphaxfce}
+Computing Weight Distributions of Binary Linear Block Codes on a CCM | Markus Weinhardt {Markus Weinhardt Dblpdaxghha}

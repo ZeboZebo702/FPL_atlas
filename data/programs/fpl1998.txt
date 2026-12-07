@@ -1,0 +1,75 @@
+# FPL 1998
+# source: https://dblp.org/db/conf/fpl/
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-07)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (the proceedings list the papers only); keynotes and tutorials are marked @keynote / @talk.
+# Short papers, posters, PhD forum papers and demos printed in the proceedings are counted as papers.
+# Left out: 0 records with no authors.
+New CAD Framework Extends Simulation of Dynamically Reconfigurable Logic | David Robinson {David Robinson Dblpbhxbdij}; Gordon Charles McGregor {Gordon Charles McGregor Dblpbifxgdeh}; Patrick Lysaght {Patrick Lysaght Dblpaaxeiad}
+Pebble: A Language for Parametrised and Reconfigurable Hardware Design | Wayne Luk {Wayne Luk Dblplxwayneluk}; Steve McKeever {Steve McKeever Dblpgdxgbda}
+Integrated Development Environment for Logic Synthesis Based on Dynamically Reconfigurable FPGAs | Valery Sklyarov {Valery Sklyarov Dblpggxdbib}; Ricardo Sal Monteiro {Ricardo Sal Monteiro Dblpiaxgedd}; Nuno Lau {Nuno Lau Dblpfhxfbjj}; Andreia Melo {Andreia Melo Dblpbaxdcfd}; Arnaldo S. R. Oliveira {Arnaldo S. R. Oliveira Dblpeixbbcfg}; Konstantin Kondratjuk {Konstantin Kondratjuk Dblphcxfbah}
+Designing for Xilinx XC6200 FPGAs | Reiner W. Hartenstein {Reiner W. Hartenstein Dblphxrwhartenstein}; Michael Herz {Michael Herz Dblpbbxcie}; Frank Gilbert {Frank Gilbert Dblpffxgjec}
+Perspectives of Reconfigurable Computing in Research, Industry and Education | Jürgen Becker {Jürgen Becker Dblpbxjurgenbecker}; Andreas Kirschbaum {Andreas Kirschbaum Dblpjhxeecj}; Frank-Michael Renner {Frank-Michael Renner Dblpdgxfbgi}; Manfred Glesner {Manfred Glesner Dblpgxmanfredglesner}
+Field-Programmable Logic: Catalyst for New Computing Paradigms | Gordon J. Brebner {Gordon J. Brebner Dblpggxfhbj}
+Run-Time Management of Dynamically Recongigurable Designs | Nabeel Shirazi {Nabeel Shirazi Dblpdgxfcfa}; Wayne Luk {Wayne Luk Dblplxwayneluk}; Peter Y. K. Cheung {Peter Y. K. Cheung Dblpfexbacj}
+Acceleration of Satisfiability Algorithms by Reconfigurable Hardware | Marco Platzner {Marco Platzner Dblpgixdhci}; Giovanni De Micheli {Giovanni De Micheli Dblpdxgdemicheli}
+An Optimized Design Flow for Fast FPGA-Based Rapid Prototyping | Jörn Stohmann {Jörn Stohmann Dblphhxccdi}; Klaus Harbich {Klaus Harbich Dblpgjxgece}; Markus Olbrich {Markus Olbrich Dblpcaxbhhc}; Erich Barke {Erich Barke Dblpadxegce}
+A Knowledge-Based System for Prototyping on FPFAs | Helena Krupnova {Helena Krupnova Dblpacxgije}; Vu DucAnh Dinh {Vu DucAnh Dinh Dblpaaxejjg}; Gabriele Saucier {Gabriele Saucier Dblphaxfjab}
+JVX - A Rapid Prototyping System Based on Java and FPGAs | Robert Macketanz {Robert Macketanz Dblpcdxdcfa}; Wolfgang Karl {Wolfgang Karl Dblpfcxghbh}
+Prototyping New ILP Architectures Using FPGAs | Joy Shetler {Joy Shetler Dblpeixgjji}; Brian Hemme {Brian Hemme Dblpdcxbdhg}; Chia Yang {Chia Yang Dblpabxciff}; Christopher Hinsz {Christopher Hinsz Dblpddxggcj}
+CAD System for ASM and FSM Synthesis | Samary Baranov {Samary Baranov Dblpfixbjff}
+Fast Floorplanning for FPGAs | John Marty Emmert {John Marty Emmert Dblpjbxdecj}; Akash Randhar {Akash Randhar Dblpbdxehic}; Dinesh Bhatia {Dinesh Bhatia Dblpadxeddd}
+SRAM-Based FPGAs: A Fault Model for the Configurable Logig Modules | Michel Renovell {Michel Renovell Dblpaixgjae}; Jean-Michel Portal {Jean-Michel Portal Dblpaixeija}; Joan Figueras {Joan Figueras Dblpaexbci}; Yervant Zorian {Yervant Zorian Dblpaixdjhc}
+Reconfigurable Hardware as Shared Resource in Multipurpose Computers | Gunter Haug {Gunter Haug Dblpadxdbbh}; Wolfgang Rosenstiel {Wolfgang Rosenstiel Dblprxwrosenstiel}
+Reconfigurable Computer Array: The Bridge between High Speed Sensors and Low Speed Computing | Scott H. Robinson {Scott H. Robinson Dblpgexgbfh}; Michael P. Caffrey {Michael P. Caffrey Dblpjhxefgc}; Mark E. Dunham {Mark E. Dunham Dblpcbxggea}
+A Reconfigurable Engine for Real-Time Video Processing | Wayne Luk {Wayne Luk Dblplxwayneluk}; P. Andreou {P. Andreou Dblpahxceb}; Arran Derbyshire {Arran Derbyshire Dblpgixfchi}; Florent Dupont de Dinechin {Florent de Dinechin Dblphexbcae}; J. Rice {J. Rice Dblpdixdcb}; Nabeel Shirazi {Nabeel Shirazi Dblpdgxfcfa}; D. Siganos {D. Siganos Dblpdixcfhb}
+An FPFA Implementation of a Magnetic Bearing Controller for Mechatronic Applications | Frank-Michael Renner {Frank-Michael Renner Dblpdgxfbgi}; Jürgen Becker {Jürgen Becker Dblpbxjurgenbecker}; Manfred Glesner {Manfred Glesner Dblpgxmanfredglesner}
+Exploiting Contemporary Memory Techniques in Reconfigurable Accelerators | Reiner W. Hartenstein {Reiner W. Hartenstein Dblphxrwhartenstein}; Michael Herz {Michael Herz Dblpbbxcie}; Thomas Hoffmann {Thomas Hoffmann Dblpjdxjbff}; Ulrich Nageldinger {Ulrich Nageldinger Dblphfxbegf}
+Self Modifying Circuitry - A Platform for Tractable Virtual Circuitry | Adam Donlin {Adam Donlin Dblpjixedee}
+REACT: Reactive Environment for Runtime Reconfiguration | Dinesh Bhatia {Dinesh Bhatia Dblpadxeddd}; PariVallal Kannan {PariVallal Kannan Dblpdgxejci}; Kuldeep S. Simha {Kuldeep S. Simha Dblphixgbbg}; Karthikeya M. Gajjala Purna {Karthikeya M. Gajjala Purna Dblpicxecje}
+Evaluation of the XC6200-series Architecture for Cryptographic Applications | Stephen Charlwood {Stephen Charlwood Dblpaaxgjeb}; Philip James-Roxby {Philip James-Roxby Dblpdcxgbeb}
+An FPFA Based Object Recognition Machine | Ali Zakerolhosseini {Ali Zakerolhosseini Dblpifxebdb}; Peter Lee {Peter Lee Dblplxpeterleec}; Ed Horne {Ed Horne Dblpbbxfdeh}
+PCI-SCI Protocol Translations: Applying Microprogramming Concepts to FPGAs | Georg Acher {Georg Acher Dblpdbxcfah}; Wolfgang Karl {Wolfgang Karl Dblpfcxghbh}; Markus Leberecht {Markus Leberecht Dblpfdxcfcd}
+Instruction-Level Parallelism for Reconfigurable Computing | Timothy J. Callahan {Timothy J. Callahan Dblpfcxgadg}; John Wawrzynek {John Wawrzynek Dblpwxjohnwawrzynek}
+A Hardwar/Software Co-design Environment for Reconfigurable Logic Systems | Gordon Charles McGregor {Gordon Charles McGregor Dblpbifxgdeh}; David Robinson {David Robinson Dblpbhxbdij}; Patrick Lysaght {Patrick Lysaght Dblpaaxeiad}
+Mapping Loops onto Reconfigurable Architectures | Kiran Bondalapati {Kiran Bondalapati Dblpejxedgc}; Viktor K. Prasanna {Viktor K. Prasanna Dblppxviktorkprasanna}
+Speed Optimization of the ALR Circuit Using an FPGA with Embedded RAM: A Design Experience | Sameh W. Asaad {Sameh W. Asaad Dblpccxdbgi}; Kevin W. Warren {Kevin W. Warren Dblpcaxfgeh}
+High-Level Synthesis for Dynamically Reconfigurable Hardware/Software Systems | Rainer Kress {Rainer Kress Dblpihxgdeayc}; Andreas Pyttel {Andreas Pyttel Dblpcdxeegf}
+Dynamic Specialisation of XC6200 FPGAs by Parial Evaluation | Nicholas McKay {Nicholas McKay Dblpfgxgifc}; Satnam Singh {Satnam Singh Dblpdbxdfd}
+WebScope: A Circuit Debug Tool | Steve Guccione {Steve Guccione Dblpgxstevenaguccione}
+Computing Goldbach Partitions Using Pseudo-random Bit Generator Operators on a FPFA Systolic Array | Dominique Lavenier {Dominique Lavenier Dblphjxbedf}; Yannick Saouter {Yannick Saouter Dblpghxfigh}
+Solving Boolean Satisfiability with Dynamic Hardware Configurations | Peixin Zhong {Peixin Zhong Dblpzxpeixinzhong}; Margaret Martonosi {Margaret Martonosi Dblpmxmargaretmartonosi}; Pranav Ashar {Pranav Ashar Dblpbixciag}; Sharad Malik {Sharad Malik Dblphjxgjde}
+Modular Exponent Realization on FPGAs | Juri Põldre {Juri Põldre Dblpigxbbbi}; Kalle Tammemäe {Kalle Tammemäe Dblphdxfbdh}; Marek Mandre {Marek Mandre Dblpajxghhj}
+Cost Effective 2×2 Inner Product Processors | Béla Fehér {Béla Fehér Dblpihxgafg}; Gábor Szedö {Gábor Szedö Dblpejxfjcd}
+A Field-Programmable Gate-Array System for Evolutionary Computation | Tsutomu Maruyama {Tsutomu Maruyama Dblpjbxegbg}; Terunobu Funatsu {Terunobu Funatsu Dblpiexfdif}; Tsutomu Hoshino {Tsutomu Hoshino Dblpedxgjgd}
+A Transmutable Telecom System | Toshiaki Miyazaki {Toshiaki Miyazaki Dblpeixdgg}; Kazuhiro Shirakawa {Kazuhiro Shirakawa Dblpebxcebf}; Masaru Katayama {Masaru Katayama Dblpfgxgejb}; Takahiro Murooka {Takahiro Murooka Dblpjgxbdbc}; Atsushi Takahara {Atsushi Takahara Dblpahxddac}
+A Survey of Reconfigurable Computing Architectures | Bozidar Radunovic {Bozidar Radunovic Dblpbgxcied}; Veljko M. Milutinovic {Veljko M. Milutinovic Dblphhxbad}
+A Novel Field Programmable Gat Array Architecture for High Speed Arithmetic Processing | N. L. Miller {N. L. Miller Dblpahxcbeh}; Steven F. Quigley {Steven F. Quigley Dblpjaxcjid}
+Accelerating DTP with Reconfigurable Computing Engines | Donald MacVicar {Donald MacVicar Dblpcjxegba}; Satnam Singh {Satnam Singh Dblpdbxdfd}
+Hardware Mapping of a Parallel Algorithm for Matrix-Vector Multiplication Overlapping Communications and Computations | Carmen N. Ojeda-Guerra {Carmen N. Ojeda-Guerra Dblpiaxcife}; Roberto Esper-Chaín {Roberto Esper-Chaín Dblpiaxbahj}; M. Estupiñán {M. Estupiñán Dblpbbxdfgh}; Elsa M. Macías {Elsa M. Macías Dblpmxelsammacias}; Álvaro Suárez Sarmiento {Álvaro Suárez Sarmiento Dblpsxalvarosuarezsarmiento}
+An Interactive Datasheet for the Xilinx XC6200 | Gordon J. Brebner {Gordon J. Brebner Dblpggxfhbj}
+Fast Adaptive Image Processing in FPGAs Using Stack Filters | Neil Woolfries {Neil Woolfries Dblpicxgfca}; Patrick Lysaght {Patrick Lysaght Dblpaaxeiad}; Stephen Marshall {Stephen Marshall Dblpjexbhhi}; Gordon Charles McGregor {Gordon Charles McGregor Dblpbifxgdeh}; David Robinson {David Robinson Dblpbhxbdij}
+Increasing Microprocessor Performance with Tightly-Coupled Reconfigurable Logic Arrays | Sergej Sawitzki {Sergei Sawitzki Dblphixche}; Achim Gratz {Achim Gratz Dblpajxdjgj}; Rainer G. Spallek {Rainer G. Spallek Dblpgexghdf}
+A High-Performance Computing Module for a Low Earth Orbit Satellite Using Reconfigurable Logic | Neil W. Bergmann {Neil W. Bergmann Dblpagxfeac}; Peter R. Sutton {Peter R. Sutton Dblpbbxgafd}
+Maestro-Link: A High Performance Interconnect for PC Cluster | Shinichi Yamagiwa {Shinichi Yamagiwa Dblpjexbfce}; Masaaki Ono {Masaaki Ono Dblpbdxehfg}; Takeshi Yamazaki {Takeshi Yamazaki Dblpdixcdda}; Pusit Kulkasem {Pusit Kulkasem Dblpidxebbe}; Masayuki Hirota {Masayuki Hirota Dblpggxfddf}; Koichi Wada {Koichi Wada Dblpfexdhbcyc}
+A Hardware Implementation of Constraint Satisfaction Problem Based on New Reconfigurable LSI Architecture | Tsunemichi Shiozawa {Tsunemichi Shiozawa Dblpgfxfbh}; Kiyoshi Oguri {Kiyoshi Oguri Dblpcbxggcd}; Kouichi Nagami {Kouichi Nagami Dblpfbxejeh}; Hideyuki Ito {Hideyuki Ito Dblpcgxdaba}; Ryusuke Konishi {Ryusuke Konishi Dblpbexfb}; Norbert Imlig {Norbert Imlig Dblphixjeb}
+A Hardwar Operating System for Dynamic Reconfiguration of FPGAs | Pedro Merino {Pedro Merino Dblpjfxbiif}; Juan Carlos López {Juan Carlos López Dblplxjuancarloslopez}; Margarida F. Jacome {Margarida F. Jacome Dblphfxbbdh}
+High Speed Low Level Image Processing on FPGAs Using Distributed Arithmetic | Elena Cerro-Prada {Elena Cerro-Prada Dblpeixbchi}; Philip James-Roxby {Philip James-Roxby Dblpdcxgbeb}
+A Flexible Implementation of High-Performance FIR Filters on Xilinx FPGAs | Tien-Toan Do {Tien-Toan Do Dblpjaxbjgi}; Holger Kropp {Holger Kropp Dblpcfxfgie}; Carsten Reuter {Carsten Reuter Dblpdhxciie}; Peter Pirsch {Peter Pirsch Dblppxpeterpirsch}
+Implementing Processor Arrays on FPGAs | István Vassányi {István Vassányi Dblpjixdgbj}
+Reconfigurable Hardware - A Study in Codesign | Samuel Holmström {Samuel Holmström Dblpedxebbb}; Kaisa Sere {Kaisa Sere Dblpsxkaisasere}
+Statechart-Based HW/SW-Codesign of a Multi-FPGA-Board and a Microprocessor | Claude Ackad {Claude Ackad Dblpbixeef}
+Simulation of ATM Switches Using Dynamically Reconfigurable FPGAs | Abdellah Touhafi {Abdellah Touhafi Dblpcaxbfff}; Wouter Brissinck {Wouter Brissinck Dblpbixbdhe}; Erik F. Dirkx {Erik F. Dirkx Dblphaxfce}
+Fast Prototyping Using System Emulators | Tero Rissa {Tero Rissa Dblpfexegj}; Tommi Mäkeläinen {Tommi Mäkeläinen Dblpdixcbdd}; Jarkko Niittylahti {Jarkko Niittylahti Dblpcgxgecd}; Jouni Siirtola {Jouni Siirtola Dblpafxedaa}
+Space-efficient Mapping of 2D-DCT onto Dynamically Configurable Coarse-Grained Architectures | Andreas Dandalis {Andreas Dandalis Dblphjxfijg}; Viktor K. Prasanna {Viktor K. Prasanna Dblppxviktorkprasanna}
+XILINX4000 Architecture-Driven Synthesis for Speed | Igor Lemberski {Igor Lemberski Dblpaixgfab}; M. Ratniece {M. Ratniece Dblpiexcife}
+The PLD-Implementation of Boolean Function Characterized by Minimum Delay | Valeri Tomachev {Valeri Tomachev Dblphfxfhig}
+Reconfigurable PCI-Bus Interface (RPCI) | A. Abo Shosha {A. Abo Shosha Dblpjaxgdbf}; P. Reinhart {P. Reinhart Dblpdjxgjea}; F. Rongen {F. Rongen Dblpigxbaae}
+Programmabel Prototyping System for Image Processing | Andrej Trost {Andrej Trost Dblpddxdaff}; Andrej Zemva {Andrej Zemva Dblpgfxchac}; Baldomir Zajc {Baldomir Zajc Dblpgaxbbbh}
+A Co-simulation Concept for an Efficient Analysis of Complex Logic Designs | J. Fischer {J. Fischer Dblpfixfcjc}; C. Müller {C. Müller Dblpjfxgifi}; H. Kurz {H. Kurz Dblpibxfji}
+Programming and Implementation of Reconfigurable Routers | Andreas C. Döring {Andreas C. Döring Dblpgcxgagc}; Wolfgang Obelöer {Wolfgang Obelöer Dblpiaxeigj}; Gunther Lustig {Gunther Lustig Dblpdcxdjgb}
+Virtual Instruments Based on Reconfigurable Logic | María José Moure {María José Moure Dblpchxcghc}; María Dolores Valdés {María Dolores Valdés Dblpigxgae}; Enrique Mandado {Enrique Mandado Dblpejxbich}
+The >S<puter: Introducing a Novel Concept for Dispatching Instructions Using Reconfigurable Hardware | Christian Siemers {Christian Siemers Dblpbfxdbbh}; Dietmar P. F. Möller {Dietmar P. F. Möller Dblpbjxeaid}
+A 6200 Model and Editor Based on Object Technology | Loïc Lagadec {Loïc Lagadec Dblpchxbehe}; Bernard Pottier {Bernard Pottier Dblpgixghb}
+Interfacing Hardware and Software | Michael Eisenring {Michael Eisenring Dblpfbxgfff}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}
+Generating Layouts for Self-implementing Modules | James Hwang {James Hwang Dblpdexdfjb}; Cameron Patterson {Cameron Patterson Dblpgdxcaei}; S. Mohan {S. Mohan Dblpbhxdjfa}; Eric Dellinger {Eric Dellinger Dblpigxdbgc}; Sujoy Mitra {Sujoy Mitra Dblpjixbifc}; Ralph Wittig {Ralph Wittig Dblpfhxejbe}

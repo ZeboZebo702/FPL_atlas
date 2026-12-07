@@ -1,0 +1,26 @@
+# Settings of this atlas. The tools and the web page are the same in every conference atlas;
+# only this file and the data differ. See CONFERENCE-ATLAS.md for the shared format.
+id: fpl                        # short id, lower case; ids of papers start with it ("fpl2025:004")
+short: FPL
+name: International Conference on Field-Programmable Logic and Applications
+edition_word: conference       # "workshop" or "symposium" or "conference"
+repo: https://github.com/ZeboZebo702/FPL_atlas
+site: https://zebozebo702.github.io/FPL_atlas/
+intro: >-
+  Every circle is a person who wrote at least one paper at FPL (the International Conference on
+  Field-Programmable Logic and Applications), the oldest conference on FPGAs and reconfigurable
+  computing, held every year since 1991, almost always in Europe.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  Circles that touch nothing are authors who wrote alone at FPL.
+  The papers and their authors come from dblp, the computer science bibliography, which gives every
+  author an id of their own, so two people with the same name stay two circles.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the papers of FPL 1991 and FPL 1993 (Oxford; printed books only), and sessions and
+  session chairs. FPL 2026 comes from the Crossref record of its proceedings (it is not in dblp yet).
+  Short papers, posters, PhD forum papers and demos printed in the proceedings are counted as papers.
+talks_note: >-
+  The keynotes and tutorials that dblp lists are shown with a label and counted apart from the papers;
+  turn them off with the box “talks, panels and session chairs”. Session chairs will come later.

@@ -1,0 +1,30 @@
+# FPL 1992
+# source: https://dblp.org/db/conf/fpga/fpga1992.html (dblp files FPL 1992 under conf/fpga/1992)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-07)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (the proceedings list the papers only); keynotes and tutorials are marked @keynote / @talk.
+# Short papers, posters, PhD forum papers and demos printed in the proceedings are counted as papers.
+# Left out: 0 records with no authors.
+Overview of Complex Array-Based PLDs | Günter Biehl {Günter Biehl Dblpbexecai}
+Technologies and Utilization fo Field Programmable Gate Arrays | Jouni Isoaho {Jouni Isoaho Dblpjcxgic}; Arto Nummela {Arto Nummela Dblpghxdaaa}; Hannu Tenhunen {Hannu Tenhunen Dblpgixffff}
+Some Considerations on Field-Programmable Gate Arrays and Their Impact on System Design | Alberto L. Sangiovanni-Vincentelli {Alberto L. Sangiovanni-Vincentelli Dblpsxalsangiovanniv}
+SRAM-Based FPLs Ease System Verification | Bradly K. Fawcett {Bradly K. Fawcett Dblpjcxbffh}
+MONTAGNE: An FPL for Synchronous and Asynchronous Circuits | Scott Hauck {Scott Hauck Dblphxscotthauck}; Gaetano Borriello {Gaetano Borriello Dblpbxgborriello}; Steven M. Burns {Steven M. Burns Dblpfaxhhe}; Carl Ebeling {Carl Ebeling Dblpexcarlebeling}
+ORCA: A New Architecture for High-Performance FPLs | Dwight D. Hill {Dwight D. Hill Dblpbfxhdf}; Barry K. Britton {Barry K. Britton Dblpfdxeeda}; William Oswald {William Oswald Dblpbcxfcbc}; Nam Sung Woo {Nam Sung Woo Dblpefxdffh}; Satwant Singh {Satwant Singh Dblpgfxeacg}; Che-Tsung Chen {Che-Tsung Chen Dblpdgxgiaj}; Bob Krambeck {Bob Krambeck Dblphaxdaif}
+Patching Method for Lookup-Table Type FPLs | Masahiro Fujita {Masahiro Fujita Dblpfgxbhgi}; Yuji Kukimoto {Yuji Kukimoto Dblpbhxebjd}
+Automatic One-Hot Re-Encoding for FPLs | Dave Allen {Dave Allen Dblpgbxfgff}
+Minimization of Permuted Reed-Muller Trees for Cellular Logic | Li-Fei Wu {Li-Fei Wu Dblpjfxbidf}; Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}
+Self-Organizing Kohonen Maps for FPL Placement | David C. Blight {David C. Blight Dblpffxbdhe}; Robert D. McLeod {Robert D. McLeod Dblpihxdiii}
+High Level Synthesis in an FPL-Based Computer Aided Prototyping Environment | Peter Poechmueller {Peter Poechmueller Dblpiexddcj}; Hans-Jürgen Herpel {Hans-Jürgen Herpel Dblpabxcif}; Manfred Glesner {Manfred Glesner Dblpgxmanfredglesner}; Fang Longsen {Fang Longsen Dblpajxbiaa}
+New Application of FPLs to Programmable Digital Communication Cirucits | Naohisa Ohta {Naohisa Ohta Dblpafxbecd}; Kazuhisa Yamada {Kazuhisa Yamada Dblphfxgcca}; Akihiro Tsutsui {Akihiro Tsutsui Dblpfgxgjab}; Hiroshi Nakada {Hiroshi Nakada Dblpfhxgdda}
+FPL Based Logic Synthesis of Squarers Using VHDL | Georg J. Kempa {Georg J. Kempa Dblpifxfdih}; Peter Jung {Peter Jung Dblpgdxgbbj}
+Optimized Fuzzy Controller Architecture for Field Programmable Gate Arrays | Hartmut Surmann {Hartmut Surmann Dblpihxhaaf}; Ansgar Ungering {Ansgar Ungering Dblpajxffgg}; Karl Goser {Karl Goser Dblpdaxghia}
+A Real-Time Kernel - Rapid Prototyping with VHDL and FPLs | Lennart Lindh {Lennart Lindh Dblpijxgcha}; Klaus D. Müller-Glaser {Klaus D. Müller-Glaser Dblpmxklausdmullerglaser}; Hans Rauch {Hans Rauch Dblpjbxgecc}; Frank Stanischewski {Frank Stanischewski Dblpaaxdjgf}
+JAPROC - An 8 bit Micro Controller Design and Its Test Environment | Herbert Grünbacher {Herbert Grünbacher Dblpbbxbcde}; Alexander Jaud {Alexander Jaud Dblpddxfhbj}
+Chameleon: A Workstation of a Different Colour | Beat Heeb {Beat Heeb Dblpeaxcbjb}; Cuno Pfister {Cuno Pfister Dblpdexgbhh}
+A Highly Parallel FPL-Based Machine and Its Formal Verification | Paul Shaw {Paul Shaw Dblpegxggdh}; George J. Milne {George J. Milne Dblpiaxeeaj}
+FPL Based Self-Test with Deterministic Test Patterns | Arno Kunzmann {Arno Kunzmann Dblpjdxbghb}
+FPGA Implementation of Systolic Sequence Alignment | Dzung T. Hoang {Dzung T. Hoang Dblpdcxdcej}; Daniel P. Lopresti {Daniel P. Lopresti Dblplxdanielplopresti}
+Using FPLs to Prototoype a Self-Timed Computer | Erik Brunvand {Erik Brunvand Dblpjfxchih}
+Using FPLs to Implement a Reconfigurable Highly Parallel Computer | Arne Linde {Arne Linde Dblphcxdeca}; Tomas Nordström {Tomas Nordström Dblpcexcej}; Mikael Taveniku {Mikael Taveniku Dblpgexehj}
+Novel High Performance Machine Paradigms and Fast- Turnaround ASIC Design Methods | Andreas Ast {Andreas Ast Dblpbfxcaic}; Reiner W. Hartenstein {Reiner W. Hartenstein Dblphxrwhartenstein}; Rainer Kress {Rainer Kress Dblpihxgdeayc}; Helmut Reinig {Helmut Reinig Dblpiaxddc}; Karin Schmidt {Karin Schmidt Dblpibxfedc}

@@ -1,0 +1,52 @@
+# All FPL conferences (International Conference on Field-Programmable Logic and Applications), held
+# every year at the end of August or in early September since 1991, almost always in Europe
+# (FPL 1991 = 1st, FPL 2025 = 35th, FPL 2026 = 36th). Until 2000 it was called a workshop.
+#
+# n        number of the conference
+# year     year it took place
+# dates    dates of the conference
+# place    city and country
+# web      where dates and place were read: the dblp record of the proceedings
+#          (https://dblp.org/db/conf/fpl/, for 1992 https://dblp.org/db/conf/fpga/fpga1992.html) for 1992-2025,
+#          the Crossref record of the proceedings (https://api.crossref.org/works/10.23919/fplcps00026.2026) for 2026.
+#          FPL 1991 and FPL 1993 were held in Oxford; their papers were printed by Abingdon EE&CS Books
+#          ("FPGAs", 1991, and "More FPGAs", 1994) and are in no open database, so they are not in the atlas yet.
+# program  the file in data/programs/ with its papers ("" = not added yet)
+# checked  true when dates and place were read on the proceedings' record or the conference's own pages
+
+- {n: 1, year: 1991, dates: "", place: "Oxford, UK", web: "", program: "", checked: false}
+- {n: 2, year: 1992, dates: "August 31 - September 2, 1992", place: "Vienna, Austria", web: "https://dblp.org/db/conf/fpga/fpga1992.html", program: "fpl1992.txt", checked: true}
+- {n: 3, year: 1993, dates: "", place: "Oxford, UK", web: "", program: "", checked: false}
+- {n: 4, year: 1994, dates: "September 7-9, 1994", place: "Prague, Czech Republic", web: "https://dblp.org/db/conf/fpl/fpl1994.html", program: "fpl1994.txt", checked: true}
+- {n: 5, year: 1995, dates: "August 29 - September 1, 1995", place: "Oxford, UK", web: "https://dblp.org/db/conf/fpl/fpl1995.html", program: "fpl1995.txt", checked: true}
+- {n: 6, year: 1996, dates: "September 23-25, 1996", place: "Darmstadt, Germany", web: "https://dblp.org/db/conf/fpl/fpl1996.html", program: "fpl1996.txt", checked: true}
+- {n: 7, year: 1997, dates: "September 1-3, 1997", place: "London, UK", web: "https://dblp.org/db/conf/fpl/fpl1997.html", program: "fpl1997.txt", checked: true}
+- {n: 8, year: 1998, dates: "August 31 - September 3, 1998", place: "Tallinn, Estonia", web: "https://dblp.org/db/conf/fpl/fpl1998.html", program: "fpl1998.txt", checked: true}
+- {n: 9, year: 1999, dates: "August 30 - September 1, 1999", place: "Glasgow, UK", web: "https://dblp.org/db/conf/fpl/fpl1999.html", program: "fpl1999.txt", checked: true}
+- {n: 10, year: 2000, dates: "August 27-30, 2000", place: "Villach, Austria", web: "https://dblp.org/db/conf/fpl/fpl2000.html", program: "fpl2000.txt", checked: true}
+- {n: 11, year: 2001, dates: "August 27-29, 2001", place: "Belfast, Northern Ireland, UK", web: "https://dblp.org/db/conf/fpl/fpl2001.html", program: "fpl2001.txt", checked: true}
+- {n: 12, year: 2002, dates: "September 2-4, 2002", place: "Montpellier, France", web: "https://dblp.org/db/conf/fpl/fpl2002.html", program: "fpl2002.txt", checked: true}
+- {n: 13, year: 2003, dates: "September 1-3, 2003", place: "Lisbon, Portugal", web: "https://dblp.org/db/conf/fpl/fpl2003.html", program: "fpl2003.txt", checked: true}
+- {n: 14, year: 2004, dates: "August 30 - September 1, 2004", place: "Leuven, Belgium", web: "https://dblp.org/db/conf/fpl/fpl2004.html", program: "fpl2004.txt", checked: true}
+- {n: 15, year: 2005, dates: "August 24-26, 2005", place: "Tampere, Finland", web: "https://dblp.org/db/conf/fpl/fpl2005.html", program: "fpl2005.txt", checked: true}
+- {n: 16, year: 2006, dates: "August 28-30, 2006", place: "Madrid, Spain", web: "https://dblp.org/db/conf/fpl/fpl2006.html", program: "fpl2006.txt", checked: true}
+- {n: 17, year: 2007, dates: "August 27-29, 2007", place: "Amsterdam, The Netherlands", web: "https://dblp.org/db/conf/fpl/fpl2007.html", program: "fpl2007.txt", checked: true}
+- {n: 18, year: 2008, dates: "September 8-10, 2008", place: "Heidelberg, Germany", web: "https://dblp.org/db/conf/fpl/fpl2008.html", program: "fpl2008.txt", checked: true}
+- {n: 19, year: 2009, dates: "August 31 - September 2, 2009", place: "Prague, Czech Republic", web: "https://dblp.org/db/conf/fpl/fpl2009.html", program: "fpl2009.txt", checked: true}
+- {n: 20, year: 2010, dates: "August 31 - September 2, 2010", place: "Milano, Italy", web: "https://dblp.org/db/conf/fpl/fpl2010.html", program: "fpl2010.txt", checked: true}
+- {n: 21, year: 2011, dates: "September 5-7, 2011", place: "Chania, Crete, Greece", web: "https://dblp.org/db/conf/fpl/fpl2011.html", program: "fpl2011.txt", checked: true}
+- {n: 22, year: 2012, dates: "August 29-31, 2012", place: "Oslo, Norway", web: "https://dblp.org/db/conf/fpl/fpl2012.html", program: "fpl2012.txt", checked: true}
+- {n: 23, year: 2013, dates: "September 2-4, 2013", place: "Porto, Portugal", web: "https://dblp.org/db/conf/fpl/fpl2013.html", program: "fpl2013.txt", checked: true}
+- {n: 24, year: 2014, dates: "September 2-4, 2014", place: "Munich, Germany", web: "https://dblp.org/db/conf/fpl/fpl2014.html", program: "fpl2014.txt", checked: true}
+- {n: 25, year: 2015, dates: "September 2-4, 2015", place: "London, UK", web: "https://dblp.org/db/conf/fpl/fpl2015.html", program: "fpl2015.txt", checked: true}
+- {n: 26, year: 2016, dates: "August 29 - September 2, 2016", place: "Lausanne, Switzerland", web: "https://dblp.org/db/conf/fpl/fpl2016.html", program: "fpl2016.txt", checked: true}
+- {n: 27, year: 2017, dates: "September 4-8, 2017", place: "Ghent, Belgium", web: "https://dblp.org/db/conf/fpl/fpl2017.html", program: "fpl2017.txt", checked: true}
+- {n: 28, year: 2018, dates: "August 27-31, 2018", place: "Dublin, Ireland", web: "https://dblp.org/db/conf/fpl/fpl2018.html", program: "fpl2018.txt", checked: true}
+- {n: 29, year: 2019, dates: "September 8-12, 2019", place: "Barcelona, Spain", web: "https://dblp.org/db/conf/fpl/fpl2019.html", program: "fpl2019.txt", checked: true}
+- {n: 30, year: 2020, dates: "August 31 - September 4, 2020", place: "Gothenburg, Sweden", web: "https://dblp.org/db/conf/fpl/fpl2020.html", program: "fpl2020.txt", checked: true}
+- {n: 31, year: 2021, dates: "August 30 - September 3, 2021", place: "Dresden, Germany", web: "https://dblp.org/db/conf/fpl/fpl2021.html", program: "fpl2021.txt", checked: true}
+- {n: 32, year: 2022, dates: "August 29 - September 2, 2022", place: "Belfast, UK", web: "https://dblp.org/db/conf/fpl/fpl2022.html", program: "fpl2022.txt", checked: true}
+- {n: 33, year: 2023, dates: "September 4-8, 2023", place: "Gothenburg, Sweden", web: "https://dblp.org/db/conf/fpl/fpl2023.html", program: "fpl2023.txt", checked: true}
+- {n: 34, year: 2024, dates: "September 2-6, 2024", place: "Torino, Italy", web: "https://dblp.org/db/conf/fpl/fpl2024.html", program: "fpl2024.txt", checked: true}
+- {n: 35, year: 2025, dates: "September 1-5, 2025", place: "Leiden, The Netherlands", web: "https://dblp.org/db/conf/fpl/fpl2025.html", program: "fpl2025.txt", checked: true}
+- {n: 36, year: 2026, dates: "September 7-11, 2026", place: "Ghent, Belgium", web: "https://api.crossref.org/works/10.23919/fplcps00026.2026", program: "fpl2026.txt", checked: true}

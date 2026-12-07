@@ -1,0 +1,53 @@
+# FPL 1995
+# source: https://dblp.org/db/conf/fpl/
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-07)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (the proceedings list the papers only); keynotes and tutorials are marked @keynote / @talk.
+# Short papers, posters, PhD forum papers and demos printed in the proceedings are counted as papers.
+# Left out: 0 records with no authors.
+The Design of a New FPGA Architecture | Tony Stansfield {Tony Stansfield Dblpjexehbd}; Ian Page {Ian Page Dblpefxgiah}
+Migration of a Dual Granularity Globally Interconnected PLD Architecture to a 0.5 µm TLM Process | John Turner {John Turner Dblpafxccic}; Richard Cliff {Richard Cliff Dblpdfxdchc}; W. Leong {W. Leong Dblpejxbbfj}; Cameron McClintock {Cameron McClintock Dblpccxbbjg}; Ninh Ngo {Ninh Ngo Dblphaxcchc}; Khai Nguyen {Khai Nguyen Dblpbcaxedai}; Chiakang Sung {Chiakang Sung Dblphexbaej}; Bonnie Wang {Bonnie Wang Dblpcaexhbij}; J. Watson {J. Watson Dblpgdxfaha}
+Self-Timed FPGA Systems | Rob Payne {Rob Payne Dblpgjxbhgf}
+XC6200 FastmapTM Processor Interface | Steven Churcher {Steven Churcher Dblpadxcjj}; Tom Kean {Tom Kean Dblpdbxfabb}; Bill Wilkie {Bill Wilkie Dblpadxcjbb}
+The Teramac Configurable Computer Engine | Greg Snider {Greg Snider Dblpefxdajc}; Philip Kuekes {Philip Kuekes Dblpehxjhi}; W. Bruce Culbertson {W. Bruce Culbertson Dblpgdxbcdb}; Richard J. Carter {Richard J. Carter Dblpacxbbgg}; Arnold S. Berger {Arnold S. Berger Dblpjaxecjf}; Rick Amerson {Rick Amerson Dblpagxdeej}
+Telecommunication-Oriented FPGA and Dedicated CAD System | Toshiaki Miyazaki {Toshiaki Miyazaki Dblpeixdgg}; Kazuhisa Yamada {Kazuhisa Yamada Dblphfxgcca}; Akihiro Tsutsui {Akihiro Tsutsui Dblpfgxgjab}; Hiroshi Nakada {Hiroshi Nakada Dblpfhxgdda}; Naohisa Ohta {Naohisa Ohta Dblpafxbecd}
+A Configurable Logic Processor for Machine Vision | Paul A. Dunn {Paul A. Dunn Dblphhxgebg}
+Extending DSP-Boards with FPGA-Based Structures of Interconnection | Peter Schulz {Peter Schulz Dblpbjxejbg}
+High-Speed Region Detection and Labeling Using an FPGA Based Custom Computing Platform | Ramana V. Rachakonda {Ramana V. Rachakonda Dblpifxdiif}; Peter M. Athanas {Peter Athanas Dblpaxpeterathanas}; A. Lynn Abbott {A. Lynn Abbott Dblpehxgaec}
+Using FPGAs as Control Support in MIMD Executions | Christophe Beaumont {Christophe Beaumont Dblpaexbdfd}
+Customised Hardware Based on the REDOC III Algorithm for High-Performance Date Ciphering | Fabio G. Guerrero {Fabio G. Guerrero Dblpgcxgbic}; James M. Noras {James M. Noras Dblpbaxhdd}
+Using Reconfigurable Hardware to Speed up Product Development and Performance | Adrian Lawrence {Adrian Lawrence Dblpjhxbhfe}; Andrew Kay {Andrew Kay Dblpdjxfhae}; Wayne Luk {Wayne Luk Dblplxwayneluk}; Toshio Nomura {Toshio Nomura Dblpedxedic}; Ian Page {Ian Page Dblpefxgiah}
+Creation of Hardware Objects in a Reconfigurable Computer | Steve Casselman {Steve Casselman Dblpdixejie}; Michael Thornburg {Michael Thornburg Dblpcjxcfed}; John Schewel {John Schewel Dblpchxefdb}
+Rapid Hardware Prototyping of Digital Signal Processing Systems Using FPGAs | Laurence E. Turner {Laurence E. Turner Dblphixdhec}; Peter J. W. Graumann {Peter J. W. Graumann Dblpchxcbdi}
+Delay Minimal Mapping of RTL Structures onto LUT Based FPGAs | A. R. Naseer {A. R. Naseer Dblpacxgfef}; M. Balakrishnan {M. Balakrishnan Dblpcexeich}; Anshul Kumar {Anshul Kumar Dblpajxfbag}
+Some Notes on Power Management on FPGA-Based Systems | Eduardo I. Boemo {Eduardo I. Boemo Dblphcxefd}; Guillermo González de Rivera {Guillermo González de Rivera Dblpiixeabd}; Sergio López-Buedo {Sergio López-Buedo Dblpbdxehec}; Juan M. Meneses {Juan M. Meneses Dblpccxeade}
+An Automatic Technique for Realising User Interaction Processing in PLD Based Systems | Keith R. Dimond {Keith R. Dimond Dblpabxghgd}
+The Proper Use of Hierarchy in HDL-Based High Density FPGA Design | Carol A. Fields {Carol A. Fields Dblpcfxbj}
+Compiling Regular Arrays onto FPGAs | William P. Marnane {William P. Marnane Dblpmxwpliammarname}; C. N. Jordan {C. N. Jordan Dblpagxhbj}; F. J. O'Reilly {F. J. O'Reilly Dblpaixgehc}
+Compiling Ruby into FPGAs | Shaori Guo {Shaori Guo Dblpihxfhhf}; Wayne Luk {Wayne Luk Dblplxwayneluk}
+The CSYN Verilog Compiler and Other Tools | David J. Greaves {David J. Greaves Dblpcgxeggj}
+A VHDL Design Methodology for FPGAs | Michael Gschwind {Michael Gschwind Dblpgxmichaelgschwind}; Valentina Salapura {Valentina Salapura Dblpafxdehi}
+VHDL-Based Rapid Hardware Prototyping Using FPGA Technology | Maziar Khosravipour {Maziar Khosravipour Dblpjcxejjb}; Herbert Grünbacher {Herbert Grünbacher Dblpbbxbcde}
+Integer Programming for Partitioning in Software Oriented Codesign | Markus Weinhardt {Markus Weinhardt Dblpdaxghha}
+Test Standard Serves Dual Role as On-Board Programming Solution | Kristin Ahrens {Kristin Ahrens Dblpagxdfih}
+Advanced Method for Industry Related Education with an FPGA Design Self-Learning Kit | U. Zahm {U. Zahm Dblpidxfha}; Thomas Hollstein {Thomas Hollstein Dblpcgxdcbh}; Hans-Jürgen Herpel {Hans-Jürgen Herpel Dblpabxcif}; Norbert Wehn {Norbert Wehn Dblpeixgjia}; Manfred Glesner {Manfred Glesner Dblpgxmanfredglesner}
+FPGA Implementation of a Rational Adder | Tudor Jebelean {Tudor Jebelean Dblpdbxebcc}
+FPLD Implementation of Computation over Finite Fields GF(2m) with Applications to Error Control Coding | André Klindworth {André Klindworth Dblphcxffae}
+Implementation of Fast Fourier Transforms and Discrete Cosine Transforms in FPGAs | Gopal Panneerselvam {Gopal Panneerselvam Dblpddgxbgcg}; Peter J. W. Graumann {Peter J. W. Graumann Dblpchxcbdi}; Laurence E. Turner {Laurence E. Turner Dblphixdhec}
+Implementation of a 2-D Fast Fourier Transform on an FPGA-Based Custom Computing Machine | Nabeel Shirazi {Nabeel Shirazi Dblpdgxfcfa}; Peter M. Athanas {Peter Athanas Dblpaxpeterathanas}; A. Lynn Abbott {A. Lynn Abbott Dblpehxgaec}
+An Assessment of the Suitability of FPGA-Based Systems for Use in Digital Signal Processing | Russell J. Petersen {Russell J. Petersen Dblpcfxgiha}; Brad L. Hutchings {Brad L. Hutchings Dblphxbradlhutchings}
+An FPGA Prototype for a Multiplierless FIR Filter Built Using the Logarithmic Number System | Peter Lee {Peter Lee Dblplxpeterleeb}
+BIT-Serial FIR Filters with CSD Coefficients for FPGAs | Laurence E. Turner {Laurence E. Turner Dblphixdhec}; Peter J. W. Graumann {Peter J. W. Graumann Dblpchxcbdi}; S. G. Gibb {S. G. Gibb Dblpcaxchcb}
+A Self-Validating Temperature Sensor Implemented in FPGAs | M. Atia {M. Atia Dblphgxedgb}; J. Bowles {J. Bowles Dblphdxggaf}; David W. Clarke {David W. Clarke Dblphcxedjh}; M. P. Henry {M. P. Henry Dblpcjxcbjh}; Ian Page {Ian Page Dblpefxgiah}; J. Randall {J. Randall Dblphbxdgga}; Janice C.-Y. Yang {Janice C.-Y. Yang Dblpbgfxgbba}
+Developing Interface Libraries for Reconfigurable Data Acquisition Boards | Alan S. Wenban {Alan S. Wenban Dblpbdxcdjj}; Geoffrey Brown {Geoffrey Brown Dblpabxeif}; John O'Leary {John O'Leary Dblpjfxefhe}
+Prototype Generation of Application-Specific Embedded Controllers for Microsystems | Hans-Jürgen Herpel {Hans-Jürgen Herpel Dblpabxcif}; Ulrike Ober {Ulrike Ober Dblpfgxdajg}; Manfred Glesner {Manfred Glesner Dblpgxmanfredglesner}
+A Hardware Genetic Algorithm for the Travelling Salesman Problem on SPLASH 2 | Paul S. Graham {Paul S. Graham Dblpegxbjcb}; Brent E. Nelson {Brent E. Nelson Dblpjaxceee}
+Modular Architecture for Real-Time Astronomical Image Processing with FPGAs | Massimiliano Corba {Massimiliano Corba Dblpgcxcfbe}; Zoran Ninkov {Zoran Ninkov Dblpgaxfaja}
+A Programmable I/O System for Real-Time AC Drive Control Applications | D. R. Woodward {D. R. Woodward Dblpbgxehc}; Ian Page {Ian Page Dblpefxgiah}; D. C. Levy {D. C. Levy Dblpabxcdhg}; R. G. Harley {R. G. Harley Dblpjcxcief}
+Reconfigurable Logic for Fault-Tolerance | Rajani Cuddapah {Rajani Cuddapah Dblpfbxgaeg}; Massimiliano Corba {Massimiliano Corba Dblpgcxcfbe}
+Supercomputing with Reconfigurable Architectures | Steve Guccione {Steve Guccione Dblpgxstevenaguccione}; Mario J. Gonzalez {Mario J. Gonzalez Dblpifxgfjf}
+Automatic Synthesis of Parallel Programs Targeted to Dynamically Reconfigurable Logic Arrays | Maya B. Gokhale {Maya B. Gokhale Dblphfxchd}; Aaron Marks {Aaron Marks Dblpffxbigi}
+Prototyping Environment for Dynamically Reconfigurable Logic | Patrick Lysaght {Patrick Lysaght Dblpaaxeiad}; Hugh Dick {Hugh Dick Dblpjexcfa}; Gordon Charles McGregor {Gordon Charles McGregor Dblpbifxgdeh}; David McConnell {David McConnell Dblphgxegje}; Jon Stockwood {Jon Stockwood Dblpghxibe}
+Implementation Approaches for Reconfigurable Logic Applications | Brad L. Hutchings {Brad L. Hutchings Dblphxbradlhutchings}; Michael J. Wirthlin {Michael J. Wirthlin Dblpfcxich}
+Use of Reconfigurability in Variable-Length Code Detection at Video Rates | Gordon J. Brebner {Gordon J. Brebner Dblpggxfhbj}; John Gray {John Gray Dblpjcxbjae}
+Classification and Performance of Reconfigurable Architectures | Steve Guccione {Steve Guccione Dblpgxstevenaguccione}; Mario J. Gonzalez {Mario J. Gonzalez Dblpifxgfjf}
