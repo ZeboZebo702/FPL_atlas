@@ -2,68 +2,95 @@
 # source: https://dblp.org/db/conf/fpl/
 #   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-07)
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
-# GAP: no sessions or session chairs (the proceedings list the papers only); keynotes and tutorials are marked @keynote / @talk.
-# Short papers, posters, PhD forum papers and demos printed in the proceedings are counted as papers.
 # Left out: 0 records with no authors.
-Technology Trends and Adaptive Computing | Michael J. Flynn {Michael J. Flynn Dblpfxmichaeljflynn}; Albert A. Liddicoat {Albert A. Liddicoat Dblpcgxbfhh}
+# programme: https://web.archive.org/web/2003/http://www.fpl.uni-kl.de/fpl/fpl2001/Monday.html (read 2026-12-08)
+#   sessions, chairs, keynotes, panels, posters, PhD forum and demos added by tools/add_programme.py; 74 papers of the proceedings placed in their sessions, 3 items only in the programme, 0 papers of the proceedings not named in the programme (kept at the top)
+#   Technical programme of FPL 2001 (Belfast) on the conference site: one page per day plus the posters page; the Current Research Forum and tutorials are not listed with titles.
+@session Plenary session 1 | Roger Woods {Roger F. Woods Dblpwxrogerwoods}; Gordon Brebner {Gordon J. Brebner Dblpggxfhbj}
+@keynote Technology Trends and Adaptive Computing | Michael J. Flynn {Michael J. Flynn Dblpfxmichaeljflynn}; Albert A. Liddicoat {Albert A. Liddicoat Dblpcgxbfhh}
+@session Session 1: Architecture Frameworks | Tom Kean {Tom Kean Dblpdbxfabb}
 Prototyping Framework for Reconfigurable Processors | Sergej Sawitzki {Sergei Sawitzki Dblphixche}; Steffen Köhler {Steffen Köhler Dblpbcxcfhi}; Rainer G. Spallek {Rainer G. Spallek Dblpgexghdf}
 An Emulator for Exploring RaPiD Configurable Computing Architectures | Chris Fisher {Chris Fisher Dblpicxeabb}; Kevin Rennie {Kevin Rennie Dblphixdccf}; Guanbin Xing {Guanbin Xing Dblpbfxedcg}; Stefan G. Berg {Stefan G. Berg Dblpdfxcgfb}; Kevin Bolding {Kevin Bolding Dblpiaxgjd}; John H. Naegle {John H. Naegle Dblpfgxddbd}; Daniel Parshall {Daniel Parshall Dblpeixffhg}; Dmitriy Portnov {Dmitriy Portnov Dblpgixeigh}; Adnan Sulejmanpasic {Adnan Sulejmanpasic Dblpgjxddac}; Carl Ebeling {Carl Ebeling Dblpexcarlebeling}
+@session Session 2: Place and route 1 | Andreas Koch
 A New Placement Method for Direct Mapping into LUT-Based FPGAs | Joerg Abke {Joerg Abke Dblpaexhige}; Erich Barke {Erich Barke Dblpadxegce}
 fGREP - Fast Generic Routing Demand Estimation for Placed FPGA Circuits | PariVallal Kannan {PariVallal Kannan Dblpdgxejci}; Shankar Balachandran {Shankar Balachandran Dblpeaxfdgg}; Dinesh Bhatia {Dinesh Bhatia Dblpadxeddd}
+@session Session 3: Architecture | Reiner Hartenstein {Reiner W. Hartenstein Dblphxrwhartenstein}
 Macrocell Architectures for Product Term Embedded Memory Arrays | Ernie Lin {Ernie Lin Dblpeaxbdgc}; Steven J. E. Wilton {Steven J. E. Wilton Dblpwxstevenjewilton}
 Gigahertz Reconfigurable Computing Using SiGe HBT BiCMOS FPGAs | Bryan S. Goda {Bryan S. Goda Dblphdxbafa}; Russell P. Kraft {Russell P. Kraft Dblpbbxea}; Steven R. Carlough {Steven R. Carlough Dblpcgxeeg}; Thomas W. Krawczyk Jr. {Thomas W. Krawczyk Jr. Dblphdxdeah}; John F. McDonald {John F. McDonald Dblphhxebheyb}
 Memory Synthesis for FPGA-Based Reconfigurable Computers | Amit Kasat {Amit Kasat Dblpjgxfjhh}; Iyad Ouaiss {Iyad Ouaiss Dblpbixbiee}; Ranga Vemuri {Ranga Vemuri Dblpibxcjea}
+@session Session 4: DSP 1 | Peter Cheung {Peter Y. K. Cheung Dblpfexbacj}
 Implementing a Hidden Markov Model Speech Recognition System in Programmable Logic | Stephen J. Melnikoff {Stephen J. Melnikoff Dblpjfxebgf}; Steven F. Quigley {Steven F. Quigley Dblpjaxcjid}; Martin J. Russell {Martin J. Russell Dblpcixgdj}
 Implementation of (Normalised) RLS Lattice on Virtex | Felix Albu {Felix Albu Dblpaaxgedh}; Jiri Kadlec {Jiri Kadlec Dblpadxbagf}; Christopher I. Softley {Christopher I. Softley Dblpfhxcfef}; Rudolf Matousek {Rudolf Matousek Dblpfcxddbg}; Antonin Hermanek {Antonin Hermanek Dblpijxefhi}; Nick Coleman {Nick Coleman Dblpcaxeiab}; Anthony D. Fagan {Anthony D. Fagan Dblpgexfffd}
 Accelerating Matrix Product on Reconfigurable Hardware for Signal Processing | Abbes Amira {Abbes Amira Dblpaxabbesamira}; Ahmed Bouridane {Ahmed Bouridane Dblpeixfbfd}; Peter Milligan {Peter Milligan Dblpcfxede}
+@session Session 5: Synthesis | Iyad Ouaiss {Iyad Ouaiss Dblpbixbiee}
 Static Profile-Driven Compilation for FPGAs | Srihari Cadambi {Srihari Cadambi Dblpjjxghbj}; Seth Copen Goldstein {Seth Copen Goldstein Dblpgxscgoldstein}
 Synthesizing RTL Hardware from Java Byte Codes | Michael J. Wirthlin {Michael J. Wirthlin Dblpfcxich}; Brad L. Hutchings {Brad L. Hutchings Dblphxbradlhutchings}; Carl D. Worth {Carl D. Worth Dblpcgxcbfb}
 PuMA++: From Behavioral Specification to Multi-FPGA-Prototype | Klaus Harbich {Klaus Harbich Dblpgjxgece}; Erich Barke {Erich Barke Dblpadxegce}
+@session Session 6: Encryption | Kjell Torkelsson {Kjell Torkelsson Dblpaixhbf}
 Secure Configuration of Field Programmable Gate Arrays | Tom Kean {Tom Kean Dblpdbxfabb}
 Single-Chip FPGA Implementation of the Advanced Encryption Standard Algorithm | Máire McLoone {Máire O'Neill Dblpmxmairemcloone}; John V. McCanny {John V. McCanny Dblpcdxfib}
 JBitsTM Implementations of the Advanced Encryption Standard (Rijndael) | Scott McMillan {Scott McMillan Dblpaexdbih}; Cameron Patterson {Cameron Patterson Dblpgdxcaei}
+@session Session 7: Runtime reconfiguration 1 | Satnam Singh {Satnam Singh Dblpdbxdfd}
 Task-Parallel Programming of Reconfigurable Systems | Markus Weinhardt {Markus Weinhardt Dblpdaxghha}; Wayne Luk {Wayne Luk Dblplxwayneluk}
 Chip-Based Reconfigurable Task Management | Gordon J. Brebner {Gordon J. Brebner Dblpggxfhbj}; Oliver Diessel {Oliver Diessel Dblpbcxdhhj}
 Configuration Caching and Swapping | Suraj Sudhir {Suraj Sudhir Dblpigxdcaf}; Suman Nath {Suman Nath Dblpifxgcjd}; Seth Copen Goldstein {Seth Copen Goldstein Dblpgxscgoldstein}
+@talk Ashby Building, Stranmillis Rd., Belfast, BT9 5AH | N. Ireland
+@session Session 8: Graphics and vision | John Schewel {John Schewel Dblpchxefdb}
 Multiple Stereo Matching Using an Extended Architecture | Miguel Arias-Estrada {Miguel Arias-Estrada Dblpbdxbffh}; Juan M. Xicoténcatl Pérez {Juan M. Xicoténcatl Pérez Dblpdcixiijg}
 Implementation of a NURBS to Bézier Conversor with Constant Latency | Paula N. Mallón {Paula N. Mallón Dblpbgxjfi}; Montserrat Bóo {Montserrat Bóo Dblphjxdjdh}; Javier D. Bruguera {Javier D. Bruguera Dblpijxiag}
 Reconfigurable Frame-Grabber for Real-Time Automated Visual Inspection (RT-AVI) Systems | Sergio A. Cuenca {Sergio A. Cuenca Dblpgexdfdi}; Francisco Ibarra {Francisco Ibarra Dblpbfxgddi}; Rafael Álvarez {Rafael Álvarez Dblpgfxhade}
-Processing Models for the Next Generation Network [Abstract] | Jeff Lawrence {Jeff Lawrence Dblpggxejgc}
+@session Plenary session 2 | 
+@keynote Processing Models for the Next Generation Network [Abstract] | Jeff Lawrence {Jeff Lawrence Dblpggxejgc}
+@session Session 9: Place and route 2 | Dinesh Bhatia {Dinesh Bhatia Dblpadxeddd}
 Tightly Integrated Placement and Routing for FPGAs | PariVallal Kannan {PariVallal Kannan Dblpdgxejci}; Dinesh Bhatia {Dinesh Bhatia Dblpadxeddd}
 Gambit: A Tool for the Simultaneous Placement and Detailed Routing of Gate-Arrays | John Karro {John Karro Dblpigxbhcc}; James P. Cohoon {James P. Cohoon Dblpghxeaci}
+@session Session 10: Networking | Wayne Luk {Wayne Luk Dblplxwayneluk}
 Reconfigurable Router Modules Using Network Protocol Wrappers | Florian Braun {Florian Braun Dblpihxcbj}; John W. Lockwood {John W. Lockwood Dblpdbxbhbe}; Marcel Waldvogel {Marcel Waldvogel Dblpwxmarcelwaldvogel}
 Development of a Design Framework for Platform-Independent Networked Reconfiguration of Software and Hardware | Yajun Ha {Yajun Ha Dblpcjxdiie}; Bingfeng Mei {Bingfeng Mei Dblphixdjda}; Patrick Schaumont {Patrick Schaumont Dblpdjxbcgj}; Serge Vernalde {Serge Vernalde Dblpcdxcebf}; Rudy Lauwereins {Rudy Lauwereins Dblpffxfhgg}; Hugo De Man {Hugo De Man Dblpaexcdhh}
+@session Session 11: Processor Interaction | Patrick Lysaght {Patrick Lysaght Dblpaaxeiad}
 The MOLEN rho-mu-Coded Processor | Stamatis Vassiliadis {Stamatis Vassiliadis Dblpvxsvassiliadis}; Stephan Wong {Stephan Wong Dblpbcxebec}; Sorin Cotofana {Sorin Cotofana Dblpcxsorincotofana}
 Run-Time Optimized Reconfiguration Using Instruction Forecasting | Marios Iliopoulos {Marios Iliopoulos Dblphdxcdij}; Theodore Antonakopoulos {Theodore Antonakopoulos Dblpbaxcae}
 CRISP: A Template for Reconfigurable Instruction Set Processors | Pieter Op de Beeck {Pieter Op de Beeck Dblpifxchjd}; Francisco Barat {Francisco Barat Dblphdxjdf}; Murali Jayapala {Murali Jayapala Dblpgjxe}; Rudy Lauwereins {Rudy Lauwereins Dblpffxfhgg}
+@session Session 12: Applications | Carl Ebeling {Carl Ebeling Dblpexcarlebeling}
 Evaluation of an FPGA Implementation of the Discrete Element Method | Benjamin Carrión Schäfer {Benjamin Carrión Schäfer Dblpjcxdajb}; Steven F. Quigley {Steven F. Quigley Dblpjaxcjid}; Andrew H. C. Chan {Andrew H. C. Chan Dblpdjxced}
 Run-Time Performance Optimization of an FPGA-Based Deduction Engine for SAT Solvers | Andreas Dandalis {Andreas Dandalis Dblphjxfijg}; Viktor K. Prasanna {Viktor K. Prasanna Dblppxviktorkprasanna}; Bharani Thiruvengadam {Bharani Thiruvengadam Dblpgdxccf}
 A Reconfigurable Embedded Input Device for Kinetically Challenged Persons | Apostolos Dollas {Apostolos Dollas Dblphcxfeaj}; Kyprianos Papademetriou {Kyprianos Papademetriou Dblppxkpapademetriou}; Nikolaos Aslanides {Nikolaos Aslanides Dblphdxbee}; Tom Kean {Tom Kean Dblpdbxfabb}
+@session Session 13: Methodology 1 | Manfred Glesner {Manfred Glesner Dblpgxmanfredglesner}
 Bubble Partitioning for LUT-Based Sequential Circuits | Frank Wolz {Frank Wolz Dblpeaxbehg}; Reiner Kolla {Reiner Kolla Dblpebxebbi}
 Rapid Construction of Partial Configuration Datastreams from High-Level Constructs Using JBits | Satnam Singh {Satnam Singh Dblpdbxdfd}; Philip James-Roxby {Philip James-Roxby Dblpdcxgbeb}
 Placing, Routing, and Editing Virtual FPGAs | Loïc Lagadec {Loïc Lagadec Dblpchxbehe}; Dominique Lavenier {Dominique Lavenier Dblphjxbedf}; Erwan Fabiani {Erwan Fabiani Dblpfhxgfai}; Bernard Pottier {Bernard Pottier Dblpgixghb}
+@session Session 14: DSP 2 | Yoshiaki Hagiwara {Yoshiaki Hagiwara Dblpcabxicfg}
 Virtex Implementation of Pipelined Adaptive LMS Predictor in Electronic Support Measures Receiver | Lok-Kee Ting {Lok-Kee Ting Dblphexeifh}; Roger F. Woods {Roger F. Woods Dblpwxrogerwoods}; Colin Cowan {Colin Cowan Dblpcxcolincowan}
 A Music Synthesizer on FPGA | Takashi Saito {Takashi Saito Dblpdhxbjag}; Tsutomu Maruyama {Tsutomu Maruyama Dblpjbxegbg}; Tsutomu Hoshino {Tsutomu Hoshino Dblpedxgjgd}; Saburo Hirano {Saburo Hirano Dblpddxiaf}
 Motivation from a Full-Rate Specific Design to a DSP Core Approach for GSM Vocoders | Shervin Sheidaei {Shervin Sheidaei Dblpbjxggcj}; Hamid Noori {Hamid Noori Dblphixeabi}; Ahmad Akbari {Ahmad Akbari Dblpdgxjdgh}; Hossein Pedram {Hossein Pedram Dblpibxgea}
+@session Session 15: Loops and Systolic | Gordon Brebner {Gordon J. Brebner Dblpggxfhbj}
 Loop Tiling for Reconfigurable Accelerators | Steven Derrien {Steven Derrien Dblpcixdihf}; Sanjay V. Rajopadhye {Sanjay V. Rajopadhye Dblprxsanjayvrajopadhye}
 The Systolic Ring: A Dynamically Reconfigurable Architecture for Embedded Systems | Gilles Sassatelli {Gilles Sassatelli Dblpiixfabe}; Lionel Torres {Lionel Torres Dblpgexgjge}; Jérôme Galy {Jérôme Galy Dblpdhxbifh}; Gaston Cambon {Gaston Cambon Dblphfxfgfe}; Camille Diou {Camille Diou Dblpcdxecfc}
 A n-Bit Reconfigurable Scalar Quantiser | Oswaldo Cadenas {Oswaldo Cadenas Dblpbcaxjfah}; Graham M. Megson {Graham M. Megson Dblpmxgrahammmegson}
+@talk Ashby Building, Stranmillis Rd., Belfast, BT9 5AH | N. Ireland
+@session Session 16: Image Processing | Roger Woods {Roger F. Woods Dblpwxrogerwoods}
 Real Time Morphological Image Contrast Enhancement in Virtex FPGA | Jerzy Kasperek {Jerzy Kasperek Dblpgdxfefj}
 Demonstrating Real-Time JPEG Image Compression-Decompression Using Standard Component IP Cores on a Programmable Logic Based Platform for DSP and Image Processing | Albert Simpson {Albert Simpson Dblpabxcbeh}; Jill K. Hunter {Jill K. Hunter Dblpbehxdbcg}; Moira Wylie {Moira Wylie Dblpgjxdcha}; Yi Hu {Yi Hu Dblphhxbche}; David Mann {David Mann Dblpbbxbahi}
 Design and Implementation of an Accelerated Gabor Filter Bank Using Parallel Hardware | Nikolaus Voß {Nikolaus Voß Dblpfixdbdd}; Bärbel Mertsching {Bärbel Mertsching Dblpihxfaji}
-The Evolution of Programmable Logic: Past, Present, and Future Predictions [Abstract] | Bill Carter {Bill Carter Dblpcexggii}
+@session Plenary session 3 | 
+@keynote The Evolution of Programmable Logic: Past, Present, and Future Predictions [Abstract] | Bill Carter {Bill Carter Dblpcexggii}
+@session Session 17: Runtime Reconfiguration 2 | Michael Wirthlin {Michael J. Wirthlin Dblpfcxich}
 Dynamically Reconfigurable Cores | John MacBeth {John MacBeth Dblpeixdjji}; Patrick Lysaght {Patrick Lysaght Dblpaaxeiad}
 Reconfigurable Breakpoints for Co-debug | Tim Price {Tim Price Dblpfexeegg}; Cameron Patterson {Cameron Patterson Dblpgdxcaei}
+@session Session 18: Faults | Michel Renovell {Michel Renovell Dblpaixgjae}
 Using Design-Level Scan to Improve FPGA Design Observability and Controllability for Functional Verification | Timothy Wheeler {Timothy Wheeler Dblpegxbgfc}; Paul S. Graham {Paul S. Graham Dblpegxbjcb}; Brent E. Nelson {Brent E. Nelson Dblpjaxceee}; Brad L. Hutchings {Brad L. Hutchings Dblphxbradlhutchings}
 FPGA-Based Fault Injection Techniques for Fast Evaluation of Fault Tolerance in VLSI Circuits | Pierluigi Civera {Pierluigi Civera Dblpjgxfafg}; Luca Macchiarulo {Luca Macchiarulo Dblpafxfiac}; Maurizio Rebaudengo {Maurizio Rebaudengo Dblpdfxdcgc}; Matteo Sonza Reorda {Matteo Sonza Reorda Dblprxmatteosonzareorda}; Massimo Violante {Massimo Violante Dblpefxdijb}
+@session Session 19: Methodology 2 | Stephen Smith
 A Generic Library for Adaptive Computing Environments | Tilman Neumann {Tilman Neumann Dblpjjxdhjh}; Andreas Koch {Andreas Koch Dblpiexbjei}
 Generative Development System for FPGA Processors with Active Components | Stephan Rühl {Stephan Rühl Dblphdxgdb}; Peter Dillinger {Peter Dillinger Dblpddxecgj}; Stefan Hezel {Stefan Hezel Dblpgdxcejd}; Reinhard Männer {Reinhard Männer Dblpmxrmanner}
 Compilation Increasing the Scheduling Scope for Multi-memory-FPGA-Based Custom Computing Machines | João M. P. Cardoso {João M. P. Cardoso Dblpgbxeccc}; Horácio C. Neto {Horácio C. Neto Dblpbixgbdf}
 System Level Tools for DSP in FPGAs | James Hwang {James Hwang Dblpdexdfjb}; Brent Milne {Brent Milne Dblpjgxceic}; Nabeel Shirazi {Nabeel Shirazi Dblpdgxfcfa}; Jeffrey D. Stroomer {Jeffrey D. Stroomer Dblpejxdcij}
+@session Session 20: Arithmetic | Sakir Sezer {Sakir Sezer Dblpahxfdbc}
 Parameterized Function Evaluation for FPGAs | Oskar Mencer {Oskar Mencer Dblpaixdcf}; Nicolas Boullis {Nicolas Boullis Dblpdixbedh}; Wayne Luk {Wayne Luk Dblplxwayneluk}; Henry Styles {Henry Styles Dblpaaxbafe}
 Efficient Constant Coefficient Multiplication Using Advanced FPGA Architectures | Michael J. Wirthlin {Michael J. Wirthlin Dblpfcxich}; Brian McMurtrey {Brian McMurtrey Dblpghxbbjg}
 A Digit-Serial Structure for Reconfigurable Multipliers | Chakkapas Visavakul {Chakkapas Visavakul Dblpifxdhde}; Peter Y. K. Cheung {Peter Y. K. Cheung Dblpfexbacj}; Wayne Luk {Wayne Luk Dblplxwayneluk}
 FPGA Resource Reduction Through Truncated Multiplication | Kent E. Wires {Kent E. Wires Dblpbixcif}; Michael J. Schulte {Michael J. Schulte Dblpsxmichaeljschulte}; Don McCarley {Don McCarley Dblpjfxgjef}
+@session Poster session 1 (Monday) | 
 Efficient Mapping of Pre-synthesized IP-Cores onto Dynamically Reconfigurable Array Architectures | Jürgen Becker {Jürgen Becker Dblpbxjurgenbecker}; Nicolas Liebau {Nicolas Liebau Dblpbbxici}; Thilo Pionteck {Thilo Pionteck Dblpfcxifb}; Manfred Glesner {Manfred Glesner Dblpgxmanfredglesner}
 An FPGA-Based Syntactic Parser for Real-Life Almost Unrestricted Context-Free Grammars | Cristian Ciressan {Cristian Ciressan Dblpaaxcfhd}; Eduardo Sanchez {Eduardo Sanchez Dblpfexbabc}; Martin Rajman {Martin Rajman Dblpiixgfdc}; Jean-Cédric Chappelier {Jean-Cédric Chappelier Dblpfaxcidc}
 Hardware-Software Partitioning: A Reconfigurable and Evolutionary Computing Approach | Jim Harkin {Jim Harkin Dblpibxgjac}; T. Martin McGinnity {T. Martin McGinnity Dblpmxtmartinmcginnity}; Liam P. Maguire {Liam P. Maguire Dblpaixfeif}
@@ -71,6 +98,7 @@ An Approach to Real-Time Visualization of PIV Method with FPGA | Tsutomu Maruyam
 FPGA-Based Discrete Wavelet Transforms System | Mokhtar Nibouche {Mokhtar Nibouche Dblpbgxgigd}; Ahmed Bouridane {Ahmed Bouridane Dblpeixfbfd}; Fionn Murtagh {Fionn Murtagh Dblpmxfionnmurtagh}; Omar Nibouche {Omar Nibouche Dblpccxeccf}
 X-MatchPRO: A ProASIC-Based 200 Mbytes/s Full-Duplex Lossless Data Compressor | José Luis Núñez {José Luis Núñez Dblpbfxiifc}; Claudia Feregrino {Claudia Feregrino Dblpfxcferegrinou}; Simon R. Jones {Simon R. Jones Dblpdixbbdbb}; Stephen Bateman {Stephen Bateman Dblpafxfihc}
 Arithmetic Operation Oriented Reconfigurable Chip: RHW | Tsukasa Yamauchi {Tsukasa Yamauchi Dblphcxefha}; Shogo Nakaya {Shogo Nakaya Dblpbexgegh}; Takeshi Inuo {Takeshi Inuo Dblpigxfhbe}; Nobuki Kajihara {Nobuki Kajihara Dblpefxcajf}
+@session Poster session 2 (Tuesday) | 
 Initial Analysis of the Proteus Architecture | Michael Winston Dales {Michael Winston Dales Dblpbifxhehd}
 Building Asynchronous Circuits with JBits | Eric Keller {Eric Keller Dblpihxciic}
 Case Study of Integration of Reconfigurable Logic as a Coprocessor into a SCI-Cluster under RT-Linux | Thomas Lehmann {Thomas Lehmann Dblpfexfad}; Andreas Schreckenberg {Andreas Schreckenberg Dblphixica}
@@ -79,3 +107,4 @@ FPGA-Based Modelling Unit for High Speed Lossless Arithmetic Coding | Riad Stefo
 A Data Re-use Based Compiler Optimization for FPGAs | Ram Subramanian {Ram Subramanian Dblpjcxfaeb}; Santosh Pande {Santosh Pande Dblpaixgice}
 Dijkstra's Shortest Path Routing Algorithm in Reconfigurable Hardware | Matti Tommiska {Matti Tommiska Dblpigxeihg}; Jorma Skyttä {Jorma Skyttä Dblpaexiai}
 A System on Chip for Power Line Communications According to European Home Systems Specifications | Isidoro Urriza {Isidoro Urriza Dblpafxbdbi}; José I. García-Nicolás {José I. García-Nicolás Dblpifxfghj}; Alfredo Sanz {Alfredo Sanz Dblpgaxdheh}; Antonio Valdovinos {Antonio Valdovinos Dblphexcfje}
+Ashby Building, Stranmillis Rd., Belfast, BT9 5AH | N. Ireland

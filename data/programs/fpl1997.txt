@@ -2,57 +2,73 @@
 # source: https://dblp.org/db/conf/fpl/
 #   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-07)
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
-# GAP: no sessions or session chairs (the proceedings list the papers only); keynotes and tutorials are marked @keynote / @talk.
-# Short papers, posters, PhD forum papers and demos printed in the proceedings are counted as papers.
 # Left out: 0 records with no authors.
+# programme: https://web.archive.org/web/2000/http://xputers.informatik.uni-kl.de/FPL/FPL97/prelimprog.html (read 2026-12-08)
+#   sessions, chairs, keynotes, panels, posters, PhD forum and demos added by tools/add_programme.py; 51 papers of the proceedings placed in their sessions, 0 items only in the programme, 0 papers of the proceedings not named in the programme (kept at the top)
+#   Preliminary programme of FPL'97 (London) on the conference site; papers named by their proceedings titles; no session chairs; commercial presentations (company names only) not added.
+@session Session 1: Devices and Architectures | 
 Multicontext dynamic reconfiguration and real time probing on a novel mixed signal programmable device with on-chip microprocessor | Julio Faura {Julio Faura Dblphixehe}; Juan Manuel Moreno {Juan Manuel Moreno Dblpcexfcc}; Miguel Angel Aguirre Echánove {Miguel Angel Aguirre Echánove Dblpffxhf}; Phuoc van Duong {Phuoc van Duong Dblpdaxefb}; Josep Maria Insenser {Josep Maria Insenser Dblpibxdhbi}
 CAD-oriented FPGA and dedicated CAD system for telecommunications | Toshiaki Miyazaki {Toshiaki Miyazaki Dblpeixdgg}; Atsushi Takahara {Atsushi Takahara Dblpahxddac}; Masaru Katayama {Masaru Katayama Dblpfgxgejb}; Takahiro Murooka {Takahiro Murooka Dblpjgxbdbc}; Takaki Ichimori {Takaki Ichimori Dblpeixdcba}; Ken-nosuke Fukami {Ken-nosuke Fukami Dblpgjxcghh}; Akihiro Tsutsui {Akihiro Tsutsui Dblpfgxgjab}; Kazuhiro Hayashi {Kazuhiro Hayashi Dblpdfxebjd}
 Rothko: A three dimensional FPGA architecture, its fabrication, and design tools | Miriam Leeser {Miriam Leeser Dblplxmiriamleeser}; Waleed Meleis {Waleed Meleis Dblpmxwaleedmeleis}; Mankuan Michael Vai {Mankuan Michael Vai Dblpgjxffia}; Paul M. Zavracky {Paul M. Zavracky Dblphhxeje}
+@session Poster Session A | 
 Extending dynamic circuit switching to meet the challenges of new FPGA architectures | Gordon Charles McGregor {Gordon Charles McGregor Dblpbifxgdeh}; Patrick Lysaght {Patrick Lysaght Dblpaaxeiad}
 Performance evaluation of a full speed PCI initiator and target subsystem using FPGAs | David Robinson {David Robinson Dblpbhxbdij}; Patrick Lysaght {Patrick Lysaght Dblpaaxeiad}; Gordon Charles McGregor {Gordon Charles McGregor Dblpbifxgdeh}; Hugh Dick {Hugh Dick Dblpjexcfa}
 Implementation of pipelined multipliers on Xilinx FPGAs | Tien-Toan Do {Tien-Toan Do Dblpjaxbjgi}; Holger Kropp {Holger Kropp Dblpcfxfgie}; Markus Schwiegershausen {Markus Schwiegershausen Dblpacxbefc}; Peter Pirsch {Peter Pirsch Dblppxpeterpirsch}
 The XC6200DS development system | Stuart Nisbet {Stuart Nisbet Dblphcxbcja}; Steve Guccione {Steve Guccione Dblpgxstevenaguccione}
+@session Session 2: Devices and Systems | 
 Thermal monitoring on FPGAs using ring-oscillators | Eduardo I. Boemo {Eduardo I. Boemo Dblphcxefd}; Sergio López-Buedo {Sergio López-Buedo Dblpbdxehec}
 A reconfigurable approach to low cost media processing | Igor Kostarnov {Igor Kostarnov Dblpifxdjbd}; Steve Morley {Steve Morley Dblpfhxdgci}; Javed Osmany {Javed Osmany Dblpaaxehed}; Charlie Solomon {Charlie Solomon Dblpcgxbbaf}
 Riley-2: A flexible platform for codesign and dynamic reconfigurable computing research | Patrick I. Mackinlay {Patrick I. Mackinlay Dblpbdxjic}; Peter Y. K. Cheung {Peter Y. K. Cheung Dblpfexbacj}; Wayne Luk {Wayne Luk Dblplxwayneluk}; Richard Sandiford {Richard Sandiford Dblpejxbjid}
+@session Session 3: Reconfiguration I | 
 Stream synthesis for a wormhole run-time reconfigurable platform | Brian Kahne {Brian Kahne Dblpgaxcgfh}; Peter M. Athanas {Peter Athanas Dblpaxpeterathanas}
 Pipeline morphing and virtual pipelines | Wayne Luk {Wayne Luk Dblplxwayneluk}; Nabeel Shirazi {Nabeel Shirazi Dblpdgxfcfa}; Shaori Guo {Shaori Guo Dblpihxfhhf}; Peter Y. K. Cheung {Peter Y. K. Cheung Dblpfexbacj}
 Parallel Graph colouring using FPGAs | Barry Rising {Barry Rising Dblpicxchbd}; Max van Daalen {Max van Daalen Dblpfixfcfa}; Peter Burge {Peter Burge Dblpjhxgjjh}; John Shawe-Taylor {John Shawe-Taylor Dblpfjxeb}
+@session Poster Session B | 
 Run-time compaction of FPGA designs | Oliver Diessel {Oliver Diessel Dblpbcxdhhj}; Hossam A. ElGindy {Hossam A. ElGindy Dblphcxdeai}
 Partial reconfiguration of FPGA mapped designs with applications to fault tolerance and yield enhancement | John Marty Emmert {John Marty Emmert Dblpjbxdecj}; Dinesh Bhatia {Dinesh Bhatia Dblpadxeddd}
 A case study of partially evaluated hardware circuits: Key-specific DES | Jason Leonard {Jason Leonard Dblpccxefgd}; William H. Mangione-Smith {William H. Mangione-Smith Dblpjaxcjfe}
 Run-time parameterised circuits for the Xilinx XC6200 | Rob Payne {Rob Payne Dblpgjxbhgf}
+@session Session 4: Reconfiguration II | 
 Automatc identification of swappable logic units in XC6200 circuitry | Gordon J. Brebner {Gordon J. Brebner Dblpggxfhbj}
 Towards an expert system for a priori estimation of reconfiguration latency in dynamically reconfigurable logic | Patrick Lysaght {Patrick Lysaght Dblpaaxeiad}
 Exploiting reconfigurability through domain-specific systems | Brad L. Hutchings {Brad L. Hutchings Dblphxbradlhutchings}
+@session Session 5: Physical Design Tools | 
 Technology mapping by binate covering | Michal Servít {Michal Servít Dblpgjxjfa}; Kang Yi {Kang Yi Dblpcbxgidd}
 VPR: A new packing, placement and routing tool for FPGA research | Vaughn Betz {Vaughn Betz Dblphgxbfda}; Jonathan Rose {Jonathan Rose Dblprxjonathanrose}
 Technology mapping of heterogeneous LUT-based FPGAs | Maurice Kilavuka Inuani {Maurice Kilavuka Inuani Dblpjaxgcbj}; Jonathan Saul {Jonathan Saul Dblpgfxfajj}
+@session Poster Session C | 
 Technology-driven FSM partitioning for synthesis of large sequential circuits targeting lookup-table based FPGAs | Klaus Feske {Klaus Feske Dblpbhxffbg}; Sven Mulka {Sven Mulka Dblpbaxdgeg}; Manfred Koegst {Manfred Koegst Dblpbhxfgff}; Günter Elst {Günter Elst Dblpjgxffhi}
 Technology mapping of LUT based FPGAs for delay optimisation | Xiaochun Lin {Xiaochun Lin Dblphdxdfca}; Erik L. Dagless {Erik L. Dagless Dblpfexciea}; Aiguo Lu {Aiguo Lu Dblpddxcbac}
 Automatic mapping of algorithms onto multiple FPGA-SRAM modules | S. J. B. Acock {S. J. B. Acock Dblpeexcijf}; Keith R. Dimond {Keith R. Dimond Dblpabxghgd}
 FPLD HDL synthesis employing high-level evolutionary algorithm optimisation | R. Bruce Maunder {R. Bruce Maunder Dblphgxfeai}; Zoran A. Salcic {Zoran A. Salcic Dblpjjxdccb}; George G. Coghill {George G. Coghill Dblpdcxbfej}
 A hardware/software partitioning algorithm for custom computing machines | Anton V. Chichkov {Anton V. Chichkov Dblpjixgaih}; Carlos Beltrán Almeida {Carlos Beltrán Almeida Dblpfexdibf}
+@session Session 6: Custom Computing and Codesign | 
 The Java environment for reconfigurable computing | Eric Lechner {Eric Lechner Dblpbfxhacb}; Steve Guccione {Steve Guccione Dblpgxstevenaguccione}
 Data scheduling to increase performance of parallel accelerators | Reiner W. Hartenstein {Reiner W. Hartenstein Dblphxrwhartenstein}; Jürgen Becker {Jürgen Becker Dblpbxjurgenbecker}; Michael Herz {Michael Herz Dblpbbxcie}; Ulrich Nageldinger {Ulrich Nageldinger Dblphfxbegf}
 An operating system for custom computing machines based on the Xputer paradigm | Rainer Kress {Rainer Kress Dblpihxgdeayc}; Reiner W. Hartenstein {Reiner W. Hartenstein Dblphxrwhartenstein}; Ulrich Nageldinger {Ulrich Nageldinger Dblphfxbegf}
+@session Session 7: Signal Processing | 
 Fast parallel implementation of DFT using configurable devices | Andreas Dandalis {Andreas Dandalis Dblphjxfijg}; Viktor K. Prasanna {Viktor K. Prasanna Dblppxviktorkprasanna}
 Enhancing fixed point DSP processor performance by adding CPLDs as coprocessing elements | David Greenfield {David Greenfield Dblpdixcfig}; Caleb Crome {Caleb Crome Dblpefxdgfc}; Martin S. Won {Martin S. Won Dblpchxdedi}; Doug Amos {Doug Amos Dblphbxehdb}
 A case study of algorithm implementation in reconfigurable hardware and software | Mark Shand {Mark Shand Dblpbcxbjeb}
+@session Poster Session D | 
 A reconfigurable data-localised array for morphological algorithms | Anjit Sekhar Chaudhuri {Anjit Sekhar Chaudhuri Dblpbjxcbjg}; Peter Y. K. Cheung {Peter Y. K. Cheung Dblpfexbacj}; Wayne Luk {Wayne Luk Dblplxwayneluk}
 Virtual radix array processors (V-RaAP) | B. Bramer {B. Bramer Dblpgixegja}; D. Chauham {D. Chauham Dblpfixjed}; M. K. Ibrahim {M. K. Ibrahim Dblpafxdgai}; Amar Aggoun {Amar Aggoun Dblphjxeajb}
 An FPGA implementation of a matched filter detector for spread spectrum communications systems | T. Mathews {T. Mathews Dblpfdxfbej}; S. G. Gibb {S. G. Gibb Dblpcaxchcb}; Laurence E. Turner {Laurence E. Turner Dblphixdhec}; Peter J. W. Graumann {Peter J. W. Graumann Dblpchxcbdi}; Michel Fattouche {Michel Fattouche Dblpiexbhee}
 An NTSC and PAL closed caption processor | Sayan Teerapnyawatt {Sayan Teerapnyawatt Dblpfdxbbjj}; Krit Athikulwongse {Krit Athikulwongse Dblpejxfihc}
+@session Session 8: Image and Video Processing | 
 A 800 Mpixel/sec reconfigurable image correlator on XC6216 | Tom Kean {Tom Kean Dblpdbxfabb}; Ann Duncan {Ann Duncan Dblphhxefia}
 A reconfigurable coprocessor for a PCI-based real time computer vision system | Ferran Lisa {Ferran Lisa Dblpeixfhjj}; Faustino Cuadrado {Faustino Cuadrado Dblpiexfdhh}; Dolores Rexachs {Dolores Rexachs Dblpjdxbiej}; Jordi Carrabina {Jordi Carrabina Dblpcxjordicarrabina}
 Real-time stereopsis using FPGAs | Paul A. Dunn {Paul A. Dunn Dblphhxgebg}; Peter I. Corke {Peter I. Corke Dblphfxdfce}
+@session Session 9: Communications, Sensors and Graphics | 
 FPGA implementation of a digital IQ demodulator using VHDL | Ching-Chuen Jong {Ching-Chuen Jong Dblpffxdcfa}; Y. Y. H. Lam {Y. Y. H. Lam Dblpadxef}; L. S. Ng {L. S. Ng Dblpcixgagi}
 Hardware compilation, configurable platforms and ASICs for self-validating sensors | Ian Page {Ian Page Dblpefxgiah}
 PostscriptTM rendering with virtual hardware | Satnam Singh {Satnam Singh Dblpdbxdfd}; John W. Patterson {John W. Patterson Dblpaexbfde}; Jim Burns {Jim Burns Dblpjexchea}; Michael Winston Dales {Michael Winston Dales Dblpbifxhehd}
 P4: A platform for FPGA implementation of protocol boosters | Ilija Hadzic {Ilija Hadzic Dblpidxebci}; Jonathan M. Smith {Jonathan M. Smith Dblpsxjonathanmsmith}
+@session Poster Session E | 
 Satisfiability on reconfigurable hardware | Miron Abramovici {Miron Abramovici Dblphgxfdcd}; Daniel G. Saab {Daniel G. Saab Dblpeexfffh}
 Auto-configurable array for GCD computation | Tudor Jebelean {Tudor Jebelean Dblpdbxebcc}
 Structural versus algorithmic approaches for efficient adders on Xilinx 5200 FPGA | Bernard Laurent {Bernard Laurent Dblpcaxcdeh}; Gilles Bosco {Gilles Bosco Dblpfbxfgfj}; Gabriele Saucier {Gabriele Saucier Dblphaxfjab}
+@session Session 10: Control and Robotics | 
 FPGA implementation of real-time digital controllers using on-line arithmetic | Arnaud Tisserand {Arnaud Tisserand Dblpccxdige}; Martin Dimmler {Martin Dimmler Dblpadxgahj}
 A prototyping environment for fuzzy controllers | Thomas Hollstein {Thomas Hollstein Dblpcgxdcbh}; Andreas Kirschbaum {Andreas Kirschbaum Dblpjhxeecj}; Manfred Glesner {Manfred Glesner Dblpgxmanfredglesner}
 A reconfigurable sensor-data processing system for personal robots | Kazumasa Nukata {Kazumasa Nukata Dblpgdxgdja}; Yuichiro Shibata {Yuichiro Shibata Dblphgxjja}; Hideharu Amano {Hideharu Amano Dblpfjxbffi}; Yuichiro Anzai {Yuichiro Anzai Dblpgaxfhie}
