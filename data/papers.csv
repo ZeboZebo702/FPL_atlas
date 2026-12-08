@@ -723,152 +723,210 @@ edition,year,kind,title,people,session,programme
 12,2002,paper,A General Hardware Design Model for Multicontext FPGAs,Naoto Kaneko; Hideharu Amano,Session 16C: Miscellaneous,fpl2002.txt
 12,2002,paper,Dynamically Reconfigurable Hardware - A New Perspective for Neural Network Implementations,Mario Porrmann; Ulf Witkowski; Heiko Kalte; Ulrich Rückert,Session 16C: Miscellaneous,fpl2002.txt
 12,2002,paper,A Compilation Framework for a Dynamically Reconfigurable Architecture,Raphaël David; Daniel Chillet; Sébastien Pillement; Olivier Sentieys,Session 16C: Miscellaneous,fpl2002.txt
-13,2003,paper,Reconfigurable Circuits Using Hybrid Hall Effect Devices,Steve Ferrera; Nicholas P. Carter,,fpl2003.txt
-13,2003,paper,"Gigahertz FPGA by SiGe BiCMOS Technology for Low Power, High Speed Computing with 3-D Memory",Chao You; Jong-Ru Guo; Russell P. Kraft; Michael Chu; Robert W. Heikaus; Okan Erdogan; Peter F. Curran; Bryan S. Goda; Kuan Zhou; John F. McDonald,,fpl2003.txt
-13,2003,paper,Implementing an OFDM Receiver on the RaPiD Reconfigurable Architecture,Carl Ebeling; Chris Fisher; Guanbin Xing; Manyuan Shen; Hui Liu,,fpl2003.txt
-13,2003,paper,Symbol Timing Synchronization in FPGA-Based Software Radios: Application to DVB-S,Francisco Cardells-Tormo; Javier Valls-Coquillat; Vicenc Almenar-Terre,,fpl2003.txt
-13,2003,paper,An Algorithm Designer's Workbench for Platform FPGA's,Sumit Mohanty; Viktor K. Prasanna,,fpl2003.txt
-13,2003,paper,Prototyping for the Concurrent Development,Ludovico de Souza; Philip J. Ryan; Jason Crawford; Kevin Wong; Gregory B. Zyner; Tom McDermott,,fpl2003.txt
-13,2003,paper,ADRES: An Architecture with Tightly Coupled VLIW Processor and Coarse-Grained Reconfigurable Matrix,Bingfeng Mei; Serge Vernalde; Diederik Verkest; Hugo De Man; Rudy Lauwereins,,fpl2003.txt
-13,2003,paper,Inter-processor Connection Reconfiguration Based on Dynamic Look-Ahead Control of Multiple Crossbar Switches,Eryk Laskowski; Marek S. Tudruj,,fpl2003.txt
-13,2003,paper,Arbitrating Instructions in an pmu-Coded CCM,Georgi Kuzmanov; Stamatis Vassiliadis,,fpl2003.txt
-13,2003,paper,How Secure Are FPGAs in Cryptographic Applications?,Thomas J. Wollinger; Christof Paar,,fpl2003.txt
-13,2003,paper,FPGA Implementations of the RC6 Block Cipher,Jean-Luc Beuchat,,fpl2003.txt
-13,2003,paper,Very High Speed 17 Gbps SHACAL Encryption Architecture,Máire O'Neill; John V. McCanny,,fpl2003.txt
-13,2003,paper,Track Placement: Orchestrating Routing Structures to Maximize Routability,Katherine Compton; Scott Hauck,,fpl2003.txt
-13,2003,paper,Quark Routing,Sean T. McCulloch; James P. Cohoon,,fpl2003.txt
-13,2003,paper,Global Routing for Lookup-Table Based FPGAs Using Genetic Algorithms,Jorge Barreiros; Ernesto Costa,,fpl2003.txt
-13,2003,paper,Virtualizing Hardware with Multi-context Reconfigurable Arrays,Rolf Enzler; Christian Plessl; Marco Platzner,,fpl2003.txt
-13,2003,paper,A Dynamically Adaptive Switching Fabric on a Multicontext Reconfigurable Device,Hideharu Amano; Akiya Jouraku; Kenichiro Anjo,,fpl2003.txt
-13,2003,paper,Reducing the Configuration Loading Time of a Coarse Grain Multicontext Reconfigurable Device,Toshiro Kitaoka; Hideharu Amano; Kenichiro Anjo,,fpl2003.txt
-13,2003,paper,Design Strategies and Modified Descriptions to Optimize Cipher FPGA Implementations: Fast and Compact Results for DES and Triple-DES,Gaël Rouvroy; François-Xavier Standaert; Jean-Jacques Quisquater; Jean-Didier Legat,,fpl2003.txt
-13,2003,paper,Using Partial Reconfiguration in Cryptographic Applications: An Implementation of the IDEA Algorithm,Iván González; Sergio López-Buedo; Francisco J. Gomez-Arribas; Javier Martínez,,fpl2003.txt
-13,2003,paper,An Implementation Comparison of an IDEA Encryption Cryptosystem on Two General-Purpose Reconfigurable Computers,Allen Michalski; Kris Gaj; Tarek A. El-Ghazawi,,fpl2003.txt
-13,2003,paper,"Data Processing System With Self-reconfigurable Architecture, for Low Cost, Low Power Applications",Michael G. Lorenz; Luis Mengibar; Luis Entrena; Raul Sánchez-Reillo,,fpl2003.txt
-13,2003,paper,Low Power Coarse-Grained Reconfigurable Instruction Set Processor,Francisco Barat; Murali Jayapala; Tom Vander Aa; Rudy Lauwereins; Geert Deconinck; Henk Corporaal,,fpl2003.txt
-13,2003,paper,Encoded-Low Swing Technique for Ultra Low Power Interconnect,Rohini Krishnan; José Pineda de Gyvez; Harry J. M. Veendrick,,fpl2003.txt
-13,2003,paper,Building Run-Time Reconfigurable Systems from Tiles,Gareth Lee; George J. Milne,,fpl2003.txt
-13,2003,paper,Exploiting Redundancy to Speedup Reconfiguration of an FPGA,Irwin Kennedy,,fpl2003.txt
-13,2003,paper,Run-Time Exchange of Mechatronic Controllers Using Partial Hardware Reconfiguration,Klaus Danne; Christophe Bobda; Heiko Kalte,,fpl2003.txt
-13,2003,paper,Efficient Modular-Pipelined AES Implemenation in Counter Mode on ALTERA FPGA,François Charot; Eslam Yahya; Charles Wagner,,fpl2003.txt
-13,2003,paper,"An FPGA-Based Performance Analysis of the Unrolling, Tiling, and Pipelining of the AES Algorithm",Giacinto Paolo Saggese; Antonino Mazzeo; Nicola Mazzocca; Antonio G. M. Strollo,,fpl2003.txt
-13,2003,paper,Two Approaches for a Single-Chip FPGA Implementation of an Encryptor/Decryptor AES Core,Nazar Abbas Saqib; Francisco Rodríguez-Henríquez; Arturo Díaz-Pérez,,fpl2003.txt
-13,2003,paper,Performance and Area Modeling of Cmplete FPGA Designs in the Presence of Loop Transformations,K. R. Shesha Shayee; Joonseok Park; Pedro C. Diniz,,fpl2003.txt
-13,2003,paper,Branch Optimisation Techniques for Hardware Compilation,Henry Styles; Wayne Luk,,fpl2003.txt
-13,2003,paper,A Model for Hardware Realization of Kernel Loops,Jirong Liao; Weng-Fai Wong; Tulika Mitra,,fpl2003.txt
-13,2003,paper,Programmable Asynchronous Pipeline Arrays,John Teifel; Rajit Manohar,,fpl2003.txt
-13,2003,paper,Globally Asynchronous Locally Synchronous FPGA Architectures,Andrew Royal; Peter Y. K. Cheung,,fpl2003.txt
-13,2003,paper,Case Study of a Functional Genomics Application,Tom Van Court; Martin C. Herbordt; Richard J. Barton,,fpl2003.txt
-13,2003,paper,A Smith-Waterman Systolic Cell,Chi Wai Yu; K. H. Kwong; Kin-Hong Lee; Philip Heng Wai Leong,,fpl2003.txt
-13,2003,paper,Software Decelerators,Eric Keller; Gordon J. Brebner; Philip James-Roxby,,fpl2003.txt
-13,2003,paper,A Unified Codesign Run-Time Environment for the UltraSONIC Reconfigurable Computer,Theerayod Wiangtong; Peter Y. K. Cheung; Wayne Luk,,fpl2003.txt
-13,2003,paper,Extra-dimensional Island-Style FPGAs,Herman Schmit,,fpl2003.txt
-13,2003,paper,Using Multiplexers for Control and Data in D-Fabrix,Tony Stansfield,,fpl2003.txt
-13,2003,paper,Heterogeneous Logic Block Architectures for Via-Patterned Programmable Fabrics,Aneesh Koorapaty; Lawrence T. Pileggi; Herman Schmit,,fpl2003.txt
-13,2003,paper,A Real-Time Visualization System for PIV,Toshihito Fujiwara; Kenji Fujimoto; Tsutomu Maruyama,,fpl2003.txt
-13,2003,paper,A Real-Time Stereo Vision System with FPGA,Yosuke Miyajima; Tsutomu Maruyama,,fpl2003.txt
-13,2003,paper,Synthesizing on a Reconfigurable Chip an Autonomous Robot Image Processing System,Jose Antonio Boluda; Fernando Pardo,,fpl2003.txt
-13,2003,paper,Reconfigurable Hardware SAT Solvers: A Survey of Systems,Iouliia Skliarova; António de Brito Ferrari,,fpl2003.txt
-13,2003,paper,Fault Tolerances Analysis of Distributed Reconfigurable Systems Using SAT-Based Techniques,Rainer Feldmann; Christian Haubelt; Burkhard Monien; Jürgen Teich,,fpl2003.txt
-13,2003,paper,Hardware Implementations of Real-Time Reconfigurable WSAT Variants,Roland H. C. Yap; Stella Z. Q. Wang; Martin Henz,,fpl2003.txt
-13,2003,paper,Core-Based Reusable Architecture for Slave Circuits with Extensive Data Exchange Requirements,Unai Bidarte; Armando Astarloa; Aitzol Zuloaga; Jaime Jimenez; Iñigo Martínez de Alegría,,fpl2003.txt
-13,2003,paper,Time and Energy Efficient Matrix Factorization Using FPGAs,Seonil Choi; Viktor K. Prasanna,,fpl2003.txt
-13,2003,paper,Improving DSP Performance with a Small Amount of Field Programmable Logic,John Y. Oliver; Venkatesh Akella,,fpl2003.txt
-13,2003,paper,Fully Parameterized Discrete Wavelet Packet Transform Architecture Oriented to FPGA,Guillermo Payá Vayá; Marcos Martínez Peiró; Francisco José Ballester-Merelo; Francisco José Mora Mas,,fpl2003.txt
-13,2003,paper,"An FPGA System for the High Speed Extraction, Normalization and Classification of Moment Descriptors",Stavros Paschalakis; Peter Lee; Miroslaw Bober,,fpl2003.txt
-13,2003,paper,Design and Implementation of a Novel FIR Filter Architecture with Boundary Handling on Xilinx VIRTEX FPGAs,Abdsamad Benkrid; Khaled Benkrid; Danny Crookes,,fpl2003.txt
-13,2003,paper,A Self-reconfiguring Platform,Brandon Blodget; Philip James-Roxby; Eric Keller; Scott McMillan; Prasanna Sundararajan,,fpl2003.txt
-13,2003,paper,Heuristics for Onine Scheduling Real-Time Tasks to Partially Reconfigurable Devices,Christoph Steiger; Herbert Walder; Marco Platzner,,fpl2003.txt
-13,2003,paper,Run-Time Minimization of Reconfiguration Overhead in Dynamically Reconfigurable Systems,Javier Resano; Daniel Mozos; Diederik Verkest; Serge Vernalde; Francky Catthoor,,fpl2003.txt
-13,2003,paper,Networks on Chip as Hardware Components of an OS for Reconfigurable Systems,Théodore Marescaux; Jean-Yves Mignolet; T. Andrei Bartic; W. Moffat; Diederik Verkest; Serge Vernalde; Rudy Lauwereins,,fpl2003.txt
-13,2003,paper,A Reconfigurable Platform for Real-Time Embedded Video Image Processing,Pete Sedcole; Peter Y. K. Cheung; George A. Constantinides; Wayne Luk,,fpl2003.txt
-13,2003,paper,Emulation-Based Analysis of Soft Errors in Deep Sub-micron Circuits,Matteo Sonza Reorda; Massimo Violante,,fpl2003.txt
-13,2003,paper,HW-Driven Emulation with Automatic Interface Generation,Mustafa Çakir; Eike Grimpe; Wolfgang Nebel,,fpl2003.txt
-13,2003,paper,Implementation of HW$im - A Real-Time Configurable Cache Simulator,Shih-Lien Lu; Konrad Lai,,fpl2003.txt
-13,2003,paper,The Bank Nth Chance Replacement Policy for FPGA-Based CAMs,Paul Berube; Ashley Zinyk; José Nelson Amaral; Mike H. MacGregor,,fpl2003.txt
-13,2003,paper,Variable Precision Multipliers for FPGA-Based Reconfigurable Computing Systems,Pasquale Corsonello; Stefania Perri; Maria Antonia Iachino; Giuseppe Cocorullo,,fpl2003.txt
-13,2003,paper,A New Arithmetic Unit in GF(2m) for Reconfigurable Hardware Implementation,Chang Hoon Kim; Soonhak Kwon; Jong Jin Kim; Chun Pyo Hong,,fpl2003.txt
-13,2003,paper,A Dynamic Routing Algorithm for a Bio-inspired Reconfigurable Circuit,Yann Thoma; Eduardo Sanchez; Juan-Manuel Moreno Aróstegui; Gianluca Tempesti,,fpl2003.txt
-13,2003,paper,An FPL Bioinspired Visual Encoding System to Stimulate Cortical Neurons in Real-Time,Leonel Sousa; Pedro Tomás; Francisco J. Pelayo; Antonio Martínez-Álvarez; Christian A. Morillas; Samuel F. Romero,,fpl2003.txt
-13,2003,paper,Power Analysis of FPGAs: How Practical is the Attack?,François-Xavier Standaert; Loïc van Oldeneel tot Oldenzeel; David Samyde; Jean-Jacques Quisquater,,fpl2003.txt
-13,2003,paper,A Power-Scalable Motion Estimation Architecture for Energy Constrained Applications,Maurizio Martina; Andrea Molino; Federico Quaglio; Fabrizio Vacca,,fpl2003.txt
-13,2003,paper,A Novel Approach for Architectural Model Characterization. An Example through the Systolic Ring,Pascal Benoit; Gilles Sassatelli; Lionel Torres; Michel Robert; Gaston Cambon; Didier Demigny,,fpl2003.txt
-13,2003,paper,A Generic Architecture for Integrated Smart Transducers,Martin Delvai; Ulrike Eisenmann; Wilfried Elmenreich,,fpl2003.txt
-13,2003,paper,Customisable Core-Based Architectures for Real-Time Motion Estimation on FPGAs,Nuno Roma; Tiago Dias; Leonel Sousa,,fpl2003.txt
-13,2003,paper,A High Speed Computation System for 3D FCHC Lattice Gas Model with FPGA,Tomoyoshi Kobori; Tsutomu Maruyama,,fpl2003.txt
-13,2003,paper,Implementation of ReCSiP: A ReConfigurable Cell SImulation Platform,Yasunori Osana; Tomonori Fukushima; Hideharu Amano,,fpl2003.txt
-13,2003,paper,On the Implementation of a Margolus Neighborhood Cellular Automata on FPGA,Joaquín Cerdá; Rafael Gadea Gironés; Vicente Herrero-Bosch; Angel Sebastiá,,fpl2003.txt
-13,2003,paper,Fast Modular Division for Application in ECC on Reconfigurable Logic,Alan Daly; William P. Marnane; Tim Kerins; Emanuel M. Popovici,,fpl2003.txt
-13,2003,paper,Non-uniform Segmentation for Hardware Function Evaluation,Dong-U Lee; Wayne Luk; John D. Villasenor; Peter Y. K. Cheung,,fpl2003.txt
-13,2003,paper,A Dual-Path Logarithmic Number System Addition/Subtraction Scheme for FPGA,Barry Lee; Neil Burgess,,fpl2003.txt
-13,2003,paper,A Modular Reconfigurable Architecture for Efficient Fault Simulation in Digital Circuits,J. Soares Augusto; Carlos Beltrán Almeida; H. C. Campos Neto,,fpl2003.txt
-13,2003,paper,Evaluation of Testability of Path Delay Faults for User-Configured Programmable Devices,Andrzej Krasniewski,,fpl2003.txt
-13,2003,paper,Fault Simulation Using Partially Reconfigurable Hardware,Abilio Parreira; João Paulo Teixeira; A. Pantelimon; Marcelino B. Santos; José T. de Sousa,,fpl2003.txt
-13,2003,paper,Switch Level Fault Emulation,Seyed Ghassem Miremadi; Ali Reza Ejlali,,fpl2003.txt
-13,2003,paper,"An Extensible, System-On-Programmable-Chip, Content-Aware Internet Firewall",John W. Lockwood; Christopher E. Neely; Christopher K. Zuver; James Moscola; Sarang Dharmapurikar; David Lim,,fpl2003.txt
-13,2003,paper,IPsec-Protected Transport of HDTV over IP,Peter Bellows; Jaroslav Flidr; Ladan Gharai; Colin Perkins; Pawel Chodowiec; Kris Gaj,,fpl2003.txt
-13,2003,paper,"Fast, Large-Scale String Match for a 10Gbps FPGA-Based Network Intrusion Detection System",Ioannis Sourdis; Dionisios N. Pnevmatikatos,,fpl2003.txt
-13,2003,paper,Irregular Reconfigurable CAM Structures for Firewall Applications,T. K. Lee; Sherif Yusuf; Wayne Luk; Morris Sloman; Emil Lupu; Naranker Dulay,,fpl2003.txt
-13,2003,paper,Compiling for the Molen Programming Paradigm,Elena Moscu Panainte; Koen Bertels; Stamatis Vassiliadis,,fpl2003.txt
-13,2003,paper,Laura: Leiden Architecture Research and Exploration Tool,Claudiu Zissulescu; Todor P. Stefanov; Bart Kienhuis; Ed F. Deprettere,,fpl2003.txt
-13,2003,paper,Communication Costs Driven Design Space Exploration for Reconfigurable Architectures,Lilian Bossuet; Guy Gogniat; Jean Luc Philippe,,fpl2003.txt
-13,2003,paper,From Algorithm Graph Specification to Automatic Synthesis of FPGA Circuit: A Seamless Flow of Graphs Transformations,Linda Kaouane; Mohamed Akil; Yves Sorel; Thierry Grandpierre,,fpl2003.txt
-13,2003,paper,Adaptive Real-Time Systems and the FPAA,Stuart Colsell; Reuben Edwards,,fpl2003.txt
-13,2003,paper,Challenges and Successes in Space Based Reconfigurable Computing,Mark E. Dunham; Michael P. Caffrey; Paul S. Graham,,fpl2003.txt
-13,2003,paper,Adaptive Processor: A Dynamically Reconfiguration Technology for Stream Processing,Shigeyuki Takano,,fpl2003.txt
-13,2003,paper,Efficient Reconfigurable Logic Circuits for Matching Complex Network Intrusion Detection Patterns,Christopher R. Clark; David E. Schimmel,,fpl2003.txt
-13,2003,paper,FPGAs for High Accuracy Clock Synchronization over Ethernet Networks,Roland Höller,,fpl2003.txt
-13,2003,paper,Project of IPv6 Router with FPGA Hardware Accelerator,Jiri Novotný; Otto Fucík; David Antos,,fpl2003.txt
-13,2003,paper,A TCP/IP Based Multi-device Programming Circuit,David V. Schuehler; Harvey Ku; John W. Lockwood,,fpl2003.txt
-13,2003,paper,Design Flow for Efficient FPGA Reconfiguration,Richard H. Turner; Roger F. Woods,,fpl2003.txt
-13,2003,paper,High-Level Design Tools for FPGA-Based Combinatorial Accelerators,Valery Sklyarov; Iouliia Skliarova; Pedro Almeida; Manuel Almeida,,fpl2003.txt
-13,2003,paper,Using System Generator to Design a Reconfigurable Video Encryption System,Daniel Denning; Neil Harold; Malachy Devlin; James Irvine,,fpl2003.txt
-13,2003,paper,MATLAB/Simulink Based Methodology for Rapid-FPGA-Prototyping,Miroslav Lícko; Jan Schier; Milan Tichý; Markus Kühl,,fpl2003.txt
-13,2003,paper,DIGIMOD: A Tool to Implement FPGA-Based Digital IF and Baseband Modems,José Marín-Roig; Vicente Torres-Carot; Ma José Canet; Asuncion Perez-Pascual; Trinidad Sansaloni; Francisco Cardells-Tormo; Fabian Angarita; Felip Vicedo; Vicenc Almenar-Terre; Javier Valls-Coquillat,,fpl2003.txt
-13,2003,paper,FPGA Implementation of a Maze Routing Accelerator,John A. Nestor,,fpl2003.txt
-13,2003,paper,Model Checking Reconfigurable Processor Configurations for Safety Properties,John Cochran; Deepak Kapur; Darko Stefanovic,,fpl2003.txt
-13,2003,paper,A Statistical Analysis Tool for FPLD Architectures,Renqiu Huang; Tommy Cheung; Ted Chi-Wah Kok,,fpl2003.txt
-13,2003,paper,FPGA-Implementation of Signal Processing Algorithms for Video Based Industrial Safety Applications,Jörg Velten; Anton Kummert,,fpl2003.txt
-13,2003,paper,Configurable Hardware Architecture for Real-Time Window-Based Image Processing,César Torres-Huitzil; Miguel O. Arias-Estrada,,fpl2003.txt
-13,2003,paper,An FPGA-Based Image Connected Component Labeller,Khaled Benkrid; S. Sukhsawas; Danny Crookes; Abdsamad Benkrid,,fpl2003.txt
-13,2003,paper,FPGA Implementation of Adaptive Non-linear Predictors for Video Compression,Rafael Gadea Gironés; Agustín Ramírez-Agundis; Joaquín Cerdá-Boluda; Ricardo José Colom-Palero,,fpl2003.txt
-13,2003,paper,Reconfigurable Systems in Education,Valery Sklyarov; Iouliia Skliarova,,fpl2003.txt
-13,2003,paper,Data Dependent Circuit Design: A Case Study,Shoji Yamamoto; Shuichi Ichikawa; Hiroshi Yamamoto,,fpl2003.txt
-13,2003,paper,"Design of a Power Conscious, Customizable CDMA Receiver",Maurizio Martina; Andrea Molino; Mario Nicola; Fabrizio Vacca,,fpl2003.txt
-13,2003,paper,Power-Efficient Implementations of Multimedia Applications on Reconfigurable Platforms,Konstantinos Tatas; Kostas Siozios; Dimitrios Soudris; Adonios Thanailakis,,fpl2003.txt
-13,2003,paper,A VHDL Library to Analyse Fault Tolerant Techniques,Pilar Martínez Ortigosa; O. López; R. Estrada; Inmaculada García; Ester M. Garzón,,fpl2003.txt
-13,2003,paper,Hardware Design with a Scripting Language,Per Haglund; Oskar Mencer; Wayne Luk; Benjamin Tai,,fpl2003.txt
-13,2003,paper,Testable Clock Routing Architecture for Field Programmable Gate Arrays,L. Kalyan Kumar; Amol J. Mupid; Aditya S. Ramani; V. Kamakoti,,fpl2003.txt
-13,2003,paper,FPGA Implemenation of Multi-layer Perceptrons for Speech Recognition,Eva M. Ortigosa; Pilar Martínez Ortigosa; Antonio Cañas; Eduardo Ros; Rodrigo Agís; Julio Ortega,,fpl2003.txt
-13,2003,paper,FPGA Based High Density Spiking Neural Network Array,Juan M. Xicoténcatl Pérez; Miguel O. Arias-Estrada,,fpl2003.txt
-13,2003,paper,FPGA-Based Computation of Free-Form Deformations,Jun Jiang; Wayne Luk; Daniel Rueckert,,fpl2003.txt
-13,2003,paper,FPGA Implementations of Neural Networks - A Survey of a Decade of Progress,Jihan Zhu; Peter Sutton,,fpl2003.txt
-13,2003,paper,FPGA-Based Hardware/Software CoDesign of an Expert System Shell,Aurel Netin; Dumitru Roman; Octavian Cret; Kalman Pusztai; Lucia Vacariu,,fpl2003.txt
-13,2003,paper,Cluster-Driven Hardware/Software Partitioning and Scheduling Approach for a Reconfigurable Computer System,Theerayod Wiangtong; Peter Y. K. Cheung; Wayne Luk,,fpl2003.txt
-13,2003,paper,Hardware-Software Codesign in Embedded Asymmetric Cryptographiy Application - A Case Study,Martin Simka; Viktor Fischer; Milos Drutarovský,,fpl2003.txt
-13,2003,paper,On-chip and Off-chip Real-Time Debugging for Remotely-Accessed Embedded Programmable Systems,Jim Harkin; Michael J. Callaghan; Chris Peters; T. Martin McGinnity; Liam P. Maguire,,fpl2003.txt
-13,2003,paper,Fast Region Labeling on the Reconfigurable Platform ACE-V,Christian Schmidt; Andreas Koch,,fpl2003.txt
-13,2003,paper,Modified Fuzzy C-Means Clustering Algorithm for Real-Time Applications,Jesús Lázaro; Jagoba Arias; José Luis Martín; Carlos Cuadrado,,fpl2003.txt
-13,2003,paper,Reconfigurable Hybrid Architecture for Web Applications,David Rodríguez Lozano; Juan Manuel Sánchez-Pérez; Juan Antonio Gómez Pulido,,fpl2003.txt
-13,2003,paper,FPGA Implementation of the Adpaptive Lattice Filter,Antonin Hermanek; Zdenek Pohl; Jiri Kadlec,,fpl2003.txt
-13,2003,paper,Specifying Control Logic for DSP Applications in FPGA,Jonathan Ballagh; James Hwang; H. Ma; Brent Milne; Nabeel Shirazi; Vinay Singh; Jeffrey D. Stroomer,,fpl2003.txt
-13,2003,paper,FPGA Processor for Real-Time Optical Flow Computation,Selene Maya-Rueda; Miguel O. Arias-Estrada,,fpl2003.txt
-13,2003,paper,A Data Acquisition Reconfigurable Coprocessor for Virtual Instrumentation Applications,María Dolores Valdés; María José Moure; Camilo Quintáns; Enrique Mandado,,fpl2003.txt
-13,2003,paper,Evaluation and Run-Time Optimization of On-chip Communication Structures in Reconfigurable Architectures,Tudor Murgan; Mihail Petrov; Alberto García Ortiz; Ralf Ludewig; Peter Zipf; Thomas Hollstein; Manfred Glesner; Bernard Ölkrug; Jörg Brakensiek,,fpl2003.txt
-13,2003,paper,A Controlled Data-Path Allocation Model for Dynamic Run-Time Reconfiguration of FPGA Devices,Dylan Carline; Paul Coulton,,fpl2003.txt
-13,2003,paper,Architecture Template and Design Flow to Support Applications Parallelism on Reconfigurable Platforms,Sergei Sawitzki; Rainer G. Spallek,,fpl2003.txt
-13,2003,paper,Efficient Implementation of the Singular Value Decomposition on a Reconfigurable System,Christophe Bobda; Klaus Danne; André Linarth,,fpl2003.txt
-13,2003,paper,A New Reconfigurable-Oriented Method for Canonical Basis Multiplication over a Class of Finite Fields GF(2m),José Luis Imaña; Juan Manuel Sánchez,,fpl2003.txt
-13,2003,paper,A Study on the Design of Floating-Point Functions in FPGAs,Fernando E. Ortiz; John R. Humphrey; James P. Durbano; Dennis W. Prather,,fpl2003.txt
-13,2003,paper,Design and Implementation of RNS-Based Adaptive Filters,Javier Ramírez; Uwe Meyer-Bäse; Antonio García; Antonio Lloris-Ruíz,,fpl2003.txt
-13,2003,paper,Domain-Specific Reconfigurable Array for Distributed Arithmetic,Sami Khawam; Tughrul Arslan; Fred Westall,,fpl2003.txt
-13,2003,paper,Design and Implementation of Priority Queuing Mechanism on FPGA Using Concurrent Periodic EFSMs and Parametric Model Checking,Tomoya Kitani; Yoshifumi Takamoto; Isao Naka; Keiichi Yasumoto; Akio Nakata; Teruo Higashino,,fpl2003.txt
-13,2003,paper,Custom Tag Computation Circuit for a 10Gbps SCFQ Scheduler,Brendan McAllister; Sakir Sezer; Ciaran Toal,,fpl2003.txt
-13,2003,paper,Exploiting Stateful Inspection of Network Security in Reconfigurable Hardware,Shaomeng Li; Jim Tørresen; Oddvar Søråsen,,fpl2003.txt
-13,2003,paper,Propose of a Hardware Implementation for Fingerprint Systems,Vanderlei Bonato; Rolf Fredi Molz; João Carlos Furtado; Marcos Flôres Ferrão; Fernando Moraes,,fpl2003.txt
-13,2003,paper,APPLES: A Full Gate-Timing FPGA-Based Hardware Simulator,Damian Dalton; Vivian Bessler; Jeffrey Griffiths; Andrew McCarthy; Abhay Vadher; Rory O'Kane; Rob Quigley; Declan O'Connor,,fpl2003.txt
-13,2003,paper,"Designing, Scheduling, and Allocating Flexible Arithmetic Components",Vinu Vijay Kumar; John C. Lach,,fpl2003.txt
-13,2003,paper,UNSHADES-1: An Advanced Tool for In-System Run-Time Hardware Debugging,Miguel Angel Aguirre Echánove; Jonathan Noel Tombs; Antonio Jesús Torralba Silgado; Leopoldo García Franquelo,,fpl2003.txt
+13,2003,session,Plenary 1,,,fpl2003.txt
+13,2003,keynote,Rapid Chip - FPGA Killer,Ronnie Vasishta,Plenary 1,fpl2003.txt
+13,2003,session,Session 2A: Technologies & Trends,,,fpl2003.txt
+13,2003,paper,Reconfigurable Circuits Using Hybrid Hall Effect Devices,Steve Ferrera; Nicholas P. Carter,Session 2A: Technologies & Trends,fpl2003.txt
+13,2003,paper,"Gigahertz FPGA by SiGe BiCMOS Technology for Low Power, High Speed Computing with 3-D Memory",Chao You; Jong-Ru Guo; Russell P. Kraft; Michael Chu; Robert W. Heikaus; Okan Erdogan; Peter F. Curran; Bryan S. Goda; Kuan Zhou; John F. McDonald,Session 2A: Technologies & Trends,fpl2003.txt
+13,2003,session,Session 2B: Communications Applications,,,fpl2003.txt
+13,2003,paper,Implementing an OFDM Receiver on the RaPiD Reconfigurable Architecture,Carl Ebeling; Chris Fisher; Guanbin Xing; Manyuan Shen; Hui Liu,Session 2B: Communications Applications,fpl2003.txt
+13,2003,paper,Symbol Timing Synchronization in FPGA-Based Software Radios: Application to DVB-S,Francisco Cardells-Tormo; Javier Valls-Coquillat; Vicenc Almenar-Terre,Session 2B: Communications Applications,fpl2003.txt
+13,2003,session,Session 2C: High Level Design Tools,,,fpl2003.txt
+13,2003,paper,An Algorithm Designer's Workbench for Platform FPGA's,Sumit Mohanty; Viktor K. Prasanna,Session 2C: High Level Design Tools,fpl2003.txt
+13,2003,paper,Prototyping for the Concurrent Development,Ludovico de Souza; Philip J. Ryan; Jason Crawford; Kevin Wong; Gregory B. Zyner; Tom McDermott,Session 2C: High Level Design Tools,fpl2003.txt
+13,2003,session,Poster session P2A: Technologies & Trends,,,fpl2003.txt
+13,2003,poster,Adaptive Real-Time Systems and the FPAA,Stuart Colsell; Reuben Edwards,Poster session P2A: Technologies & Trends,fpl2003.txt
+13,2003,poster,Challenges and Successes in Space Based Reconfigurable Computing,Mark E. Dunham; Michael P. Caffrey; Paul S. Graham,Poster session P2A: Technologies & Trends,fpl2003.txt
+13,2003,poster,Adaptive Processor: A Dynamically Reconfiguration Technology for Stream Processing,Shigeyuki Takano,Poster session P2A: Technologies & Trends,fpl2003.txt
+13,2003,poster,Design and Simulation of Datapath/Local Memory Reconfigurable System,Chris Papachristou; Ram Vijayakumar; Frank Wolff,Poster session P2A: Technologies & Trends,fpl2003.txt
+13,2003,session,Poster session P2B: Applications,,,fpl2003.txt
+13,2003,poster,Efficient Reconfigurable Logic Circuits for Matching Complex Network Intrusion Detection Patterns,Christopher R. Clark; David E. Schimmel,Poster session P2B: Applications,fpl2003.txt
+13,2003,poster,FPGAs for High Accuracy Clock Synchronization over Ethernet Networks,Roland Höller,Poster session P2B: Applications,fpl2003.txt
+13,2003,poster,Project of IPv6 Router with FPGA Hardware Accelerator,Jiri Novotný; Otto Fucík; David Antos,Poster session P2B: Applications,fpl2003.txt
+13,2003,poster,A TCP/IP Based Multi-device Programming Circuit,David V. Schuehler; Harvey Ku; John W. Lockwood,Poster session P2B: Applications,fpl2003.txt
+13,2003,session,Poster session P2C: Tools,,,fpl2003.txt
+13,2003,poster,Design Flow for Efficient FPGA Reconfiguration,Richard H. Turner; Roger F. Woods,Poster session P2C: Tools,fpl2003.txt
+13,2003,poster,High-Level Design Tools for FPGA-Based Combinatorial Accelerators,Valery Sklyarov; Iouliia Skliarova; Pedro Almeida; Manuel Almeida,Poster session P2C: Tools,fpl2003.txt
+13,2003,poster,Using System Generator to Design a Reconfigurable Video Encryption System,Daniel Denning; Neil Harold; Malachy Devlin; James Irvine,Poster session P2C: Tools,fpl2003.txt
+13,2003,poster,MATLAB/Simulink Based Methodology for Rapid-FPGA-Prototyping,Miroslav Lícko; Jan Schier; Milan Tichý; Markus Kühl,Poster session P2C: Tools,fpl2003.txt
+13,2003,session,Session 3A: Reconfigurable Architectures,,,fpl2003.txt
+13,2003,paper,ADRES: An Architecture with Tightly Coupled VLIW Processor and Coarse-Grained Reconfigurable Matrix,Bingfeng Mei; Serge Vernalde; Diederik Verkest; Hugo De Man; Rudy Lauwereins,Session 3A: Reconfigurable Architectures,fpl2003.txt
+13,2003,paper,Inter-processor Connection Reconfiguration Based on Dynamic Look-Ahead Control of Multiple Crossbar Switches,Eryk Laskowski; Marek S. Tudruj,Session 3A: Reconfigurable Architectures,fpl2003.txt
+13,2003,paper,Arbitrating Instructions in an pmu-Coded CCM,Georgi Kuzmanov; Stamatis Vassiliadis,Session 3A: Reconfigurable Architectures,fpl2003.txt
+13,2003,session,Session 3B: Cryptographic Applications,,,fpl2003.txt
+13,2003,paper,How Secure Are FPGAs in Cryptographic Applications?,Thomas J. Wollinger; Christof Paar,Session 3B: Cryptographic Applications,fpl2003.txt
+13,2003,paper,FPGA Implementations of the RC6 Block Cipher,Jean-Luc Beuchat,Session 3B: Cryptographic Applications,fpl2003.txt
+13,2003,paper,Very High Speed 17 Gbps SHACAL Encryption Architecture,Máire O'Neill; John V. McCanny,Session 3B: Cryptographic Applications,fpl2003.txt
+13,2003,session,Session 3C: Place & Route Tools,,,fpl2003.txt
+13,2003,paper,Track Placement: Orchestrating Routing Structures to Maximize Routability,Katherine Compton; Scott Hauck,Session 3C: Place & Route Tools,fpl2003.txt
+13,2003,paper,Quark Routing,Sean T. McCulloch; James P. Cohoon,Session 3C: Place & Route Tools,fpl2003.txt
+13,2003,paper,Global Routing for Lookup-Table Based FPGAs Using Genetic Algorithms,Jorge Barreiros; Ernesto Costa,Session 3C: Place & Route Tools,fpl2003.txt
+13,2003,session,Session 4A: Multi-context FPGA,,,fpl2003.txt
+13,2003,paper,Virtualizing Hardware with Multi-context Reconfigurable Arrays,Rolf Enzler; Christian Plessl; Marco Platzner,Session 4A: Multi-context FPGA,fpl2003.txt
+13,2003,paper,A Dynamically Adaptive Switching Fabric on a Multicontext Reconfigurable Device,Hideharu Amano; Akiya Jouraku; Kenichiro Anjo,Session 4A: Multi-context FPGA,fpl2003.txt
+13,2003,paper,Reducing the Configuration Loading Time of a Coarse Grain Multicontext Reconfigurable Device,Toshiro Kitaoka; Hideharu Amano; Kenichiro Anjo,Session 4A: Multi-context FPGA,fpl2003.txt
+13,2003,session,Session 4B: Cryptographic Applications,,,fpl2003.txt
+13,2003,paper,Design Strategies and Modified Descriptions to Optimize Cipher FPGA Implementations: Fast and Compact Results for DES and Triple-DES,Gaël Rouvroy; François-Xavier Standaert; Jean-Jacques Quisquater; Jean-Didier Legat,Session 4B: Cryptographic Applications,fpl2003.txt
+13,2003,paper,Using Partial Reconfiguration in Cryptographic Applications: An Implementation of the IDEA Algorithm,Iván González; Sergio López-Buedo; Francisco J. Gomez-Arribas; Javier Martínez,Session 4B: Cryptographic Applications,fpl2003.txt
+13,2003,paper,An Implementation Comparison of an IDEA Encryption Cryptosystem on Two General-Purpose Reconfigurable Computers,Allen Michalski; Kris Gaj; Tarek A. El-Ghazawi,Session 4B: Cryptographic Applications,fpl2003.txt
+13,2003,session,Session 4C: Low Power Issues,,,fpl2003.txt
+13,2003,paper,"Data Processing System With Self-reconfigurable Architecture, for Low Cost, Low Power Applications",Michael G. Lorenz; Luis Mengibar; Luis Entrena; Raul Sánchez-Reillo,Session 4C: Low Power Issues,fpl2003.txt
+13,2003,paper,Low Power Coarse-Grained Reconfigurable Instruction Set Processor,Francisco Barat; Murali Jayapala; Tom Vander Aa; Rudy Lauwereins; Geert Deconinck; Henk Corporaal,Session 4C: Low Power Issues,fpl2003.txt
+13,2003,paper,Encoded-Low Swing Technique for Ultra Low Power Interconnect,Rohini Krishnan; José Pineda de Gyvez; Harry J. M. Veendrick,Session 4C: Low Power Issues,fpl2003.txt
+13,2003,session,Poster session P4A: FPGA Implementations,,,fpl2003.txt
+13,2003,poster,DIGIMOD: A Tool to Implement FPGA-Based Digital IF and Baseband Modems,José Marín-Roig; Vicente Torres-Carot; Ma José Canet; Asuncion Perez-Pascual; Trinidad Sansaloni; Francisco Cardells-Tormo; Fabian Angarita; Felip Vicedo; Vicenc Almenar-Terre; Javier Valls-Coquillat,Poster session P4A: FPGA Implementations,fpl2003.txt
+13,2003,poster,FPGA Implementation of a Maze Routing Accelerator,John A. Nestor,Poster session P4A: FPGA Implementations,fpl2003.txt
+13,2003,poster,Model Checking Reconfigurable Processor Configurations for Safety Properties,John Cochran; Deepak Kapur; Darko Stefanovic,Poster session P4A: FPGA Implementations,fpl2003.txt
+13,2003,poster,A Statistical Analysis Tool for FPLD Architectures,Renqiu Huang; Tommy Cheung; Ted Chi-Wah Kok,Poster session P4A: FPGA Implementations,fpl2003.txt
+13,2003,session,Poster session P4B: Video & Image Applications,,,fpl2003.txt
+13,2003,poster,FPGA-Implementation of Signal Processing Algorithms for Video Based Industrial Safety Applications,Jörg Velten; Anton Kummert,Poster session P4B: Video & Image Applications,fpl2003.txt
+13,2003,poster,Configurable Hardware Architecture for Real-Time Window-Based Image Processing,César Torres-Huitzil; Miguel O. Arias-Estrada,Poster session P4B: Video & Image Applications,fpl2003.txt
+13,2003,poster,An FPGA-Based Image Connected Component Labeller,Khaled Benkrid; S. Sukhsawas; Danny Crookes; Abdsamad Benkrid,Poster session P4B: Video & Image Applications,fpl2003.txt
+13,2003,poster,FPGA Implementation of Adaptive Non-linear Predictors for Video Compression,Rafael Gadea Gironés; Agustín Ramírez-Agundis; Joaquín Cerdá-Boluda; Ricardo José Colom-Palero,Poster session P4B: Video & Image Applications,fpl2003.txt
+13,2003,session,Poster session P4C: Reconfigurable & Low Power Systems,,,fpl2003.txt
+13,2003,poster,Reconfigurable Systems in Education,Valery Sklyarov; Iouliia Skliarova,Poster session P4C: Reconfigurable & Low Power Systems,fpl2003.txt
+13,2003,poster,Data Dependent Circuit Design: A Case Study,Shoji Yamamoto; Shuichi Ichikawa; Hiroshi Yamamoto,Poster session P4C: Reconfigurable & Low Power Systems,fpl2003.txt
+13,2003,poster,"Design of a Power Conscious, Customizable CDMA Receiver",Maurizio Martina; Andrea Molino; Mario Nicola; Fabrizio Vacca,Poster session P4C: Reconfigurable & Low Power Systems,fpl2003.txt
+13,2003,poster,Power-Efficient Implementations of Multimedia Applications on Reconfigurable Platforms,Konstantinos Tatas; Kostas Siozios; Dimitrios Soudris; Adonios Thanailakis,Poster session P4C: Reconfigurable & Low Power Systems,fpl2003.txt
+13,2003,session,Session 5A: Run-time Reconfiguration,,,fpl2003.txt
+13,2003,paper,Building Run-Time Reconfigurable Systems from Tiles,Gareth Lee; George J. Milne,Session 5A: Run-time Reconfiguration,fpl2003.txt
+13,2003,paper,Exploiting Redundancy to Speedup Reconfiguration of an FPGA,Irwin Kennedy,Session 5A: Run-time Reconfiguration,fpl2003.txt
+13,2003,paper,Run-Time Exchange of Mechatronic Controllers Using Partial Hardware Reconfiguration,Klaus Danne; Christophe Bobda; Heiko Kalte,Session 5A: Run-time Reconfiguration,fpl2003.txt
+13,2003,session,Session 5B: Cryptographic Applications,,,fpl2003.txt
+13,2003,paper,Efficient Modular-Pipelined AES Implemenation in Counter Mode on ALTERA FPGA,François Charot; Eslam Yahya; Charles Wagner,Session 5B: Cryptographic Applications,fpl2003.txt
+13,2003,paper,"An FPGA-Based Performance Analysis of the Unrolling, Tiling, and Pipelining of the AES Algorithm",Giacinto Paolo Saggese; Antonino Mazzeo; Nicola Mazzocca; Antonio G. M. Strollo,Session 5B: Cryptographic Applications,fpl2003.txt
+13,2003,paper,Two Approaches for a Single-Chip FPGA Implementation of an Encryptor/Decryptor AES Core,Nazar Abbas Saqib; Francisco Rodríguez-Henríquez; Arturo Díaz-Pérez,Session 5B: Cryptographic Applications,fpl2003.txt
+13,2003,session,Session 5C: Compilation Tools,,,fpl2003.txt
+13,2003,paper,Performance and Area Modeling of Cmplete FPGA Designs in the Presence of Loop Transformations,K. R. Shesha Shayee; Joonseok Park; Pedro C. Diniz,Session 5C: Compilation Tools,fpl2003.txt
+13,2003,paper,Branch Optimisation Techniques for Hardware Compilation,Henry Styles; Wayne Luk,Session 5C: Compilation Tools,fpl2003.txt
+13,2003,paper,A Model for Hardware Realization of Kernel Loops,Jirong Liao; Weng-Fai Wong; Tulika Mitra,Session 5C: Compilation Tools,fpl2003.txt
+13,2003,session,Plenary 2,,,fpl2003.txt
+13,2003,keynote,Plenary talk of FPL 2003 (title not in the programme),Mike Butts,Plenary 2,fpl2003.txt
+13,2003,session,Session 7A: Asychronous Techniques,,,fpl2003.txt
+13,2003,paper,Programmable Asynchronous Pipeline Arrays,John Teifel; Rajit Manohar,Session 7A: Asychronous Techniques,fpl2003.txt
+13,2003,paper,Globally Asynchronous Locally Synchronous FPGA Architectures,Andrew Royal; Peter Y. K. Cheung,Session 7A: Asychronous Techniques,fpl2003.txt
+13,2003,session,Session 7B: Biological Related Applications,,,fpl2003.txt
+13,2003,paper,Case Study of a Functional Genomics Application,Tom Van Court; Martin C. Herbordt; Richard J. Barton,Session 7B: Biological Related Applications,fpl2003.txt
+13,2003,paper,A Smith-Waterman Systolic Cell,Chi Wai Yu; K. H. Kwong; Kin-Hong Lee; Philip Heng Wai Leong,Session 7B: Biological Related Applications,fpl2003.txt
+13,2003,session,Session 7C: Codesign,,,fpl2003.txt
+13,2003,paper,Software Decelerators,Eric Keller; Gordon J. Brebner; Philip James-Roxby,Session 7C: Codesign,fpl2003.txt
+13,2003,paper,A Unified Codesign Run-Time Environment for the UltraSONIC Reconfigurable Computer,Theerayod Wiangtong; Peter Y. K. Cheung; Wayne Luk,Session 7C: Codesign,fpl2003.txt
+13,2003,session,Poster session P7A: Design Techniques,,,fpl2003.txt
+13,2003,poster,A VHDL Library to Analyse Fault Tolerant Techniques,Pilar Martínez Ortigosa; O. López; R. Estrada; Inmaculada García; Ester M. Garzón,Poster session P7A: Design Techniques,fpl2003.txt
+13,2003,poster,Constrained FPGA Placement Algorithms for Timing Optimization,Deshanand P. Singh; Paul McHardy; Chris Sanford; Gabriel Quan; Terry P. Borer; Stephen Dean Brown,Poster session P7A: Design Techniques,fpl2003.txt
+13,2003,poster,Hardware Design with a Scripting Language,Per Haglund; Oskar Mencer; Wayne Luk; Benjamin Tai,Poster session P7A: Design Techniques,fpl2003.txt
+13,2003,poster,Testable Clock Routing Architecture for Field Programmable Gate Arrays,L. Kalyan Kumar; Amol J. Mupid; Aditya S. Ramani; V. Kamakoti,Poster session P7A: Design Techniques,fpl2003.txt
+13,2003,session,Poster session P7B: Neural & Biological Applications,,,fpl2003.txt
+13,2003,poster,FPGA Implemenation of Multi-layer Perceptrons for Speech Recognition,Eva M. Ortigosa; Pilar Martínez Ortigosa; Antonio Cañas; Eduardo Ros; Rodrigo Agís; Julio Ortega,Poster session P7B: Neural & Biological Applications,fpl2003.txt
+13,2003,poster,FPGA Based High Density Spiking Neural Network Array,Juan M. Xicoténcatl Pérez; Miguel O. Arias-Estrada,Poster session P7B: Neural & Biological Applications,fpl2003.txt
+13,2003,poster,FPGA-Based Computation of Free-Form Deformations,Jun Jiang; Wayne Luk; Daniel Rueckert,Poster session P7B: Neural & Biological Applications,fpl2003.txt
+13,2003,poster,FPGA Implementations of Neural Networks - A Survey of a Decade of Progress,Jihan Zhu; Peter Sutton,Poster session P7B: Neural & Biological Applications,fpl2003.txt
+13,2003,session,Poster session P7C: Codesign & Embedded Systems,,,fpl2003.txt
+13,2003,poster,FPGA-Based Hardware/Software CoDesign of an Expert System Shell,Aurel Netin; Dumitru Roman; Octavian Cret; Kalman Pusztai; Lucia Vacariu,Poster session P7C: Codesign & Embedded Systems,fpl2003.txt
+13,2003,poster,Cluster-Driven Hardware/Software Partitioning and Scheduling Approach for a Reconfigurable Computer System,Theerayod Wiangtong; Peter Y. K. Cheung; Wayne Luk,Poster session P7C: Codesign & Embedded Systems,fpl2003.txt
+13,2003,poster,Hardware-Software Codesign in Embedded Asymmetric Cryptographiy Application - A Case Study,Martin Simka; Viktor Fischer; Milos Drutarovský,Poster session P7C: Codesign & Embedded Systems,fpl2003.txt
+13,2003,poster,On-chip and Off-chip Real-Time Debugging for Remotely-Accessed Embedded Programmable Systems,Jim Harkin; Michael J. Callaghan; Chris Peters; T. Martin McGinnity; Liam P. Maguire,Poster session P7C: Codesign & Embedded Systems,fpl2003.txt
+13,2003,session,Session 8A: Reconfigurable Fabrics,,,fpl2003.txt
+13,2003,paper,Extra-dimensional Island-Style FPGAs,Herman Schmit,Session 8A: Reconfigurable Fabrics,fpl2003.txt
+13,2003,paper,Using Multiplexers for Control and Data in D-Fabrix,Tony Stansfield,Session 8A: Reconfigurable Fabrics,fpl2003.txt
+13,2003,paper,Heterogeneous Logic Block Architectures for Via-Patterned Programmable Fabrics,Aneesh Koorapaty; Lawrence T. Pileggi; Herman Schmit,Session 8A: Reconfigurable Fabrics,fpl2003.txt
+13,2003,session,Session 8B: Image Processing Applications,,,fpl2003.txt
+13,2003,paper,A Real-Time Visualization System for PIV,Toshihito Fujiwara; Kenji Fujimoto; Tsutomu Maruyama,Session 8B: Image Processing Applications,fpl2003.txt
+13,2003,paper,A Real-Time Stereo Vision System with FPGA,Yosuke Miyajima; Tsutomu Maruyama,Session 8B: Image Processing Applications,fpl2003.txt
+13,2003,paper,Synthesizing on a Reconfigurable Chip an Autonomous Robot Image Processing System,Jose Antonio Boluda; Fernando Pardo,Session 8B: Image Processing Applications,fpl2003.txt
+13,2003,session,Session 8C: Sat Techniques,,,fpl2003.txt
+13,2003,paper,Reconfigurable Hardware SAT Solvers: A Survey of Systems,Iouliia Skliarova; António de Brito Ferrari,Session 8C: Sat Techniques,fpl2003.txt
+13,2003,paper,Fault Tolerances Analysis of Distributed Reconfigurable Systems Using SAT-Based Techniques,Rainer Feldmann; Christian Haubelt; Burkhard Monien; Jürgen Teich,Session 8C: Sat Techniques,fpl2003.txt
+13,2003,paper,Hardware Implementations of Real-Time Reconfigurable WSAT Variants,Roland H. C. Yap; Stella Z. Q. Wang; Martin Henz,Session 8C: Sat Techniques,fpl2003.txt
+13,2003,session,Session 9A: Application Specific Architectures,,,fpl2003.txt
+13,2003,paper,Core-Based Reusable Architecture for Slave Circuits with Extensive Data Exchange Requirements,Unai Bidarte; Armando Astarloa; Aitzol Zuloaga; Jaime Jimenez; Iñigo Martínez de Alegría,Session 9A: Application Specific Architectures,fpl2003.txt
+13,2003,paper,Time and Energy Efficient Matrix Factorization Using FPGAs,Seonil Choi; Viktor K. Prasanna,Session 9A: Application Specific Architectures,fpl2003.txt
+13,2003,paper,Improving DSP Performance with a Small Amount of Field Programmable Logic,John Y. Oliver; Venkatesh Akella,Session 9A: Application Specific Architectures,fpl2003.txt
+13,2003,session,Session 9B: DSP Applications,,,fpl2003.txt
+13,2003,paper,Fully Parameterized Discrete Wavelet Packet Transform Architecture Oriented to FPGA,Guillermo Payá Vayá; Marcos Martínez Peiró; Francisco José Ballester-Merelo; Francisco José Mora Mas,Session 9B: DSP Applications,fpl2003.txt
+13,2003,paper,"An FPGA System for the High Speed Extraction, Normalization and Classification of Moment Descriptors",Stavros Paschalakis; Peter Lee; Miroslaw Bober,Session 9B: DSP Applications,fpl2003.txt
+13,2003,paper,Design and Implementation of a Novel FIR Filter Architecture with Boundary Handling on Xilinx VIRTEX FPGAs,Abdsamad Benkrid; Khaled Benkrid; Danny Crookes,Session 9B: DSP Applications,fpl2003.txt
+13,2003,session,Session 9C: Dynamic Reconfiguration,,,fpl2003.txt
+13,2003,paper,A Self-reconfiguring Platform,Brandon Blodget; Philip James-Roxby; Eric Keller; Scott McMillan; Prasanna Sundararajan,Session 9C: Dynamic Reconfiguration,fpl2003.txt
+13,2003,paper,Heuristics for Onine Scheduling Real-Time Tasks to Partially Reconfigurable Devices,Christoph Steiger; Herbert Walder; Marco Platzner,Session 9C: Dynamic Reconfiguration,fpl2003.txt
+13,2003,paper,Run-Time Minimization of Reconfiguration Overhead in Dynamically Reconfigurable Systems,Javier Resano; Daniel Mozos; Diederik Verkest; Serge Vernalde; Francky Catthoor,Session 9C: Dynamic Reconfiguration,fpl2003.txt
+13,2003,session,Poster session P9A: Reconfigurable Systems & Architectures,,,fpl2003.txt
+13,2003,poster,VIDEO ACQUISITION AND MEMORIZATION ON EXCALIBUR SYSTEM,Fahmi Ghozzi; Patrice Nouel; Philippe Marchegay,Poster session P9A: Reconfigurable Systems & Architectures,fpl2003.txt
+13,2003,poster,Fast Region Labeling on the Reconfigurable Platform ACE-V,Christian Schmidt; Andreas Koch,Poster session P9A: Reconfigurable Systems & Architectures,fpl2003.txt
+13,2003,poster,Modified Fuzzy C-Means Clustering Algorithm for Real-Time Applications,Jesús Lázaro; Jagoba Arias; José Luis Martín; Carlos Cuadrado,Poster session P9A: Reconfigurable Systems & Architectures,fpl2003.txt
+13,2003,poster,Reconfigurable Hybrid Architecture for Web Applications,David Rodríguez Lozano; Juan Manuel Sánchez-Pérez; Juan Antonio Gómez Pulido,Poster session P9A: Reconfigurable Systems & Architectures,fpl2003.txt
+13,2003,session,Poster session P9B: DSP Applications,,,fpl2003.txt
+13,2003,poster,FPGA Implementation of the Adpaptive Lattice Filter,Antonin Hermanek; Zdenek Pohl; Jiri Kadlec,Poster session P9B: DSP Applications,fpl2003.txt
+13,2003,poster,Specifying Control Logic for DSP Applications in FPGA,Jonathan Ballagh; James Hwang; H. Ma; Brent Milne; Nabeel Shirazi; Vinay Singh; Jeffrey D. Stroomer,Poster session P9B: DSP Applications,fpl2003.txt
+13,2003,poster,FPGA Processor for Real-Time Optical Flow Computation,Selene Maya-Rueda; Miguel O. Arias-Estrada,Poster session P9B: DSP Applications,fpl2003.txt
+13,2003,poster,A Data Acquisition Reconfigurable Coprocessor for Virtual Instrumentation Applications,María Dolores Valdés; María José Moure; Camilo Quintáns; Enrique Mandado,Poster session P9B: DSP Applications,fpl2003.txt
+13,2003,session,Poster session P9C: Dynamic Reconfiguration,,,fpl2003.txt
+13,2003,poster,Evaluation and Run-Time Optimization of On-chip Communication Structures in Reconfigurable Architectures,Tudor Murgan; Mihail Petrov; Alberto García Ortiz; Ralf Ludewig; Peter Zipf; Thomas Hollstein; Manfred Glesner; Bernard Ölkrug; Jörg Brakensiek,Poster session P9C: Dynamic Reconfiguration,fpl2003.txt
+13,2003,poster,A Controlled Data-Path Allocation Model for Dynamic Run-Time Reconfiguration of FPGA Devices,Dylan Carline; Paul Coulton,Poster session P9C: Dynamic Reconfiguration,fpl2003.txt
+13,2003,poster,Architecture Template and Design Flow to Support Applications Parallelism on Reconfigurable Platforms,Sergei Sawitzki; Rainer G. Spallek,Poster session P9C: Dynamic Reconfiguration,fpl2003.txt
+13,2003,poster,Efficient Implementation of the Singular Value Decomposition on a Reconfigurable System,Christophe Bobda; Klaus Danne; André Linarth,Poster session P9C: Dynamic Reconfiguration,fpl2003.txt
+13,2003,session,Session 10A: SOC Architectures,,,fpl2003.txt
+13,2003,paper,Networks on Chip as Hardware Components of an OS for Reconfigurable Systems,Théodore Marescaux; Jean-Yves Mignolet; T. Andrei Bartic; W. Moffat; Diederik Verkest; Serge Vernalde; Rudy Lauwereins,Session 10A: SOC Architectures,fpl2003.txt
+13,2003,paper,A Reconfigurable Platform for Real-Time Embedded Video Image Processing,Pete Sedcole; Peter Y. K. Cheung; George A. Constantinides; Wayne Luk,Session 10A: SOC Architectures,fpl2003.txt
+13,2003,session,Session 10B: Emulation,,,fpl2003.txt
+13,2003,paper,Emulation-Based Analysis of Soft Errors in Deep Sub-micron Circuits,Matteo Sonza Reorda; Massimo Violante,Session 10B: Emulation,fpl2003.txt
+13,2003,paper,HW-Driven Emulation with Automatic Interface Generation,Mustafa Çakir; Eike Grimpe; Wolfgang Nebel,Session 10B: Emulation,fpl2003.txt
+13,2003,session,Session 10C: Cache Design,,,fpl2003.txt
+13,2003,paper,Implementation of HW$im - A Real-Time Configurable Cache Simulator,Shih-Lien Lu; Konrad Lai,Session 10C: Cache Design,fpl2003.txt
+13,2003,paper,The Bank Nth Chance Replacement Policy for FPGA-Based CAMs,Paul Berube; Ashley Zinyk; José Nelson Amaral; Mike H. MacGregor,Session 10C: Cache Design,fpl2003.txt
+13,2003,session,Plenary 3,,,fpl2003.txt
+13,2003,keynote,Tricks of the Trade,Peter Alfke,Plenary 3,fpl2003.txt
+13,2003,session,Session 12A: Arithmetics,,,fpl2003.txt
+13,2003,paper,Variable Precision Multipliers for FPGA-Based Reconfigurable Computing Systems,Pasquale Corsonello; Stefania Perri; Maria Antonia Iachino; Giuseppe Cocorullo,Session 12A: Arithmetics,fpl2003.txt
+13,2003,paper,A New Arithmetic Unit in GF(2m) for Reconfigurable Hardware Implementation,Chang Hoon Kim; Soonhak Kwon; Jong Jin Kim; Chun Pyo Hong,Session 12A: Arithmetics,fpl2003.txt
+13,2003,session,Session 12B: Biologically Inspired FPGA,,,fpl2003.txt
+13,2003,paper,A Dynamic Routing Algorithm for a Bio-inspired Reconfigurable Circuit,Yann Thoma; Eduardo Sanchez; Juan-Manuel Moreno Aróstegui; Gianluca Tempesti,Session 12B: Biologically Inspired FPGA,fpl2003.txt
+13,2003,paper,An FPL Bioinspired Visual Encoding System to Stimulate Cortical Neurons in Real-Time,Leonel Sousa; Pedro Tomás; Francisco J. Pelayo; Antonio Martínez-Álvarez; Christian A. Morillas; Samuel F. Romero,Session 12B: Biologically Inspired FPGA,fpl2003.txt
+13,2003,session,Session 12C: Power Issues,,,fpl2003.txt
+13,2003,paper,Power Analysis of FPGAs: How Practical is the Attack?,François-Xavier Standaert; Loïc van Oldeneel tot Oldenzeel; David Samyde; Jean-Jacques Quisquater,Session 12C: Power Issues,fpl2003.txt
+13,2003,paper,A Power-Scalable Motion Estimation Architecture for Energy Constrained Applications,Maurizio Martina; Andrea Molino; Federico Quaglio; Fabrizio Vacca,Session 12C: Power Issues,fpl2003.txt
+13,2003,session,Poster session P12A: Arithmetics,,,fpl2003.txt
+13,2003,poster,A New Reconfigurable-Oriented Method for Canonical Basis Multiplication over a Class of Finite Fields GF(2m),José Luis Imaña; Juan Manuel Sánchez,Poster session P12A: Arithmetics,fpl2003.txt
+13,2003,poster,A Study on the Design of Floating-Point Functions in FPGAs,Fernando E. Ortiz; John R. Humphrey; James P. Durbano; Dennis W. Prather,Poster session P12A: Arithmetics,fpl2003.txt
+13,2003,poster,Design and Implementation of RNS-Based Adaptive Filters,Javier Ramírez; Uwe Meyer-Bäse; Antonio García; Antonio Lloris-Ruíz,Poster session P12A: Arithmetics,fpl2003.txt
+13,2003,poster,Domain-Specific Reconfigurable Array for Distributed Arithmetic,Sami Khawam; Tughrul Arslan; Fred Westall,Poster session P12A: Arithmetics,fpl2003.txt
+13,2003,session,Poster session P12B: Design & Implementations,,,fpl2003.txt
+13,2003,poster,Design and Implementation of Priority Queuing Mechanism on FPGA Using Concurrent Periodic EFSMs and Parametric Model Checking,Tomoya Kitani; Yoshifumi Takamoto; Isao Naka; Keiichi Yasumoto; Akio Nakata; Teruo Higashino,Poster session P12B: Design & Implementations,fpl2003.txt
+13,2003,poster,Custom Tag Computation Circuit for a 10Gbps SCFQ Scheduler,Brendan McAllister; Sakir Sezer; Ciaran Toal,Poster session P12B: Design & Implementations,fpl2003.txt
+13,2003,poster,Exploiting Stateful Inspection of Network Security in Reconfigurable Hardware,Shaomeng Li; Jim Tørresen; Oddvar Søråsen,Poster session P12B: Design & Implementations,fpl2003.txt
+13,2003,poster,Propose of a Hardware Implementation for Fingerprint Systems,Vanderlei Bonato; Rolf Fredi Molz; João Carlos Furtado; Marcos Flôres Ferrão; Fernando Moraes,Poster session P12B: Design & Implementations,fpl2003.txt
+13,2003,session,Poster session P12C: Design & Implementations,,,fpl2003.txt
+13,2003,poster,Massively Parallel Wireless Reconfigurable Processor Architecture and Programming,Konstantinos Sarrigeorgidis; Jan M. Rabaey,Poster session P12C: Design & Implementations,fpl2003.txt
+13,2003,poster,APPLES: A Full Gate-Timing FPGA-Based Hardware Simulator,Damian Dalton; Vivian Bessler; Jeffrey Griffiths; Andrew McCarthy; Abhay Vadher; Rory O'Kane; Rob Quigley; Declan O'Connor,Poster session P12C: Design & Implementations,fpl2003.txt
+13,2003,poster,"Designing, Scheduling, and Allocating Flexible Arithmetic Components",Vinu Vijay Kumar; John C. Lach,Poster session P12C: Design & Implementations,fpl2003.txt
+13,2003,poster,UNSHADES-1: An Advanced Tool for In-System Run-Time Hardware Debugging,Miguel Angel Aguirre Echánove; Jonathan Noel Tombs; Antonio Jesús Torralba Silgado; Leopoldo García Franquelo,Poster session P12C: Design & Implementations,fpl2003.txt
+13,2003,session,Session 13A: SOC Designs,,,fpl2003.txt
+13,2003,paper,A Novel Approach for Architectural Model Characterization. An Example through the Systolic Ring,Pascal Benoit; Gilles Sassatelli; Lionel Torres; Michel Robert; Gaston Cambon; Didier Demigny,Session 13A: SOC Designs,fpl2003.txt
+13,2003,paper,A Generic Architecture for Integrated Smart Transducers,Martin Delvai; Ulrike Eisenmann; Wilfried Elmenreich,Session 13A: SOC Designs,fpl2003.txt
+13,2003,paper,Customisable Core-Based Architectures for Real-Time Motion Estimation on FPGAs,Nuno Roma; Tiago Dias; Leonel Sousa,Session 13A: SOC Designs,fpl2003.txt
+13,2003,session,Session 13B: Cellular Applications,,,fpl2003.txt
+13,2003,paper,A High Speed Computation System for 3D FCHC Lattice Gas Model with FPGA,Tomoyoshi Kobori; Tsutomu Maruyama,Session 13B: Cellular Applications,fpl2003.txt
+13,2003,paper,Implementation of ReCSiP: A ReConfigurable Cell SImulation Platform,Yasunori Osana; Tomonori Fukushima; Hideharu Amano,Session 13B: Cellular Applications,fpl2003.txt
+13,2003,paper,On the Implementation of a Margolus Neighborhood Cellular Automata on FPGA,Joaquín Cerdá; Rafael Gadea Gironés; Vicente Herrero-Bosch; Angel Sebastiá,Session 13B: Cellular Applications,fpl2003.txt
+13,2003,session,Session 13C: Arithmetics,,,fpl2003.txt
+13,2003,paper,Fast Modular Division for Application in ECC on Reconfigurable Logic,Alan Daly; William P. Marnane; Tim Kerins; Emanuel M. Popovici,Session 13C: Arithmetics,fpl2003.txt
+13,2003,paper,Non-uniform Segmentation for Hardware Function Evaluation,Dong-U Lee; Wayne Luk; John D. Villasenor; Peter Y. K. Cheung,Session 13C: Arithmetics,fpl2003.txt
+13,2003,paper,A Dual-Path Logarithmic Number System Addition/Subtraction Scheme for FPGA,Barry Lee; Neil Burgess,Session 13C: Arithmetics,fpl2003.txt
+13,2003,session,Session 14A: Fault Analysis,,,fpl2003.txt
+13,2003,paper,A Modular Reconfigurable Architecture for Efficient Fault Simulation in Digital Circuits,J. Soares Augusto; Carlos Beltrán Almeida; H. C. Campos Neto,Session 14A: Fault Analysis,fpl2003.txt
+13,2003,paper,Evaluation of Testability of Path Delay Faults for User-Configured Programmable Devices,Andrzej Krasniewski,Session 14A: Fault Analysis,fpl2003.txt
+13,2003,paper,Fault Simulation Using Partially Reconfigurable Hardware,Abilio Parreira; João Paulo Teixeira; A. Pantelimon; Marcelino B. Santos; José T. de Sousa,Session 14A: Fault Analysis,fpl2003.txt
+13,2003,paper,Switch Level Fault Emulation,Seyed Ghassem Miremadi; Ali Reza Ejlali,Session 14A: Fault Analysis,fpl2003.txt
+13,2003,session,Session 14B: Network Applications,,,fpl2003.txt
+13,2003,paper,"An Extensible, System-On-Programmable-Chip, Content-Aware Internet Firewall",John W. Lockwood; Christopher E. Neely; Christopher K. Zuver; James Moscola; Sarang Dharmapurikar; David Lim,Session 14B: Network Applications,fpl2003.txt
+13,2003,paper,IPsec-Protected Transport of HDTV over IP,Peter Bellows; Jaroslav Flidr; Ladan Gharai; Colin Perkins; Pawel Chodowiec; Kris Gaj,Session 14B: Network Applications,fpl2003.txt
+13,2003,paper,"Fast, Large-Scale String Match for a 10Gbps FPGA-Based Network Intrusion Detection System",Ioannis Sourdis; Dionisios N. Pnevmatikatos,Session 14B: Network Applications,fpl2003.txt
+13,2003,paper,Irregular Reconfigurable CAM Structures for Firewall Applications,T. K. Lee; Sherif Yusuf; Wayne Luk; Morris Sloman; Emil Lupu; Naranker Dulay,Session 14B: Network Applications,fpl2003.txt
+13,2003,session,Session 14C: High Level Tools,,,fpl2003.txt
+13,2003,paper,Compiling for the Molen Programming Paradigm,Elena Moscu Panainte; Koen Bertels; Stamatis Vassiliadis,Session 14C: High Level Tools,fpl2003.txt
+13,2003,paper,Laura: Leiden Architecture Research and Exploration Tool,Claudiu Zissulescu; Todor P. Stefanov; Bart Kienhuis; Ed F. Deprettere,Session 14C: High Level Tools,fpl2003.txt
+13,2003,paper,Communication Costs Driven Design Space Exploration for Reconfigurable Architectures,Lilian Bossuet; Guy Gogniat; Jean Luc Philippe,Session 14C: High Level Tools,fpl2003.txt
+13,2003,paper,From Algorithm Graph Specification to Automatic Synthesis of FPGA Circuit: A Seamless Flow of Graphs Transformations,Linda Kaouane; Mohamed Akil; Yves Sorel; Thierry Grandpierre,Session 14C: High Level Tools,fpl2003.txt
 14,2004,paper,Optimization Algorithms for Dynamic Reconfigurable Embedded Systems p,Ali Ahmadinia,,fpl2004.txt
 14,2004,paper,Low Power Reconfigurable Devices,Aman Gayasen,,fpl2004.txt
 14,2004,paper,Code Re-ordering for a Class of Reconfigurable Microprocessors,Brian F. Veale; John K. Antonio; Monte P. Tull,,fpl2004.txt
@@ -1386,7 +1444,7 @@ edition,year,kind,title,people,session,programme
 16,2006,session,Poster Session 1,,,fpl2006.txt
 16,2006,poster,A Flexible Implementation of a Temporal Filter with Motion Compensation,Thomas Perschke,Poster Session 1,fpl2006.txt
 16,2006,poster,A Yield and Speed Enhancement Technique Using Reconfigurable Devices Against Within-Die Variations on the Nanometer Regime,Kazutoshi Kobayashi; Manabu Kotani; Kazuya Katsuki; Y. Takatsukasa; K. Ogata; Yuuri Sugihara; Hidetoshi Onodera,Poster Session 1,fpl2006.txt
-16,2006,poster,A Dynamic Reconfigurable Fabric for Platform SoCs,Christos A. Papachristou; J. Weaver; R. Vijayakumar; Francis G. Wolff,Poster Session 1,fpl2006.txt
+16,2006,poster,A Dynamic Reconfigurable Fabric for Platform SoCs,Christos A. Papachristou; J. Weaver; Ram Vijayakumar; Francis G. Wolff,Poster Session 1,fpl2006.txt
 16,2006,poster,FPGA Implementation of 3-D Thermal Model Simulator,Fernando Pardo; Paula López; Diego Cabello; Marco Balsi,Poster Session 1,fpl2006.txt
 16,2006,poster,Secure Content Distribution System Based on Run-Time Partial Hardware Reconfiguration,Yohei Hori; Hiroyuki Yokoyama; Kenji Toda,Poster Session 1,fpl2006.txt
 16,2006,poster,Using Reconfigurable HW for High Dimensional CAF Computation,Antonin Hermanek; Michal Kunes; Michal Kvasnicka,Poster Session 1,fpl2006.txt

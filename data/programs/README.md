@@ -49,7 +49,7 @@ name is printed in two ways stays one circle.
 
 ## FPL: sessions from the programmes
 
-For FPL 2002, 2004-2009 and 2011-2026 the conference programme was read once from the conference site
+For FPL 2002-2009 and 2011-2026 the conference programme was read once from the conference site
 (or its copy on https://web.archive.org/) and saved as `data/programme/fpl<year>.json`
 (source and date inside). After `tools/import_dblp.py`, `tools/add_programme.py` rewrites the files:
 

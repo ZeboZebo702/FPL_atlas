@@ -30,7 +30,7 @@ The exact numbers of the current build are in [`data/stats.json`](data/stats.jso
   dblp files the papers of FPL 1992 under https://dblp.org/db/conf/fpga/fpga1992.html.
   `tools/import_dblp.py` turns it into one text file per year in [`data/programs/`](data/programs/).
   Keynotes and tutorials are marked as such and counted apart from the papers.
-- **Programmes** (FPL 2002, 2004-2009 and 2011-2026): sessions with their chairs, keynotes, invited and
+- **Programmes** (FPL 2002-2009 and 2011-2026): sessions with their chairs, keynotes, invited and
   industry talks, panels, poster sessions, PhD forum and demo night, from the programme pages of each
   conference (read on the conference sites or on their copies at https://web.archive.org/).
   The programme of each year, with its source, is in [`data/programme/`](data/programme/);
@@ -61,7 +61,7 @@ so that every user of dblp gets the fix.
 ## Not in yet
 
 - FPL 1991 and FPL 1993 (printed books only).
-- Sessions and session chairs before 2002, for FPL 2003 and FPL 2010; the oral sessions of FPL 2005 (only its posters and PhD forum are known).
+- Sessions before 2002 and for FPL 2010; the oral sessions of FPL 2005 (only its posters and PhD forum are known); session chairs of FPL 2002 and 2003 (not yet named in their preliminary programmes).
 - Affiliations.
 
 ## One of several conference atlases
