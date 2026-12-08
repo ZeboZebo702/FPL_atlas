@@ -30,7 +30,15 @@ The exact numbers of the current build are in [`data/stats.json`](data/stats.jso
   dblp files the papers of FPL 1992 under https://dblp.org/db/conf/fpga/fpga1992.html.
   `tools/import_dblp.py` turns it into one text file per year in [`data/programs/`](data/programs/).
   Keynotes and tutorials are marked as such and counted apart from the papers.
-  Short papers, posters, PhD forum papers and demos printed in the proceedings are counted as papers.
+- **Programmes** (FPL 2002, 2004-2009 and 2011-2026): sessions with their chairs, keynotes, invited and
+  industry talks, panels, poster sessions, PhD forum and demo night, from the programme pages of each
+  conference (read on the conference sites or on their copies at https://web.archive.org/).
+  The programme of each year, with its source, is in [`data/programme/`](data/programme/);
+  `tools/add_programme.py` puts the papers of the proceedings into their sessions and adds what only
+  the programme has. A paper shown in a poster session, the PhD forum or the demo night counts as a poster.
+  A name in a programme is joined to a dblp person when one FPL author of the years around it has
+  the same name, or one FPL author has the same first name and surname, or (except for common surnames)
+  exactly one dblp person has the same full name. Other names are shown as printed.
 - **Completeness check**: every year was compared once with Crossref (https://www.crossref.org/,
   the DOI records of the Springer and IEEE proceedings) and OpenAlex (https://openalex.org/).
   For 1992-2025 dblp lists every paper of the proceedings (the only differences are front matter:
@@ -53,8 +61,7 @@ so that every user of dblp gets the fix.
 ## Not in yet
 
 - FPL 1991 and FPL 1993 (printed books only).
-- Sessions, session chairs and keynotes (dblp lists the papers only).
-- Posters, PhD forum papers and demos are not told apart from the papers.
+- Sessions and session chairs before 2002, for FPL 2003 and FPL 2010; the oral sessions of FPL 2005 (only its posters and PhD forum are known).
 - Affiliations.
 
 ## One of several conference atlases

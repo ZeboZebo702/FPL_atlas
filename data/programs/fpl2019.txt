@@ -2,9 +2,13 @@
 # source: https://dblp.org/db/conf/fpl/
 #   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-07)
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
-# GAP: no sessions or session chairs (the proceedings list the papers only); keynotes and tutorials are marked @keynote / @talk.
-# Short papers, posters, PhD forum papers and demos printed in the proceedings are counted as papers.
 # Left out: 0 records with no authors.
+# programme: https://fpl2019.bsc.es/program (web.archive.org copy of 2021-01-25) (read 2026-12-08)
+#   sessions, chairs, keynotes, panels, posters, PhD forum and demos added by tools/add_programme.py; 71 papers of the proceedings placed in their sessions, 7 items only in the programme, 0 papers of the proceedings not named in the programme (kept at the top)
+#   Workshops and tutorials (September 12-13) are left out; PhD forum papers were short presentations and are listed as posters.
+@session Keynote | Wayne Luk {Wayne Luk Dblplxwayneluk}
+@keynote The Barcelona Supercomputing Center | Mateo Valero {Mateo Valero Dblpvxmateovalero}
+@session Session M1: FPGA Architectures & Technology | Dionisios Pnevmatikatos {Dionisios N. Pnevmatikatos Dblpaexdgjg}
 Becoming More Tolerant: Designing FPGAs for Variable Supply Voltage | Ibrahim Ahmed {Ibrahim Ahmed Dblpbicxdhciyb}; Linda L. Shen {Linda L. Shen Dblpcedxbaii}; Vaughn Betz {Vaughn Betz Dblphgxbfda}
 Bent Routing Pattern for FPGA | Xibo Sun {Xibo Sun Dblpcfcxiach}; Hao Zhou {Hao Zhou Dblpgdxhhiyi}; Lingli Wang {Lingli Wang Dblpbixgddg}
 Blocks: Redesigning Coarse Grained Reconfigurable Architectures for Energy Efficiency | Mark Wijtvliet {Mark Wijtvliet Dblpbdgxdiei}; Jos Huisken {Jos Huisken Dblpdcxghig}; Luc Waeijen {Luc Waeijen Dblpbdixcebc}; Henk Corporaal {Henk Corporaal Dblpfdxgdhf}
@@ -12,6 +16,9 @@ Timing-Aware Routing in the RapidWright Framework | Leo Liu {Leo Liu Dblpcdexabj
 Finding a Needle in the Haystack of Hardened Interconnect Patterns | Stefan Nikolic {Stefan Nikolic Dblpbfcxfgih}; Grace Zgheib {Grace Zgheib Dblpddxjcea}; Paolo Ienne {Paolo Ienne Dblpixpienne}
 Analysis of Performance Variation in 16nm FinFET FPGA Devices | Konstantinos Maragos {Konstantinos Maragos Dblpbgaxhghf}; Endri Taka {Endri Taka Dblpcfcxhgbc}; George Lentaris {George Lentaris Dblpbexdcg}; Ioannis Stratakos {Ioannis Stratakos Dblpbjexjijb}; Dimitrios Soudris {Dimitrios Soudris Dblpsxdimitriossoudris}
 Measuring Long Wire Leakage with Ring Oscillators in Cloud FPGAs | Ilias Giechaskiel {Ilias Giechaskiel Dblpbhdxabbc}; Kasper Bonne Rasmussen {Kasper Bonne Rasmussen Dblpabxehhj}; Jakub Szefer {Jakub Szefer Dblpggxichh}
+@session Keynote | Ioannis Sourdis {Ioannis Sourdis Dblpbixbfa}
+@keynote Why I Love Latency | Walid Najjar {Walid A. Najjar Dblpnxwalidanajjar}
+@session Session A1: Application Acceleration | Diana Goehringer {Diana Göhringer Dblpbdxciee}
 Runtime-Programmable Pipelines for Model Checkers on FPGAs | Mrunal Patel {Mrunal Patel Dblpbcjxcaja}; Shenghsun Cho {Shenghsun Cho Dblpcbexjibi}; Michael Ferdman {Michael Ferdman Dblpegxedhh}; Peter A. Milder {Peter A. Milder Dblpjcxbjha}
 FPGA-Based Simulated Bifurcation Machine | Kosuke Tatsumura {Kosuke Tatsumura Dblpbgbxegch}; Alexander Dixon {Alexander Dixon Dblpcfcxhhca}; Hayato Goto {Hayato Goto Dblpbjxccjf}
 On-The-Fly Parallel Data Shuffling for Graph Processing on OpenCL-Based FPGAs | Xinyu Chen {Xinyu Chen Dblpjgxddheyb}; Ronak Bajaj {Ronak Bajaj Dblpcfcxhjjd}; Yao Chen {Yao Chen Dblphaxdgcbyi}; Jiong He {Jiong He Dblpbdcxijje}; Bingsheng He {Bingsheng He Dblphxbingshenghe}; Weng-Fai Wong {Weng-Fai Wong Dblpdhxbbed}; Deming Chen {Deming Chen Dblpdhxbcde}
@@ -20,10 +27,14 @@ Accelerating Position-Aware Top-k ListNet for Ranking Under Custom Precision Reg
 Accelerating Physics Engine Components with Embedded FPGAs | Petros Toupas {Petros Toupas Dblpcfaxgfjg}; Andreas Brokalakis {Andreas Brokalakis Dblpdgxbagbd}; Ioannis Papaefstathiou {Ioannis Papaefstathiou Dblpbjxeeij}
 An FPGA-Based Architecture to Simulate Cellular Automata with Large Neighborhoods in Real Time | Nikolaos Kyparissas {Nikolaos Kyparissas Dblpcfcxhjbi}; Apostolos Dollas {Apostolos Dollas Dblphcxfeaj}
 Accelerating the Merge Phase of Sort-Merge Join | Philippos Papaphilippou {Philippos Papaphilippou Dblpcccxbjcg}; Holger Pirk {Holger Pirk Dblpaixdjgj}; Wayne Luk {Wayne Luk Dblplxwayneluk}
+@session Session A2: Vision & Arithmetic | Peter Cheung {Peter Y. K. Cheung Dblpfexbacj}
 Evaluating the Hardware Cost of the Posit Number System | Yohann Uguen {Yohann Uguen Dblpcacxfhgh}; Luc Forget {Luc Forget Dblpceexhhjc}; Florent de Dinechin {Florent de Dinechin Dblphexbcae}
 Extracting INT8 Multipliers from INT18 Multipliers | Martin Langhammer {Martin Langhammer Dblpigxeadg}; Bogdan Pasca {Bogdan Pasca Dblpdbxibcc}; Gregg Baeckler {Gregg Baeckler Dblpbjxgjgj}; Sergey Gribok {Sergey Gribok Dblpcdgxghbi}
 Efficient Pattern Recognition Algorithm Including a Fast Retina Keypoint FPGA Implementation | Lester Kalms {Lester Kalms Dblpbidxiged}; Maximilian Hajduk {Maximilian Hajduk Dblpcfcxhgeh}; Diana Göhringer {Diana Göhringer Dblpbdxciee}
 Quantifying the Benefits of Dynamic Partial Reconfiguration for Embedded Vision Applications | Marie Nguyen {Marie Nguyen Dblpbfjxjegh}; Robert Tamburo {Robert Tamburo Dblpbfaxecfe}; Srinivasa G. Narasimhan {Srinivasa G. Narasimhan Dblpfhxcabb}; James C. Hoe {James C. Hoe Dblpddxdjga}
+@session Keynote | Christos-Savvas Bouganis {Christos-Savvas Bouganis Dblphexfhgc}
+@keynote Keynote of FPL 2019 (title not in the programme) | Oskar Mencer {Oskar Mencer Dblpaixdcf}
+@session Session M2: Accelerated Machine Learning | Guy Lemieux {Guy G. F. Lemieux Dblpjdxgded}
 A High-Performance CNN Processor Based on FPGA for MobileNets | Di Wu {Di Wu Dblpfcxdciybd}; Yu Zhang {Yu Zhang Dblpfaxghb}; Xijie Jia {Xijie Jia Dblpbigxihdd}; Lu Tian {Lu Tian Dblpeixjbd}; Tianping Li {Tianping Li Dblpbcgxhibe}; Lingzhi Sui {Lingzhi Sui Dblpbfhxjjcf}; Dongliang Xie {Dongliang Xie Dblpchxdjag}; Yi Shan {Yi Shan Dblphexhigd}
 A Flexible Design Automation Tool for Accelerating Quantized Spectral CNNs | Rachit Rajat {Rachit Rajat Dblpcfcxiadc}; Hanqing Zeng {Hanqing Zeng Dblpbdgxcehe}; Viktor K. Prasanna {Viktor K. Prasanna Dblppxviktorkprasanna}
 A Data-Center FPGA Acceleration Platform for Convolutional Neural Networks | Xiaoyu Yu {Xiaoyu Yu Dblpbcdxjbhh}; Jianlin Gao {Jianlin Gao Dblpbjdxggjg}; Yuwei Wang {Yuwei Wang Dblpccxddf}; Jie Miao {Jie Miao Dblpijxbagaj}; Ephrem Wu {Ephrem Wu Dblphhxeage}; Heng Zhang {Heng Zhang Dblpffxicg}; Yu Meng {Yu Meng Dblpdaxecdd}; Bo Zhang {Bo Zhang Dblpdgxccfj}; Biao Min {Biao Min Dblpbchxjdhf}; Dewei Chen {Dewei Chen Dblpgfxeaah}
@@ -32,6 +43,7 @@ Automatic Compiler Based FPGA Accelerator for CNN Training | Shreyas Kolala Venk
 InS-DLA: An In-SSD Deep Learning Accelerator for Near-Data Processing | Shengwen Liang {Shengwen Liang Dblpcebxedag}; Ying Wang {Ying Wang Dblpjexdbaeyb}; Cheng Liu {Cheng Liu Dblpbfxcciiyi}; Huawei Li {Huawei Li Dblphaxfhgyb}; Xiaowei Li {Xiaowei Li Dblpdhxfdhcyb}
 FPGA-Based Training Accelerator Utilizing Sparseness of Convolutional Neural Network | Hiroki Nakahara {Hiroki Nakahara Dblpiaxchje}; Youki Sada {Youki Sada Dblpcdixbhgg}; Masayuki Shimoda {Masayuki Shimoda Dblpcagxjbge}; Kouki Sayama {Kouki Sayama Dblpcfcxhjgb}; Akira Jinguji {Akira Jinguji Dblpcaaxchfa}; Shimpei Sato {Shimpei Sato Dblphixhgfc}
 Towards an Efficient Accelerator for DNN-Based Remote Sensing Image Segmentation on FPGAs | Shuanglong Liu {Shuanglong Liu Dblpbgbxegfh}; Wayne Luk {Wayne Luk Dblplxwayneluk}
+@session Session A3: Security | Peter Athanas {Peter Athanas Dblpaxpeterathanas}
 Characterizing Power Distribution Attacks in Multi-User FPGA Environments | George Provelengios {George Provelengios Dblphixbaejb}; Daniel E. Holcomb {Daniel E. Holcomb Dblpghxhfid}; Russell Tessier {Russell Tessier Dblpcdxcdfd}
 Physical Side-Channel Attacks and Covert Communication on FPGAs: A Survey | Seyedeh Sharareh Mirzargar {Seyedeh Sharareh Mirzargar Dblpcfcxiaee}; Mirjana Stojilovic {Mirjana Stojilovic Dblpgixbbbfg}
 Open-Source FPGA Implementation of Post-Quantum Cryptographic Hardware Primitives | Rashmi S. Agrawal {Rashmi S. Agrawal Dblpcacxjeid}; Lake Bu {Lake Bu Dblpbghxfbfi}; Alan Ehret {Alan Ehret Dblpcbfxdgej}; Michel A. Kinsy {Michel A. Kinsy Dblphdxhbbg}
@@ -39,10 +51,14 @@ A Highly-Portable True Random Number Generator Based on Coherent Sampling | Adri
 Software/Hardware Codesign of the Post Quantum Cryptography Algorithm NTRUEncrypt Using High-Level Synthesis and Register-Transfer Level Design Methodologies | Farnoud Farahmand {Farnoud Farahmand Dblpbgfxiecj}; Duc Tri Nguyen {Duc Tri Nguyen Dblpcbgxgacc}; Viet Ba Dang {Viet Ba Dang Dblpceexicfg}; Ahmed Ferozpuri {Ahmed Ferozpuri Dblpbgfxidha}; Kris Gaj {Kris Gaj Dblpacxbcig}
 Network Intrusion Detection Using Neural Networks on FPGA SoCs | Lenos Ioannou {Lenos Ioannou Dblpbfhxdhhf}; Suhaib A. Fahmy {Suhaib A. Fahmy Dblpidxcgga}
 Beyond the Limits: SHA-3 in Just 49 Slices | Victor Arribas {Victor Arribas Dblpcbfxbjec}
+@session PhD Forum (short presentations) | Peter Athanas {Peter Athanas Dblpaxpeterathanas}
 FPGA Accelerated Deep Learning Radio Modulation Classification Using MATLAB System Objects & PYNQ | Andrew Maclellan {Andrew Maclellan Dblpcfcxhhhb}; Lewis D. McLaughlin {Lewis D. McLaughlin Dblpcfcxiaeh}; Louise Crockett {Louise H. Crockett Dblpbexbbegj}; Robert W. Stewart {Robert W. Stewart Dblpdfxgehd}
 Spiking Row-by-Row FPGA Multi-Kernel and Multi-Layer Convolution Processor | Ricardo Tapiador-Morales {Ricardo Tapiador-Morales Dblpbiaxgceb}; Antonio Rios-Navarro {Antonio Rios-Navarro Dblpbggxdcdh}; Juan Pedro Dominguez-Morales {Juan Pedro Dominguez-Morales Dblpbiaxgbjb}; Daniel Gutierrez-Galan {Daniel Gutierrez-Galan Dblpbiaxgbih}; Alejandro Linares-Barranco {Alejandro Linares-Barranco Dblpdixbibh}
 A Distributed Model of Computation for Reconfigurable Devices Based on a Streaming Architecture | Paolo Cretaro {Paolo Cretaro Dblpcagxiaei}
 Neural Network Overlay Using FPGA DSP Blocks | Lenos Ioannou {Lenos Ioannou Dblpbfhxdhhf}; Suhaib A. Fahmy {Suhaib A. Fahmy Dblpidxcgga}
+@session Keynote | Xavier Martorell {Xavier Martorell Dblpaexdabg}
+@keynote Accelerator Overlays | Ephrem Wu {Ephrem Wu Dblphhxeage}
+@session Session M3: Memory, Network and Streams | Andreas Koch {Andreas Koch Dblpiexbjeiyb}
 DynaBurst: Dynamically Assemblying DRAM Bursts over a Multitude of Random Accesses | Mikhail Asiatici {Mikhail Asiatici Dblpbigxihdi}; Paolo Ienne {Paolo Ienne Dblpixpienne}
 NARMADA: Near-Memory Horizontal Diffusion Accelerator for Scalable Stencil Computations | Gagandeep Singh {Gagandeep Singh Dblpgexdhehyc}; Dionysios Diamantopoulos {Dionysios Diamantopoulos Dblpfcxbaahb}; Christoph Hagleitner {Christoph Hagleitner Dblpafxdgce}; Sander Stuijk {Sander Stuijk Dblpecxgfbd}; Henk Corporaal {Henk Corporaal Dblpfdxgdhf}
 Fletcher: A Framework to Efficiently Integrate FPGA Accelerators with Apache Arrow | Johan Peltenburg {Johan Peltenburg Dblpbjdxhjai}; Jeroen van Straten {Jeroen van Straten Dblpbhfxegaj}; Lars Wijtemans {Lars Wijtemans Dblpcfcxhiha}; Lars van Leeuwen {Lars van Leeuwen Dblpcfcxhgdg}; Zaid Al-Ars {Zaid Al-Ars Dblpdaxeebc}; H. Peter Hofstee {H. Peter Hofstee Dblpghxbagh}
@@ -53,18 +69,23 @@ Analysis and Optimization of I/O Cache Coherency Strategies for SoC-FPGA Device 
 High-Performance Decoding of Variable-Length Memory Data Packets for FPGA Stream Processing | Roberto Sierra {Roberto Sierra Dblphcxbbabh}; Filippo Mangani {Filippo Mangani Dblpcbixdaje}; Carlos Carreras {Carlos Carreras Dblpcjxbbee}; Gabriel Caffarena {Gabriel Caffarena Dblpdixbjgh}
 A Dynamic Memory Allocation Library for High-Level Synthesis | Nicholas V. Giamblanco {Nicholas V. Giamblanco Dblpcfcxhiii}; Jason Helge Anderson {Jason Helge Anderson Dblpegxehfd}
 A Low-Latency Multi-Version Key-Value Store Using B-Tree on an FPGA-CPU Platform | Yuchen Ren {Yuchen Ren Dblpcfcxhibe}; Zhijian Liao {Zhijian Liao Dblpcfcxhfjj}; Xiaozhong Shi {Xiaozhong Shi Dblpcfcxhfgi}; Jinyu Xie {Jinyu Xie Dblpdjxbaeei}; Yunhui Qiu {Yunhui Qiu Dblpcedxfbce}; Hankun Lv {Hankun Lv Dblpcedxfcbj}; Wenbo Yin {Wenbo Yin Dblpbgbxehai}; Lingli Wang {Lingli Wang Dblpbixgddg}; Bowei Yu {Bowei Yu Dblpccgxiagc}; Hua Chen {Hua Chen Dblpeexcbee}; Xianjun He {Xianjun He Dblpcfcxhgjj}
+@session Keynote | Carlos Alvarez {Carlos Álvarez Dblphcxefhc}
+@keynote Advancing Ubiquitous FPGA Use | Suleyman Demirsoy {Suleyman Demirsoy Dblpecexgedf}
+@session Session A4: Architectures & Technology for Machine Learning | Apostolos Dollas {Apostolos Dollas Dblphcxfeaj}
 Specializing FGPU for Persistent Deep Learning | Rui Ma {Rui Ma Dblpifxfafiycb}; Derek Chiou {Derek Chiou Dblpagxfcjf}; Jia-Ching Hsu {Jia-Ching Hsu Dblpcfcxhggj}; Tian Tan {Tian Tan Dblpcebxdbab}; Eriko Nurvitadhi {Eriko Nurvitadhi Dblpedxdaec}; David Sheffield {David Sheffield Dblphhxfghh}; Rob Pelt {Rob Pelt Dblpcfcxhhbj}; Martin Langhammer {Martin Langhammer Dblpigxeadg}; Jaewoong Sim {Jaewoong Sim Dblpcfxbajff}; Aravind Dasu {Aravind Dasu Dblpigxecbh}
 A Deep Learning Framework to Predict Routability for FPGA Circuit Placement | Abeer Alhyari {Abeer Alhyari Dblpcdbxegdh}; Ahmed Shamli {Ahmed Shamli Dblpcddxiehi}; Ziad Abuwaimer {Ziad Abuowaimer Dblpbihxidbe}; Shawki Areibi {Shawki Areibi Dblpfgxfdja}; Gary Gréwal {Gary Gréwal Dblpjgxfij}
 Scaling the Cascades: Interconnect-Aware FPGA Implementation of Machine Learning Problems | Ananda Samajdar {Ananda Samajdar Dblpcagxbbjh}; Tushar Garg {Tushar Garg Dblpjgxcgbh}; Tushar Krishna {Tushar Krishna Dblpfaxcecb}; Nachiket Kapre {Nachiket Kapre Dblpehxfbag}
 Hybrid Dot-Product Calculation for Convolutional Neural Networks in FPGA | Mário P. Véstias {Mário P. Véstias Dblpcjxfgfb}; Rui Policarpo Duarte {Rui Policarpo Duarte Dblpbcbxbgfa}; José T. de Sousa {José T. de Sousa Dblpifxfjaa}; Horácio C. Neto {Horácio C. Neto Dblpbixgbdf}
 Reducing Dynamic Power in Streaming CNN Hardware Accelerators by Exploiting Computational Redundancies | Duvindu Piyasena {Duvindu Piyasena Dblpccixceeb}; Rukshan Wickramasinghe {Rukshan Wickramasinghe Dblpcfcxhfji}; Debdeep Paul {Debdeep Paul Dblpbghxjege}; Siew-Kei Lam {Siew-Kei Lam Dblphexbjah}; Meiqing Wu {Meiqing Wu Dblpbbjxebhd}
 TensorFlow to Cloud FPGAs: Tradeoffs for Accelerating Deep Neural Networks | Stefan Hadjis {Stefan Hadjis Dblpdcxbajch}; Kunle Olukotun {Kunle Olukotun Dblpoxkunleolukotun}
+@session Session A5: Tools & Methods | Luciano Lavagno {Luciano Lavagno Dblpdgxbbde}
 OpenFPGA: An Opensource Framework Enabling Rapid Prototyping of Customizable FPGAs | Xifan Tang {Xifan Tang Dblpbddxfjbe}; Edouard Giacomin {Edouard Giacomin Dblpbjgxdhbe}; Aurélien Alacchi {Aurélien Alacchi Dblpcfcxhiai}; Baudouin Chauviere {Baudouin Chauviere Dblpcfcxhiji}; Pierre-Emmanuel Gaillardon {Pierre-Emmanuel Gaillardon Dblpeixjfbd}
 Tinsel: A Manythread Overlay for FPGA Clusters | Matthew Naylor {Matthew Naylor Dblpiaxcgicyc}; Simon W. Moore {Simon W. Moore Dblpmxsimonwmoore}; David B. Thomas {David B. Thomas Dblpjdxedi}
 Preallocating Resources for Distributed Memory Based FPGA Debug | Robert Hale {Robert Hale Dblpcdbxefjh}; Brad L. Hutchings {Brad L. Hutchings Dblphxbradlhutchings}
 Low-Level Loop Analysis and Pipelining of Applications Mapped to Xilinx FPGAs | Hossein Omidian {Hossein Omidian Dblpbebxjcia}; Guy G. F. Lemieux {Guy G. F. Lemieux Dblpjdxgded}
 Pyramid: Machine Learning Framework to Estimate the Optimal Timing and Resource Usage of a High-Level Synthesis Design | Hosein Mohammadi Makrani {Hosein Mohammadi Makrani Dblpcbaxgaah}; Farnoud Farahmand {Farnoud Farahmand Dblpbgfxiecj}; Hossein Sayadi {Hossein Sayadi Dblpbfhxijfi}; Sara Bondi {Sara Bondi Dblpcefxjhie}; Sai Manoj Pudukotai Dinakarrao {Sai Manoj Pudukotai Dinakarrao Dblpbchxjafi}; Houman Homayoun {Houman Homayoun Dblpgdxdabc}; Setareh Rafatirad {Setareh Rafatirad Dblpjjxhbbf}
 FPGA Accelerated FPGA Placement | Shounak Dhar {Shounak Dhar Dblpbihxicgc}; Love Singhal {Love Singhal Dblpiaxcihi}; Mahesh A. Iyer {Mahesh A. Iyer Dblphbxceij}; David Z. Pan {David Z. Pan Dblppxdavidzhigangpan}
+@session Demo Night (shown as posters) | 
 Demonstration of Low Power Stream Processing Using a Variable Pipelined CGRA | Takuya Kojima {Takuya Kojima Dblpddxfdjh}; Naoki Ando {Naoki Ando Dblpcaaxchgg}; Yusuke Matsushita {Yusuke Matsushita Dblpihxdffeyb}; Hideharu Amano {Hideharu Amano Dblpfjxbffi}
 An FPGA Implementation of Real-Time Object Detection with a Thermal Camera | Masayuki Shimoda {Masayuki Shimoda Dblpcagxjbge}; Youki Sada {Youki Sada Dblpcdixbhgg}; Ryosuke Kuramochi {Ryosuke Kuramochi Dblpcfcxhhjh}; Hiroki Nakahara {Hiroki Nakahara Dblpiaxchje}
 Storing Parquet Tile by Tile: Application-Aware Storage with Deduplication | Lucas Kuhring {Lucas Kuhring Dblpceexjcah}; Zsolt István {Zsolt István Dblpfaxbahad}
@@ -76,3 +97,5 @@ Real-Time Multi-Pedestrian Detection in Surveillance Camera using FPGA | Akira J
 The CEDARtools Platform - Massive External Memory with High Bandwidth and Low Latency Under Fine-Granular Random Access Patterns | Thomas Preußer {Thomas B. Preußer Dblpigxecgj}; Alexander Weiss {Alexander Weiss Dblphjxbgfbyb}
 A Self-Calibrating True Random Number Generator | Adriaan Peetermans {Adriaan Peetermans Dblpcfcxhiba}; Milos Grujic {Milos Grujic Dblpcaaxjhff}; Vladimir Rozic {Vladimir Rozic Dblpjexhhig}; Ingrid Verbauwhede {Ingrid Verbauwhede Dblpjcxbg}
 The FOS (FPGA Operating System) Demo | Anuj Vaishnav {Anuj Vaishnav Dblpcagxjcag}; Khoa Dang Pham {Khoa Dang Pham Dblpbdcxibea}; Kristiyan Manev {Kristiyan Manev Dblpcedxfcbc}; Dirk Koch {Dirk Koch Dblpgaxfjjd}
+Demonstration of Classification and Detection based on FPGA Accelerator of MobileNets | Di Wu; Yu Zhang {Yu Zhang Dblpfaxghb}; Jinzhang Peng; Haotian Guo; Dongliang Xie {Dongliang Xie Dblpchxdjag}; Yi Shan {Yi Shan Dblphexhigd}
+MaxIDS: Maxeler Intrusion Detection System on a miniMAX DFE | Tobias Becker {Tobias Becker Dblpchxcfi}
