@@ -1,0 +1,988 @@
+{
+ "year": 2023,
+ "source": "https://2023.fpl.org/program/agenda",
+ "read": "2026-12-08",
+ "note": "Workshops and tutorials (September 4-5) are left out; posters were presented during the coffee breaks; TRETS journal papers are listed as talks.",
+ "sessions": [
+  {
+   "title": "Keynote I",
+   "chairs": [
+    "Ioannis Sourdis {Ioannis Sourdis Dblpbixbfa}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Reconfigurable Dataflow Accelerators for the Foundation Model Era",
+     "authors": [
+      "Kunle Olukotun {Kunle Olukotun Dblpoxkunleolukotun}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1: Tools I",
+   "chairs": [
+    "Thomas Preusser {Thomas B. Preußer Dblpigxecgj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Compiler Discovered Dynamic Scheduling of Irregular Code in High-Level Synthesis",
+     "authors": [
+      "Robert Szafarczyk {Robert Szafarczyk Dblpdeaxedfg}",
+      "Syed Waqar Nabi {Syed Waqar Nabi Dblpccxgicc}",
+      "Wim Vanderbauwhede {Wim Vanderbauwhede Dblpbbxcibf}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Fortran High Level Synthesis: Reducing the barriers to accelerating HPC codes on FPGAs",
+     "authors": [
+      "Gabriel Rodriguez-Canal {Gabriel Rodriguez-Canal Dblpdagxggdg}",
+      "Nick Brown {Nick Brown Dblpbcdxgbbhyc}",
+      "Tim Dykes {Tim Dykes Dblpbicxcefb}",
+      "Jess Jones",
+      "Utz-Uwe Haus {Utz-Uwe Haus Dblpebxbfcg}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "An Open-Source Framework for Efficient Numerically-Tailored Computations",
+     "authors": [
+      "Louis Ledoux {Louis Ledoux Dblpdccxadjg}",
+      "Marc Casas {Marc Casas Dblpgixgdfc}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Research Projects Event",
+   "chairs": [
+    "João MP Cardoso {João M. P. Cardoso Dblpgbxeccc}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "High-Level Synthesis of Complex Space Applications in the context of the EU-HERMES project (project HERMES)",
+     "authors": [
+      "Fabrizio Ferrandi {Fabrizio Ferrandi Dblpjdxghad}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Accelerators for Heterogenous Computing in AIoT (project VEDLIoT)",
+     "authors": [
+      "René Griessl {René Griessl Dblpbfexedga}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Distributed Shared Memory Multi-FPGA Platform for eFlows4HPC Project (project eFlows4HPC)",
+     "authors": [
+      "David Rodríguez Agut"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Automatic system-level design for reconfigurable HPC applications: The EVEREST approach (project EVEREST)",
+     "authors": [
+      "Christian Pilato {Christian Pilato Dblpcixcdaf}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 2: Hardware for Deep Learning",
+   "chairs": [
+    "Dirk Stroobandt {Dirk Stroobandt Dblpbexcejj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Efficient Sparse LSTM Accelerator on Embedded FPGAs with Bandwidth-oriented Pruning",
+     "authors": [
+      "Shiqing Li {Shiqing Li Dblpbfaxghhi}",
+      "Shien Zhu {Shien Zhu Dblpcgfxfhdi}",
+      "Xiangzhong Luo {Xiangzhong Luo Dblpbjhxehecyc}",
+      "Tao Luo {Tao Luo Dblpedxehcaybe}",
+      "Weichen Liu {Weichen Liu Dblpcexjbe}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Token-packing for Transformers with Variable-Length Inputs",
+     "authors": [
+      "Tiandong Zhao {Tiandong Zhao Dblpcfgxaeec}",
+      "Siyuan Miao {Siyuan Miao Dblpdgaxiebh}",
+      "Shaoqiang Lu {Shaoqiang Lu Dblpdgaxibdg}",
+      "Jialin Cao {Jialin Cao Dblpfixefcg}",
+      "Jun Qiu {Jun Qiu Dblpbhxdifc}",
+      "Xiao Shi {Xiao Shi Dblpbhjxjdagyb}",
+      "Kun Wang {Kun Wang Dblpafxbjfiyf}",
+      "Lei He {Lei He Dblphfxfghdyb}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "HPTA: A High Performance Transformer Accelerator Based on FPGA",
+     "authors": [
+      "Yuntao Han {Yuntao Han Dblpbbjxajae}",
+      "Qiang Liu"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "HyperGRAF: Hyperdimensional Graph-based Reasoning Acceleration on FPGA",
+     "authors": [
+      "Hanning Chen {Hanning Chen Dblpjgxjij}",
+      "Ali Zakeri {Ali Zakeri Dblpiixgada}",
+      "Fei Wen {Fei Wen Dblpcbxidfayd}",
+      "Hamza Errahmouni Barkam {Hamza Errahmouni Barkam Dblpdbexhjeb}",
+      "Mohsen Imani {Mohsen Imani Dblpbdjxijge}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Research Projects Event",
+   "chairs": [
+    "Cristina Silvano {Cristina Silvano Dblpigxjad}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Energy-Efficient AI in the Data Center by Approximating DNNs for FPGAs (eki) (project eki)",
+     "authors": [
+      "Marco Platzner {Marco Platzner Dblpgixdhci}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Energy-Efficient Machine Learning Inference via FPGA-Emulated Neuromorphic Architectures (project ACROSS)",
+     "authors": [
+      "Paolo Savio {Paolo Savio Dblpbfhxhhce}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Highly Efficient Residual Networks for FPGA (project ICSC - EDA tools)",
+     "authors": [
+      "Urso Teodoro"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Deep Learning Hardware Accelerators for Heterogeneous HPC Platforms: An Early Survey (project ICSC - DL Accelerators)",
+     "authors": [
+      "Stefania Perri {Stefania Perri Dblpccxgejc}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Dynamic Memory Expansion with Hardware-Accelerated Compression (project Vitamin-V)",
+     "authors": [
+      "Angelos Arelakis {Angelos Arelakis Dblpbeixjhgf}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote II",
+   "chairs": [
+    "Leonel Sousa {Leonel Sousa Dblpsxleonelsousa}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Grand Challenges for FPGAs in the Next Decade",
+     "authors": [
+      "Nabeel Shirazi {Nabeel Shirazi Dblpdgxfcfa}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 3: Tools II",
+   "chairs": [
+    "Marco Platzner {Marco Platzner Dblpgixdhci}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Titan 2.0: Enabling Open-Source CAD Evaluation with a Modern Architecture Capture",
+     "authors": [
+      "Kimia Talaei Khoozani {Kimia Talaei Khoozani Dblpdgaxiejc}",
+      "Arash Ahmadian Dehkordi {Arash Ahmadian Dehkordi Dblpdgaxibge}",
+      "Vaughn Betz {Vaughn Betz Dblphgxbfda}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "SPADES: A Productive Design flow for Versal Programmable Logic",
+     "authors": [
+      "Tan Nguyen {Tan Nguyen Dblphexjhhf}",
+      "Zachary Blair {Zachary Blair Dblpdgaxibfa}",
+      "Stephen Neuendorffer {Stephen Neuendorffer Dblpihxbdgg}",
+      "John Wawrzynek {John Wawrzynek Dblpwxjohnwawrzynek}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "VPR-Gym: A Platform for Exploring AI Techniques in FPGA Placement Optimization",
+     "authors": [
+      "Ruichen Chen {Ruichen Chen Dblpdgaxiegf}",
+      "Shengyao Lu {Shengyao Lu Dblpdcaxebie}",
+      "Mohamed A. Elgammal {Mohamed A. Elgammal Dblpcdfxaaic}",
+      "Peter Chun {Peter Chun Dblpbiaxbjeg}",
+      "Vaughn Betz {Vaughn Betz Dblphgxbfda}",
+      "Di Niu {Di Niu Dblpicxejfdyc}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Automated Masking of FPGA-Mapped Designs",
+     "authors": [
+      "Nicolai Müller {Nicolai Müller Dblpcjexaghg}",
+      "Sergej Meschkov {Sergej Meschkov Dblpdahxdgij}",
+      "Dennis R. E. Gnad {Dennis R. E. Gnad Dblpbgbxabab}",
+      "Mehdi B. Tahoori {Mehdi Baradaran Tahoori Dblpffxdfij}",
+      "Amir Moradi {Amir Moradi Dblpdixddei}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "fpgaHART: A toolflow for throughput-oriented acceleration of 3D CNNs for HAR onto FPGAs",
+     "authors": [
+      "Petros Toupas {Petros Toupas Dblpcfaxgfjg}",
+      "Christos-Savvas Bouganis {Christos-Savvas Bouganis Dblphexfhgc}",
+      "Dimitrios Tzovaras {Dimitrios Tzovaras Dblpaexbeid}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Industrial Event",
+   "chairs": [
+    "Tobias Becker {Tobias Becker Dblpchxcfi}",
+    "Melina Demertzi {Melina Demertzi Dblphaxeeba}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Introducing the new AMD University Program",
+     "authors": [
+      "Mario Noguera Ruiz {Mario Ruiz Dblpggxehbb}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Designing a RISC-V SoC with the NOEL-V Processor and the GRLIB IP Library",
+     "authors": [
+      "Jan Andersson {Jan Andersson Dblphjxebbc}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Adding an energy and performance-efficient hardware tier to CXL memory expansion",
+     "authors": [
+      "Angelos Arelakis {Angelos Arelakis Dblpbeixjhgf}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Intel FPGA AI Suite",
+     "authors": [
+      "Johan Bernspang"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "SERV: 32-bit is the new 8-bit",
+     "authors": [
+      "Olof Kingdren"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "GroqChip: A new Generation of Real-time AI",
+     "authors": [
+      "Tobias Becker {Tobias Becker Dblpchxcfi}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "The Power of FPGAs in Heterogeneous Computing - Scalable Computing from Cloud to IoT",
+     "authors": [
+      "Rene Griessl {René Griessl Dblpbfexedga}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "PhD Forum (posters)",
+   "chairs": [
+    "Dirk Koch {Dirk Koch Dblpgaxfjjd}",
+    "Vassilis Papaefstathiou {Vassilis Papaefstathiou Dblpjbxebcb}"
+   ],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "Exploring FPGA Acceleration for Distributed Serverless Computing",
+     "authors": [
+      "Ziyi Yang {Ziyi Yang Dblpcbhxichhyb}",
+      "Suhaib A. Fahmy {Suhaib A. Fahmy Dblpidxcgga}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Challenges using FPGA Clusters for Distributed CNN Training",
+     "authors": [
+      "Philipp Kreowsky {Philipp Kreowsky Dblpchjxjifh}",
+      "Justin Knapheide {Justin Knapheide Dblpchgxdije}",
+      "Benno Stabernack {Benno Stabernack Dblpchxchhg}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Accelerating the ATDCA Algorithm for Endmember Extraction from Hyperspectral Imagery with Intel oneAPI for FPGAs",
+     "authors": [
+      "Rubén Macias {Rubén Macias Dblpdcfxdihe}",
+      "Sergio Bernabé {Sergio Bernabé Dblpaixbbcaj}",
+      "Carlos González {Carlos González Dblpajxceyc}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Building a Reusable and Extensible Automatic Compiler Infrastructure for reconfigurable devices",
+     "authors": [
+      "Zhenya Zang {Zhenya Zang Dblpceexdhbi}",
+      "Uwe Dolinsky {Uwe Dolinsky Dblpedxhiff}",
+      "Pietro Ghiglio {Pietro Ghiglio Dblpdbixdgjh}",
+      "Stefano Cherubin {Stefano Cherubin Dblpbiaxibbj}",
+      "Mehdi Goli {Mehdi Goli Dblpiaxbahcb}",
+      "Shufan Yang {Shufan Yang Dblpbexbhcg}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "A Scalable and Cross-Technology Quantum Control Processor",
+     "authors": [
+      "Xiaorang Guo {Xiaorang Guo Dblpdchxjeeg}",
+      "Martin Schulz {Martin Schulz Dblpahxgffj}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Bayesian Optimization for Efficient Heterogeneous MPSoC based DNN Accelerator Runtime Tuning",
+     "authors": [
+      "Xuqi Zhu {Xuqi Zhu Dblpiexidia}",
+      "Cong Gao {Cong Gao Dblpbdcxgcdh}",
+      "Sangeet Saha {Sangeet Saha Dblpchxbbegh}",
+      "Xiaojun Zhai {Xiaojun Zhai Dblphaxjeff}",
+      "Klaus D McDonald-Maier {Klaus D. McDonald-Maier Dblphixeedd}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Performance Estimation and Prototyping of Reconfigurable Near-Memory Computing Systems",
+     "authors": [
+      "Veronia Iskandar {Veronia Iskandar Dblpdadxichd}",
+      "Mohamed A. Abd El Ghany {Mohamed A. Abd El Ghany Dblpcchxigch}",
+      "Diana Goehringer {Diana Göhringer Dblpbdxciee}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Hardware-aware AutoML for Exploration of Custom FPGA Accelerators for RadioML",
+     "authors": [
+      "Felix Jentzsch {Felix Jentzsch Dblpchgxcedj}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Towards Coarse-Grained Reconfigurable Approximate Computing with CGRAgen",
+     "authors": [
+      "Hans Jakob Damsgaard {Hans Jakob Damsgaard Dblpcigxfdhd}",
+      "Aleksandr Ometov {Aleksandr Ometov Dblpbfcxcgei}",
+      "Jari Nurmi {Jari Nurmi Dblpdgxgfcj}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Demo Night (shown as posters)",
+   "chairs": [
+    "Dirk Koch {Dirk Koch Dblpgaxfjjd}",
+    "Vassilis Papaefstathiou {Vassilis Papaefstathiou Dblpjbxebcb}"
+   ],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "Demonstrating NADA: A Workflow for Distributed CNN Training on FPGA Clusters",
+     "authors": [
+      "Justin Knapheide {Justin Knapheide Dblpchgxdije}",
+      "Philipp Kreowsky {Philipp Kreowsky Dblpchjxjifh}",
+      "Benno Stabernack {Benno Stabernack Dblpchxchhg}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "HashCache: High-Performance State Tracking for Resilient FPGA-based Packet Processing",
+     "authors": [
+      "Michael Offel {Michael Offel Dblpccfxjehc}",
+      "Andreas Ley {Andreas Ley Dblpbiexidhe}",
+      "Sven Hager {Sven Hager Dblpbfcxjeic}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "FABulous demo: Open Source FPGA on Sky130",
+     "authors": [
+      "Myrtle Shah {Myrtle Shah Dblpddcxgfdh}",
+      "Jakob Ternes {Jakob Ternes Dblpdgaxifbd}",
+      "Dirk Koch {Dirk Koch Dblpgaxfjjd}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "FPL Demo: A Learning-Based Motion Artefact Detector for Heterogeneous Platforms",
+     "authors": [
+      "Yunyi Zhao {Yunyi Zhao Dblpdeexdjjf}",
+      "Yunjia Xia {Yunjia Xia Dblpdeexdjfe}",
+      "Rui Loureiro {Rui C. V. Loureiro Dblpbiixhegh}",
+      "Hubin Zhao {Hubin Zhao Dblpccaxiibi}",
+      "Uwe Dolinsky {Uwe Dolinsky Dblpedxhiff}",
+      "Shufan Yang {Shufan Yang Dblpbexbhcg}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote III",
+   "chairs": [
+    "Pedro Trancoso {Pedro Trancoso Dblpgjxdef}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Computing Near Storage",
+     "authors": [
+      "Arvind"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 4: Applications",
+   "chairs": [
+    "Cristina Silvano {Cristina Silvano Dblpigxjad}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Co-ViSu: a Video Super-Resolution Accelerator Exploiting Codec Information Reuse",
+     "authors": [
+      "Haishuang Fan {Haishuang Fan Dblpdeixejij}",
+      "Jiangya Wu",
+      "Wenyan Lu {Wenyan Lu Dblpdjxbaba}",
+      "Xiaowei Li {Xiaowei Li Dblpdhxfdhcyb}",
+      "Guihai Yan {Guihai Yan Dblpbcxhahf}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "FSSD: FPGA-based Emulator for SSDs",
+     "authors": [
+      "Luyang Yu {Luyang Yu Dblpchaxecgf}",
+      "Yizhen Lu {Yizhen Lu Dblpdaaxcijb}",
+      "Meghna Mandava {Meghna Mandava Dblpddjxijgb}",
+      "Edward Richter {Edward Richter Dblpcahxgddc}",
+      "Vikram Sharma Mailthody {Vikram Sharma Mailthody Dblpcdbxdhfc}",
+      "Seung Won Min",
+      "Wen-mei Hwu {Wen-Mei Hwu Dblpadxegda}",
+      "Deming Chen {Deming Chen Dblpdhxbcde}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 5: Configurable Architectures",
+   "chairs": [
+    "João Cardoso {João M. P. Cardoso Dblpgbxeccc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "FPGA Processor In Memory Architectures (PIMs): Overlay or Overhaul ?",
+     "authors": [
+      "MD Arafat Kabir",
+      "Ehsan Kabir {Ehsan Kabir Dblpchbxafab}",
+      "Joshua Hollis {Joshua Hollis Dblpdfbxhcfi}",
+      "Eli Levy-Mackay {Eli Levy-Mackay Dblpdfexhdhf}",
+      "Atiyehsadat Panahi {Atiyehsadat Panahi Dblpcfjxadhf}",
+      "Jason Bakos {Jason D. Bakos Dblpfhxfbjd}",
+      "Miaoqing Huang {Miaoqing Huang Dblpefxfijh}",
+      "David Andrews {David Andrews Dblpcfxecbcyb}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Pipeline Balancing for Integrated Mapping in High Performance Spatial Programmable Architecture",
+     "authors": [
+      "Pengyu Liu {Pengyu Liu Dblphdxhhidye}",
+      "Zihan Zhang {Zihan Zhang Dblpbhixifjj}",
+      "Chen Yin {Chen Yin Dblpijxifjd}",
+      "Liyan Chen {Liyan Chen Dblpbbhxfiec}",
+      "Jianfei Jiang {Jianfei Jiang Dblpgdxbafbc}",
+      "Qin Wang {Qin Wang Dblpdfxbgehyj}",
+      "Zhigang Mao {Zhigang Mao Dblpdhxfgee}",
+      "Naifeng Jing {Naifeng Jing Dblpcdxiada}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Resource Scheduling for Runtime Reconfigurable Systems on FPGAs",
+     "authors": [
+      "Shaden Alismail {Shaden M. Alismail Dblpcdfxiaag}",
+      "Dirk Koch {Dirk Koch Dblpgaxfjjd}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Tear Down The Wall: Unified and Efficient Intra- and Inter-Cluster Routing for FPGAs",
+     "authors": [
+      "Amin Mohaghegh {Amin Mohaghegh Dblpcfcxfjib}",
+      "Vaughn Betz {Vaughn Betz Dblphgxbfda}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 6: Numerical Analysis",
+   "chairs": [
+    "Deming Chen {Deming Chen Dblpdhxbcde}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Multiple Constant Multiplication: From Target Constants to Optimized Pipelined Adder Graphs",
+     "authors": [
+      "Garcia Rémi {Rémi Garcia Dblpciaxcaceyc}",
+      "Volkova Anastasia {Anastasia Volkova Dblpbghxcegj}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Optimization Techniques for Hestenes-Jacobi SVD on FPGAs",
+     "authors": [
+      "Lukas Stasytis {Lukas Stasytis Dblpcgexjfjb}",
+      "Zsolt István {Zsolt István Dblpfaxbahad}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Accelerating SpMV on FPGAs through block-row compress: a task-based approach",
+     "authors": [
+      "José Oliver {José Oliver Dblpdcxcgii}",
+      "Carlos Álvarez {Carlos Álvarez Dblphcxefhc}",
+      "Teresa Cervero {Teresa Cervero Dblpfhxbadbd}",
+      "Xavier Martorell {Xavier Martorell Dblpaexdabg}",
+      "John D. Davis {John D. Davis Dblphcxbdib}",
+      "Eduard Ayguadé {Eduard Ayguadé Dblpgcxgidf}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "MSDF-SGD: Most-significant Digit-first Stochastic Gradient Descent for Arbitrary-precision Training",
+     "authors": [
+      "Changjun Song {Changjun Song Dblpcjhxdaff}",
+      "Yongming Tang {Yongming Tang Dblpffxcicg}",
+      "Jiyuan Liu {Jiyuan Liu Dblpdebxjjhi}",
+      "Sige Bian {Sige Bian Dblpdadxajhf}",
+      "Danni Deng {Danni Deng Dblpdgaxicdb}",
+      "He Li {He Li Dblpafxehegyi}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Hardware Accelerators",
+   "chairs": [
+    "Jason Anderson {Jason Helge Anderson Dblpegxehfd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DiAD- Distributed Acceleration for Datacenter FPGAs",
+     "authors": [
+      "Joshua Lant {Joshua Lant Dblpcacxicha}",
+      "Emmanouil Skordalakis {Emmanouil Skordalakis Dblpdgaxiddj}",
+      "Kyriakos Paraskevas {Kyriakos Paraskevas Dblpcfcxcece}",
+      "William B. Toms {William B. Toms Dblpjgxhda}",
+      "Mikel Luján {Mikel Luján Dblpdcxdbac}",
+      "John Goodacre {John Goodacre Dblpbixehacyb}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA Acceleration of Rotation in Homomorphic Encryption using Dynamic Data Layout",
+     "authors": [
+      "Yang Yang {Yang Yang Dblpeixefaybbb}",
+      "Weihang Long {Weihang Long Dblpdgaxiejb}",
+      "Rajgopal Kannan {Rajgopal Kannan Dblpggxcfdi}",
+      "Viktor K. Prasanna {Viktor K. Prasanna Dblppxviktorkprasanna}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA-Accelerated Causal Discovery with Conditional Independence Test Prioritization",
+     "authors": [
+      "Ce Guo {Ce Guo Dblpcbxigdgyc}",
+      "Diego Cupello {Diego Cupello Dblpdgaxiahb}",
+      "Wayne Luk {Wayne Luk Dblplxwayneluk}",
+      "Joshua Levine {Joshua M. Levine Dblpecxjcea}",
+      "Alexander Warren {Alexander Warren Dblpcgxbbbdc}",
+      "Peter Brookes {Peter Brookes Dblpdfixhcdc}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "SPEAR-JSON: Selective parsing of JSON to enable accelerated stream processing on FPGAs",
+     "authors": [
+      "Tobias Hahn {Tobias Hahn Dblpdbxebjd}",
+      "Stefan Wildermann {Stefan Wildermann Dblpcexfecc}",
+      "Jürgen Teich {Jürgen Teich Dblptxjurgenteich}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "A Novel Hardware Accelerator of NeRF based on Xilinx UltraScale and UltraScale+ FPGA",
+     "authors": [
+      "Baoze Zhao {Baoze Zhao Dblpddcxjfjg}",
+      "Wenjin Huang {Wenjin Huang Dblpbejxhiia}",
+      "Yihua Huang {Yihua Huang Dblpfaxebehyf}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote V",
+   "chairs": [
+    "Nele Mentens {Nele Mentens Dblpcdxdiha}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Adaptive Architectures for Efficient Compute",
+     "authors": [
+      "Trevor Bauer {Trevor Bauer Dblpbfixicdh}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 8: Neural Networks I",
+   "chairs": [
+    "Luigi Carro {Luigi Carro Dblpcfxfcbe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Mixed-TD: Efficient Neural Network Accelerator with Layer-Specific Tensor Decomposition",
+     "authors": [
+      "Zhewen Yu {Zhewen Yu Dblpcgbxgbhj}",
+      "Christos-Savvas Bouganis {Christos-Savvas Bouganis Dblphexfhgc}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "GNNBuilder: An Automated Framework for Generic Graph Neural Network Accelerator Generation, Simulation, and Optimization",
+     "authors": [
+      "Stefan Abi-Karam {Stefan Abi-Karam Dblpdbcxefjb}",
+      "Cong Hao {Cong Hao Dblpbcjxcafj}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting On-chip Heterogeneity of Versal Architecture for GNN Inference Acceleration",
+     "authors": [
+      "Paul Chen {Paul Chen Dblpejxcaai}",
+      "Pavan Manjunath {Pavan Manjunath Dblpdfexgbfd}",
+      "Sasindu Wijeratne {Sasindu Wijeratne Dblpcadxjcib}",
+      "Bingyi Zhang {Bingyi Zhang Dblpbixcgh}",
+      "Viktor Prasanna {Viktor K. Prasanna Dblppxviktorkprasanna}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Graph-OPU: A Highly Integrated FPGA-Based Overlay Processor for Graph Neural Networks",
+     "authors": [
+      "Ruiqi Chen {Ruiqi Chen Dblpbiexhahhyb}",
+      "Haoyang Zhang {Haoyang Zhang Dblpbddxhbia}",
+      "Shun Li {Shun Li Dblpbcxfaci}",
+      "Enhao Tang {Enhao Tang Dblpddgxcjcf}",
+      "Jun Yu {Jun Yu Dblpfaxfhfeyba}",
+      "Kun Wang {Kun Wang Dblpafxbjfiyf}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Exploring Highly Quantised Neural Networks for Intrusion Detection in Automotive CAN",
+     "authors": [
+      "Shashwat Khandelwal {Shashwat Khandelwal Dblpchgxdijd}",
+      "Shanker Shreejith {Shanker Shreejith Dblpbcgxiccb}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Journal track: TRETS papers",
+   "chairs": [
+    "Christian Pilato {Christian Pilato Dblpcixcdaf}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Reprogrammable non-linear circuits using ReRAM for NN accelerators",
+     "authors": [
+      "Rafael de Moura",
+      "Luigi Carro {Luigi Carro Dblpcfxfcbe}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "A Hardware Accelerator for the Semi-Global Matching Stereo Algorithm",
+     "authors": [
+      "John Kalomiros {John Kalomiros Dblpeecxjdcc}",
+      "John Vourvoulakis",
+      "Stavros Vologiannidis {Stavros Vologiannidis Dblpbfaxgjgc}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "FDRA: A Framework for Dynamically Reconfigurable Accelerator Supporting Multi-Level Parallelism",
+     "authors": [
+      "Yunhui Qiu {Yunhui Qiu Dblpcedxfbce}",
+      "Yiqing Mao {Yiqing Mao Dblpbdfxdfhg}",
+      "Xuchen Gao {Xuchen Gao Dblpdgjxdcic}",
+      "Sichao Chen",
+      "Wenbo Yin {Wenbo Yin Dblpbgbxehai}",
+      "Lingli Wang {Lingli Wang Dblpbixgddg}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Strega: An HTTP Server for FPGAs",
+     "authors": [
+      "Fabio Maschi {Fabio Maschi Dblpcggxfhgg}",
+      "Gustavo Alonso {Gustavo Alonso Dblpaxgustavoalonso}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Programmable Analog System Benchmarks leading to Efficient Analog Computation Synthesis",
+     "authors": [
+      "Jennifer Hasler {Jennifer Hasler Dblpbdgxfcjd}",
+      "Cong Hao {Cong Hao Dblpbcjxcafj}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Poster presentations",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "Calabash: Accelerating Attention using a Systolic Array Chain on FPGAs",
+     "authors": [
+      "Zizhang Luo {Zizhang Luo Dblpcfjxeajd}",
+      "Liqiang Lu {Liqiang Lu Dblpcacxfjci}",
+      "Yichen Jin",
+      "Liancheng Jia {Liancheng Jia Dblpcdfxcfjb}",
+      "Yun Liang {Yun Liang Dblpidxccgf}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "MetaML: Automating Customizable Cross-Stage Design-Flow for Deep Learning Acceleration",
+     "authors": [
+      "Zhiqiang Que {Zhiqiang Que Dblpgcxidhj}",
+      "Shuo Liu {Shuo Liu Dblpahxghhd}",
+      "Markus Rognlien {Markus Rognlien Dblpddcxfijf}",
+      "Ce Guo {Ce Guo Dblpcbxigdgyc}",
+      "Jose G. F. Coutinho {José Gabriel F. Coutinho Dblpjaxgaea}",
+      "Wayne Luk {Wayne Luk Dblplxwayneluk}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Partitioning Large-Scale, Multi-FPGA Applications for the Data Center",
+     "authors": [
+      "Mohammadmahdi Mazraeli {Mohammadmahdi Mazraeli Dblpdgaxibhd}",
+      "Yu Gao {Yu Gao Dblpegxcjhe}",
+      "Paul Chow {Paul Chow Dblpcxpaulchow}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Remote Identification of Neural Network FPGA Accelerators by Power Fingerprints",
+     "authors": [
+      "Vincent Meyers {Vincent Meyers Dblpcjexfaii}",
+      "Michael Hefenbrock {Michael Hefenbrock Dblpccjxbijc}",
+      "Dennis Gnad {Dennis R. E. Gnad Dblpbgbxabab}",
+      "Mehdi Tahoori {Mehdi Baradaran Tahoori Dblpffxdfij}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "A Whole New World: How to Architect Beyond-FPGA Reconfigurable Acceleration Devices?",
+     "authors": [
+      "Andrew Boutros {Andrew Boutros Dblpbhfxehdc}",
+      "Stephen More {Stephen More Dblpdgaxibaf}",
+      "Vaughn Betz {Vaughn Betz Dblphgxbfda}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "FLAIRS: FPGA-Accelerated Inference-Resistant & Secure Federated Learning",
+     "authors": [
+      "Huimin Li {Huimin Li Dblpfbxefbgye}",
+      "Phillip Rieger {Phillip Rieger Dblpcidxegeb}",
+      "Shaza Zeitouni {Shaza Zeitouni Dblpbdhxjeda}",
+      "Stjepan Picek {Stjepan Picek Dblpfaxbacda}",
+      "Ahmad-Reza Sadeghi {Ahmad-Reza Sadeghi Dblpsxahmadrezasadeghi}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "eGPU: A 750 MHz Class Soft GPGPU for FPGA",
+     "authors": [
+      "Martin Langhammer {Martin Langhammer Dblpigxeadg}",
+      "George A. Constantinides {George A. Constantinides Dblpdixbjgg}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "LTrans-OPU: A Low-Latency FPGA-based Overlay Processor for Transformer Networks Acceleration",
+     "authors": [
+      "Yueyin Bai {Yueyin Bai Dblpdfbxhjbg}",
+      "Hao Zhou",
+      "Keqing Zhao {Keqing Zhao Dblpddcxihgi}",
+      "Manting Zhang {Manting Zhang Dblpchfxbged}",
+      "Jianli Chen {Jianli Chen Dblpgixjjef}",
+      "Jun Yu {Jun Yu Dblpfaxfhfeyba}",
+      "Kun Wang {Kun Wang Dblpafxbjfiyf}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "PASS: Exploiting Post-Activation Sparsity in Streaming Architectures for CNN Acceleration",
+     "authors": [
+      "Alexander Montgomerie-Corcoran {Alexander Montgomerie-Corcoran Dblpcfixacib}",
+      "Zhewen Yu {Zhewen Yu Dblpcgbxgbhj}",
+      "Jianyi Cheng {Jianyi Cheng Dblpbjaxhhif}",
+      "Christos-Savvas Bouganis {Christos-Savvas Bouganis Dblphexfhgc}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Low Latency Edge Classification GNN for Particle Trajectory Tracking on FPGAs",
+     "authors": [
+      "Shi-Yu Huang {Shi-Yu Huang Dblpjjxccdj}",
+      "Yun-Chen Yang {Yun-Chen Yang Dblpdejxicdi}",
+      "Yu-Ru Su {Yu-Ru Su Dblpdejxhjce}",
+      "Bo-Cheng Lai {Bo-Cheng Lai Dblplxbochenglai}",
+      "Javier Duarte {Javier M. Duarte Dblpcbixgfci}",
+      "Scott Hauck {Scott Hauck Dblphxscotthauck}",
+      "Shih-Chieh Hsu {Shih-Chieh Hsu Dblpjfxbbeba}",
+      "Jin-Xuan Hu {Jin-Xuan Hu Dblpdaixcddi}",
+      "Mark S. Neubauer {Mark S. Neubauer Dblpccdxbife}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Building Low-Latency Order Books with Hybrid Binary-Linear Search Data Structures on FPGAs",
+     "authors": [
+      "Vaibhav Kashera {Vaibhav Kashera Dblpdgaxiegd}",
+      "Siddhant Jain {Siddhant Jain Dblpbhdxahje}",
+      "Abhishek Banerjee {Abhishek Banerjee Dblpddcxehcd}",
+      "Suresh Purini {Suresh Purini Dblpibxedfh}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "GRAMM: Fast CGRA Application Mapping Based on a Heuristic for Finding Graph Minors",
+     "authors": [
+      "Guanglei Zhou {Guanglei Zhou Dblpccbxcgch}",
+      "Mirjana Stojilović {Mirjana Stojilovic Dblpgixbbbfg}",
+      "Jason H. Anderson {Jason Helge Anderson Dblpegxehfd}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Improving the Reliability of FPGA CRO PUFs",
+     "authors": [
+      "Hayden Cook {Hayden Cook Dblpchgxdjcf}",
+      "Zephram Tripp {Zephram Tripp Dblpddfxjbib}",
+      "Brad Hutchings {Brad L. Hutchings Dblphxbradlhutchings}",
+      "Jeffrey Goeders {Jeffrey Goeders Dblpgfxbahhd}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "FPGA Accelerating Multi-source Transfer Learning with GAT for Bioactivities of Ligands Targeting Orphan G Protein-coupled Receptors",
+     "authors": [
+      "Ruiqi Chen {Ruiqi Chen Dblpbiexhahhyb}",
+      "Haoyang Zhang {Haoyang Zhang Dblpbddxhbia}",
+      "Jun Yu {Jun Yu Dblpfaxfhfeyba}",
+      "Kun Wang {Kun Wang Dblpafxbjfiyf}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "DIF-LUT: A Simple Yet Scalable Approximation for Non-linear Activation Function on FPGA",
+     "authors": [
+      "Yang Liu {Yang Liu Dblpfbxdhbaydhg}",
+      "Xiaoming He {Xiaoming He Dblpfaxdfcaye}",
+      "Jun Yu {Jun Yu Dblpfaxfhfeyba}",
+      "Kun Wang {Kun Wang Dblpafxbjfiyf}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Accelerating High-Rate Dynamic Systems with LSTM Networks",
+     "authors": [
+      "Ehsan Kabir {Ehsan Kabir Dblpchbxafab}",
+      "Daniel Coble {Daniel Coble Dblpdfgxdafi}",
+      "Joud N. Satme {Joud N. Satme Dblpdfgxdbic}",
+      "Austin R.J. Downey {Austin R. J. Downey Dblpcbhxdffi}",
+      "Jason D. Bakos {Jason D. Bakos Dblpfhxfbjd}",
+      "David Andrews {David Andrews Dblpcfxecbcyb}",
+      "Miaoqing Huang {Miaoqing Huang Dblpefxfijh}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Stress-resiliency of AI implementations on FPGAs",
+     "authors": [
+      "Jonas Krautter {Jonas Krautter Dblpccixhhab}",
+      "Paul R. Genssler {Paul R. Genssler Dblpbjdxddei}",
+      "Gloria Sepanta {Gloria Sepanta Dblpddjxafdj}",
+      "Hussam Amrouch {Hussam Amrouch Dblpjexbaggd}",
+      "Mehdi Tahoori {Mehdi Baradaran Tahoori Dblpffxdfij}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "A Novel Strategy for Flexible Placement and Routing of AVS Sensors on FPGAs",
+     "authors": [
+      "Christoph Niemann {Christoph Niemann Dblpcaxccgcyc}",
+      "Michael Rethfeldt {Michael Rethfeldt Dblpbgexhjjg}",
+      "Dirk Timmermann {Dirk Timmermann Dblpdbxbhi}"
+     ]
+    }
+   ]
+  }
+ ]
+}

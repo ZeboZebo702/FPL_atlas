@@ -46,3 +46,17 @@ In the FPL files every person is written `Name {Name Dblp<letters>}`, for exampl
 dblp person id written in letters (digits 0-9 -> a-j, "/" -> x, "-" -> y). So two people
 with one name (dblp: "Gang Li 0015", "Gang Li 0001") stay two circles, and one person whose
 name is printed in two ways stays one circle.
+
+## FPL: sessions from the programmes
+
+For FPL 2002, 2009 and 2011-2026 the conference programme was read once from the conference site
+(or its copy on https://web.archive.org/) and saved as `data/programme/fpl<year>.json`
+(source and date inside). After `tools/import_dblp.py`, `tools/add_programme.py` rewrites the files:
+
+- every paper of the proceedings that the programme names goes into its session, with its dblp line;
+  a paper shown in a poster session, the PhD forum or the demo night counts as a poster;
+- what the proceedings do not have (keynotes, invited, industry and lightning talks, panels,
+  programme-only posters and demos) is written from the programme;
+- papers of the proceedings that the programme does not name stay at the top, outside the sessions.
+
+Run: `python3 tools/import_dblp.py ... && python3 tools/add_programme.py`
