@@ -80,7 +80,7 @@ Increasing Flexibility of Cloud FPGA Virtualization | Jinjie Ruan {Jinjie Ruan D
 @session Convolutional Neural Nets II | 
 Design of High-Throughput Mixed-Precision CNN Accelerators on FPGA | Cecilia Latotzke {Cecilia Latotzke Dblpcidxgjje}; Tim Ciesielski {Tim Ciesielski Dblpdcgxfhic}; Tobias Gemmeke {Tobias Gemmeke Dblpfcxbacb}
 Feature dimensionality in CNN acceleration for high-throughput network intrusion detection | Laurens Le Jeune {Laurens Le Jeune Dblpcdfxaegi}; Toon Goedemé {Toon Goedemé Dblpbdxbadc}; Nele Mentens {Nele Mentens Dblpcdxdiha}
-@talk Data and Computation Reuse in CNNs using Memristor TCAMs | Rafael Fão de Moura {Rafael Fao de Moura Dblpbhfxfhgc}; João Paulo Cardoso De Lima {João Paulo Cardoso de Lima Dblpbfgxfcdj}; Luigi Carro {Luigi Carro Dblpcfxfcbe}
+@talk Data and Computation Reuse in CNNs using Memristor TCAMs | Rafael Fão de Moura {Rafael Fão de Moura Dblpbhfxfhgc}; João Paulo Cardoso De Lima {João Paulo Cardoso de Lima Dblpbfgxfcdj}; Luigi Carro {Luigi Carro Dblpcfxfcbe}
 @session Poster Panel III (posters) | 
 Assessing the Effectiveness of Active Fences Against SCAs for Multi-Tenant FPGAs | Christos Diktopoulos {Christos Diktopoulos Dblpdeaxeeej}; Konstantinos Georgopoulos {Konstantinos Georgopoulos Dblpihxiijh}; Andreas Brokalakis {Andreas Brokalakis Dblpdgxbagbd}; Georgios Christou {Georgios Christou Dblpbexfeig}; Grigorios Chrysos {Grigorios Chrysos Dblphfxgbbhyb}; Ioannis Morianos {Ioannis Morianos Dblpdddxjfcd}; Sotiris Ioannidis {Sotiris Ioannidis Dblpddxcjdj}
 Breaking an FPGA-Integrated NIST SP 800-193 Compliant TRNG Hard-IP Core with On-Chip Voltage-Based Fault Attacks | Dennis R. E. Gnad {Dennis R. E. Gnad Dblpbgbxabab}; Jiaqi Hu {Jiaqi Hu Dblpbdexdcgd}; Mehdi B. Tahoori {Mehdi Baradaran Tahoori Dblpffxdfij}

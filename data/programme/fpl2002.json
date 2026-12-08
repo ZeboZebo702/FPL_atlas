@@ -22,10 +22,10 @@
    "chairs": [],
    "items": [
     {
-     "kind": "paper",
-     "title": "Disruptive Trends by Custom",
+     "kind": "invited",
+     "title": "Disruptive Trends by Custom Compute Engines",
      "authors": [
-      "Compute Engines Reiner Hartenstein"
+      "Reiner Hartenstein {Reiner W. Hartenstein Dblphxrwhartenstein}"
      ]
     },
     {
@@ -65,7 +65,7 @@
    ]
   },
   {
-   "title": "Session 2C: Fpga Synthesis",
+   "title": "Session 2C: FPGA Synthesis",
    "chairs": [],
    "items": [
     {
@@ -127,7 +127,7 @@
    ]
   },
   {
-   "title": "Session 3B: Dsp Applications (1)",
+   "title": "Session 3B: DSP Applications (1)",
    "chairs": [],
    "items": [
     {
@@ -223,7 +223,7 @@
      "authors": [
       "S. Lopez-Buedo {Sergio López-Buedo Dblpbdxehec}",
       "P. Pernas {Pablo Pernas Dblpaaxeheb}",
-      "E. Boemo"
+      "E. Boemo {Eduardo I. Boemo Dblphcxefd}"
      ]
     },
     {
@@ -249,7 +249,7 @@
    ]
   },
   {
-   "title": "Session 5B: Dsp Applications (2)",
+   "title": "Session 5B: DSP Applications (2)",
    "chairs": [],
    "items": [
     {
@@ -257,7 +257,7 @@
      "title": "Multiplier-less realization of a Poly-phase Filter using LUT-based FPGAs",
      "authors": [
       "R.H. Turner {Richard H. Turner Dblpgixgjii}",
-      "R.Woods",
+      "R.Woods {Roger F. Woods Dblpwxrogerwoods}",
       "T. Courtney {Tim Courtney Dblpbgxcacd}"
      ]
     },
@@ -506,7 +506,7 @@
       "S. Blionas {Spyros Blionas Dblpehxgifc}",
       "K. Masselos {Konstantinos Masselos Dblpmxkostasmasselos}",
       "C. Dre {Chrissavgi Dre Dblpaexbjdj}",
-      "F. Ieromnimon",
+      "F. Ieromnimon {F. Z. Ieromnimon Dblpaaxfjif}",
       "T. Pagonis {T. Pagonis Dblpbcxfjhg}",
       "A. Pneymatikakis {Aristodemos Pneymatikakis Dblpcigxcbjf}",
       "A. Tatsaki {Anna Tatsaki Dblpijxcidg}",
@@ -777,7 +777,7 @@
    ]
   },
   {
-   "title": "Session 9C: Fpga-Based Arithmetic (1)",
+   "title": "Session 9C: FPGA-based Arithmetic (1)",
    "chairs": [],
    "items": [
     {
@@ -907,7 +907,7 @@
    ]
   },
   {
-   "title": "Session 11C: Fpga-Based Arithmetic (2)",
+   "title": "Session 11C: FPGA-based Arithmetic (2)",
    "chairs": [],
    "items": [
     {
@@ -1335,7 +1335,7 @@
    ]
   },
   {
-   "title": "Session 15B: Dsp Applications (3)",
+   "title": "Session 15B: DSP Applications (3)",
    "chairs": [],
    "items": [
     {
@@ -1343,7 +1343,7 @@
      "title": "Practical Considerations in the Synthesis of High Performance Digital Filters for Implementation on FPGAs",
      "authors": [
       "Joan Carletta {Joan Carletta Dblpcxjoancarletta}",
-      "Michael Rayman"
+      "Michael Rayman {M. D. Rayman Dblpgdxefbc}"
      ]
     },
     {
@@ -1472,7 +1472,7 @@
      "kind": "paper",
      "title": "Using Design Hierarchy to Improve Quality of Results in FPGAs",
      "authors": [
-      "Alireza S Kaviani"
+      "Alireza S Kaviani {Alireza Kaviani Dblpchxeeag}"
      ]
     }
    ]

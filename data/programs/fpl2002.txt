@@ -4,26 +4,27 @@
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
 # Left out: 0 records with no authors.
 # programme: https://web.archive.org/web/2003/http://www.lirmm.fr/fpl2002/Prog.html (read 2026-12-08)
-#   sessions, chairs, keynotes, panels, posters, PhD forum and demos added by tools/add_programme.py; 133 papers of the proceedings placed in their sessions, 7 items only in the programme, 2 papers of the proceedings not named in the programme (kept at the top)
+#   sessions, chairs, keynotes, panels, posters, PhD forum and demos added by tools/add_programme.py; 132 papers of the proceedings placed in their sessions, 8 items only in the programme, 3 papers of the proceedings not named in the programme (kept at the top)
 #   Preliminary programme of the conference site (no session chairs: all "to be defined"); keynote titles from the proceedings; tutorial left out.
+Disruptive Trends by Data-Stream-Based Computing | Reiner W. Hartenstein {Reiner W. Hartenstein Dblphxrwhartenstein}
 A Cryptanalytic Time-Memory Tradeoff: First FPGA Implementation | Jean-Jacques Quisquater {Jean-Jacques Quisquater Dblpqxjjquisquater}; François-Xavier Standaert {François-Xavier Standaert Dblpdixcbdi}; Gaël Rouvroy {Gaël Rouvroy Dblpicxdac}; Jean-Pierre David {Jean-Pierre David Dblpibxbha}; Jean-Didier Legat {Jean-Didier Legat Dblpbhxbhjh}
 An FPGA Implementation of the Linear Cryptanalysis | François Koeune {François Koeune Dblpjaxdgch}; Gaël Rouvroy {Gaël Rouvroy Dblpicxdac}; François-Xavier Standaert {François-Xavier Standaert Dblpdixcbdi}; Jean-Jacques Quisquater {Jean-Jacques Quisquater Dblpqxjjquisquater}; Jean-Pierre David {Jean-Pierre David Dblpibxbha}; Jean-Didier Legat {Jean-Didier Legat Dblpbhxbhjh}
 @session Session 1: Keynote address | 
 @keynote The Age of Adaptive Computing Is Here | Paul Master {Paul Master Dblpidxdgcd}
 @session Session 2A: Trends | 
-Disruptive Trends by Data-Stream-Based Computing | Reiner W. Hartenstein {Reiner W. Hartenstein Dblphxrwhartenstein}
+@invited Disruptive Trends by Custom Compute Engines | Reiner Hartenstein {Reiner W. Hartenstein Dblphxrwhartenstein}
 Multithreading for Logic-Centric Systems | Gordon J. Brebner {Gordon J. Brebner Dblpggxfhbj}
 @session Session 2B: Rapid Prototyping | 
 Fast Prototyping with Co-operation of Simulation and Emulation | Siavash Bayat Sarmadi {Siavash Bayat Sarmadi Dblpefxdbig}; Seyed Ghassem Miremadi {Seyed Ghassem Miremadi Dblpiaxedgb}; Ghazanfar Asadi {Hossein Asadi Dblpaxgasadi}; Ali Reza Ejlali {Ali Reza Ejlali Dblpexalirezaejlali}
 How Fast Is Rapid FPGA-based Prototyping: Lessons and Challenges from the Digital TV Design Prototyping Project | Helena Krupnova {Helena Krupnova Dblpacxgije}; Veronique Meurou {Veronique Meurou Dblpbexbiaa}; Christophe Barnichon {Christophe Barnichon Dblpjixchdh}; Carlos Serra {Carlos Serra Dblpidxhbi}; Farid Morsi {Farid Morsi Dblphixeihj}
-@session Session 2C: Fpga Synthesis | 
+@session Session 2C: FPGA Synthesis | 
 Implementing Asynchronous Circuits on LUT Based FPGAs | Quoc Thai Ho {Quoc Thai Ho Dblphixceae}; Jean-Baptiste Rigaud {Jean-Baptiste Rigaud Dblpaexcchc}; Laurent Fesquet {Laurent Fesquet Dblpghxdced}; Marc Renaudin {Marc Renaudin Dblpfjxeajc}; Robin Rolland {Robin Rolland Dblpjjxdhga}
 A Technique for FPGA Synthesis Driven by Automatic Source Code Analysis and Transformations | Beniamino Di Martino {Beniamino Di Martino Dblpbjxjfd}; Nicola Mazzocca {Nicola Mazzocca Dblpcexcjbg}; Giacinto Paolo Saggese {Giacinto Paolo Saggese Dblpdfxeffe}; Antonio G. M. Strollo {Antonio G. M. Strollo Dblpcdxcjfh}
 @session Session 3A: Custom Computing Engines | 
 Flexible Routing Architecture Generation for Domain-Specific Reconfigurable Subsystems | Katherine Compton {Katherine Compton Dblpagxcdib}; Akshay Sharma {Akshay Sharma Dblphaxgdjj}; Shawn Phillips {Shawn Phillips Dblpfixbbgg}; Scott Hauck {Scott Hauck Dblphxscotthauck}
 iPACE-V1: A Portable Adaptive Computing Engine for Real Time Applications | Jawad Khan {Jawad Khan Dblpehxgdbf}; Manish Handa {Manish Handa Dblpchxbjje}; Ranga Vemuri {Ranga Vemuri Dblpibxcjea}
 Field-Programmable Custom Computing Machines - A Taxonomy - | Mihai Sima {Mihai Sima Dblpabxbci}; Stamatis Vassiliadis {Stamatis Vassiliadis Dblpvxsvassiliadis}; Sorin Cotofana {Sorin Cotofana Dblpcxsorincotofana}; Jos T. J. van Eijndhoven {Jos T. J. van Eijndhoven Dblpexjostjvaneijndhoven}; Kees A. Vissers {Kees A. Vissers Dblpdbxfdh}
-@session Session 3B: Dsp Applications (1) | 
+@session Session 3B: DSP Applications (1) | 
 Embedded Reconfigurable Logic Core for DSP Applications | Katarzyna Leijten-Nowak {Katarzyna Leijten-Nowak Dblpjbxeie}; Jef L. van Meerbergen {Jef L. van Meerbergen Dblpbjxeeeg}
 Efficient FPGA-based QPSK Demodulation Loops: Application to the DVB Standard | Francisco Cardells-Tormo {Francisco Cardells-Tormo Dblpeixgcig}; Javier Valls-Coquillat {Javier Valls-Coquillat Dblpcexcddf}; Vicenc Almenar-Terre {Vicenc Almenar-Terre Dblpahxghe}; Vicente Torres-Carot {Vicente Torres-Carot Dblpbecxcjacyb}
 FPGA QAM Demodulator Design | Chris Dick {Chris Dick Dblpdaxbchb}; Fred Harris {Fred Harris Dblpagxecbyb}
@@ -38,7 +39,7 @@ Improved Functional Simulation of Dynamically Reconfigurable Logic | Ian Roberts
 Run-Time Reconfiguration to Check Temperature in Custom Computers: An Application of JBits Technology | Sergio López-Buedo {Sergio López-Buedo Dblpbdxehec}; Paula Riviere {Paula Riviere Dblpjcxbjga}; Pablo Pernas {Pablo Pernas Dblpaaxeheb}; Eduardo I. Boemo {Eduardo I. Boemo Dblphcxefd}
 Dynamic Reconfiguration in Mobile Systems | Gerard J. M. Smit {Gerard J. M. Smit Dblpsxgerardjmsmit}; Paul J. M. Havinga {Paul J. M. Havinga Dblphxpauljmhavinga}; Lodewijk T. Smit {Lodewijk T. Smit Dblpibxebec}; Paul M. Heysters {Paul M. Heysters Dblpdgxdajj}; Michèl A. J. Rosien {Michèl A. J. Rosien Dblphhxhadi}
 Using PARBIT to Implement Partial Run-Time Reconfigurable Systems | Edson L. Horta {Edson L. Horta Dblpjjxbdad}; John W. Lockwood {John W. Lockwood Dblpdbxbhbe}; Sergio Takeo Kofuji {Sergio Takeo Kofuji Dblpbcxgja}
-@session Session 5B: Dsp Applications (2) | 
+@session Session 5B: DSP Applications (2) | 
 Multiplier-less Realization of a Poly-phase Filter Using LUT-based FPGAs | Richard H. Turner {Richard H. Turner Dblpgixgjii}; Roger F. Woods {Roger F. Woods Dblpwxrogerwoods}; Tim Courtney {Tim Courtney Dblpbgxcacd}
 Speech Recognition on an FPGA Using Discrete and Continuous Hidden Markov Models | Stephen J. Melnikoff {Stephen J. Melnikoff Dblpjfxebgf}; Steven F. Quigley {Steven F. Quigley Dblpjaxcjid}; Martin J. Russell {Martin J. Russell Dblpcixgdj}
 FPGA Implementation of the Wavelet Packet Transform for High Speed Communications | Antony Jamin {Antony Jamin Dblpahxcecg}; Petri Mähönen {Petri Mähönen Dblpmxpetrimahonen}
@@ -98,7 +99,7 @@ U. Meyer-Baese, A. Lloris: Fast RNS FPL-based Communications Receiver Design and
 UltraSONIC: A Reconfigurable Architecture for Video Image Processing | Simon D. Haynes {Simon D. Haynes Dblpbhxcchi}; Henry G. Epsom {Henry G. Epsom Dblpjaxgfbf}; Richard J. Cooper {Richard J. Cooper Dblpafxhci}; Paul L. McAlpine {Paul L. McAlpine Dblpacxbbbg}
 Implementing the Discrete Cosine Transform Using the Xilinx Virtex FPGA | Trevor W. Fox {Trevor W. Fox Dblpibxcbeb}; Laurence E. Turner {Laurence E. Turner Dblphixdhec}
 Implementation of the JPEG 2000 Standard on a Virtex 1000 FPGA | Alexander Staller {Alexander Staller Dblpgaxfjfj}; Peter Dillinger {Peter Dillinger Dblpddxecgj}; Reinhard Männer {Reinhard Männer Dblpmxrmanner}
-@session Session 9C: Fpga-Based Arithmetic (1) | 
+@session Session 9C: FPGA-based Arithmetic (1) | 
 Small Multiplier-Based Multiplication and Division Operators for Virtex-II Devices | Jean-Luc Beuchat {Jean-Luc Beuchat Dblpicxdeje}; Arnaud Tisserand {Arnaud Tisserand Dblpccxdige}
 Automating Customisation of Floating-Point Designs | Altaf Abdul Gaffar {Altaf Abdul Gaffar Dblpdfxeh}; Wayne Luk {Wayne Luk Dblplxwayneluk}; Peter Y. K. Cheung {Peter Y. K. Cheung Dblpfexbacj}; Nabeel Shirazi {Nabeel Shirazi Dblpdgxfcfa}; James Hwang {James Hwang Dblpdexdfjb}
 Energy-Efficient Matrix Multiplication on FPGAs | Ju-wook Jang {Ju-wook Jang Dblpfixcbda}; Seonil Choi {Seonil Choi Dblpeixhie}; Viktor K. Prasanna {Viktor K. Prasanna Dblppxviktorkprasanna}
@@ -114,7 +115,7 @@ Handling FPGA Faults and Configuration Sequencing Using a Hardware Extension | P
 On the Set of Target Path Delay Faults in Sequential Subcircuits of LUT-based FPGAs | Andrzej Krasniewski {Andrzej Krasniewski Dblpjbxdbhc}
 Simulation-Based Analysis of SEU Effects on SRAM-based FPGAs | Maurizio Rebaudengo {Maurizio Rebaudengo Dblpdfxdcgc}; Matteo Sonza Reorda {Matteo Sonza Reorda Dblprxmatteosonzareorda}; Massimo Violante {Massimo Violante Dblpefxdijb}
 Exploiting Reconfigurability for Effective Testing of Delay Faults in Sequential Subcircuits of LUT-based FPGAs | Andrzej Krasniewski {Andrzej Krasniewski Dblpjbxdbhc}
-@session Session 11C: Fpga-Based Arithmetic (2) | 
+@session Session 11C: FPGA-based Arithmetic (2) | 
 Logarithmic Number System and Floating-Point Arithmetics on FPGA | Rudolf Matousek {Rudolf Matousek Dblpfcxddbg}; Milan Tichý {Milan Tichý Dblpehxggba}; Zdenek Pohl {Zdenek Pohl Dblphaxgiha}; Jiri Kadlec {Jiri Kadlec Dblpadxbagf}; Christopher I. Softley {Christopher I. Softley Dblpfhxcfef}; Nick Coleman {Nick Coleman Dblpcaxeiab}
 Novel Optimizations for Hardware Floating-Point Units in a Modern FPGA Architecture | Eric Roesler {Eric Roesler Dblpchxddej}; Brent E. Nelson {Brent E. Nelson Dblpjaxceee}
 Morphable Multipliers | Silviu M. S. A. Chiricescu {Silviu M. S. A. Chiricescu Dblpiixcegj}; Michael A. Schuette {Michael A. Schuette Dblpfjxheh}; Robin Glinton {Robin Glinton Dblpghxdcah}; Herman Schmit {Herman Schmit Dblpsxhermanschmit}
@@ -165,7 +166,7 @@ AES Implementation on FPGA: Time - Flexibility Tradeoff | Anna Labbé {Anna Labb
 Compiling Application-Specific Hardware | Mihai Budiu {Mihai Budiu Dblpbxmihaibudiu}; Seth Copen Goldstein {Seth Copen Goldstein Dblpgxscgoldstein}
 XPP-VC: A C Compiler with Temporal Partitioning for the PACT-XPP Architecture | João M. P. Cardoso {João M. P. Cardoso Dblpgbxeccc}; Markus Weinhardt {Markus Weinhardt Dblpdaxghha}
 Sea Cucumber: A Synthesizing Compiler for FPGAs | Justin L. Tripp {Justin L. Tripp Dblpdgxfacc}; Preston A. Jackson {Preston A. Jackson Dblpjcxgffi}; Brad L. Hutchings {Brad L. Hutchings Dblphxbradlhutchings}
-@session Session 15B: Dsp Applications (3) | 
+@session Session 15B: DSP Applications (3) | 
 Practical Considerations in the Synthesis of High Performance Digital Filters for Implementation on FPGAs | Joan Carletta {Joan Carletta Dblpcxjoancarletta}; M. D. Rayman {M. D. Rayman Dblpgdxefbc}
 Low Power High Speed Algebraic Integer Frequency Sampling Filters Using FPLDs | Uwe Meyer-Bäse {Uwe Meyer-Bäse Dblpabxeibc}; Javier Ramírez {Javier Ramírez Dblphfxbdgfyb}; Antonio García {Antonio García Dblpaaxcbigyb}
 High Performance Quadrature Digital Mixers for FPGAs | Francisco Cardells-Tormo {Francisco Cardells-Tormo Dblpeixgcig}; Javier Valls-Coquillat {Javier Valls-Coquillat Dblpcexcddf}

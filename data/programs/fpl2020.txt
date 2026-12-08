@@ -69,7 +69,7 @@ FLASH: FPGA Locality-Aware Sensitive Hash for Nearest Neighbor Search and Cluste
 @session Research Projects Event | Cristina Silvano {Cristina Silvano Dblpigxjad}; João Cardoso {João M. P. Cardoso Dblpgbxeccc}
 @talk CGRA-ME: A Framework for CGRA Architectural Modelling and Exploration | Jason Anderson {Jason Helge Anderson Dblpegxehfd}
 @talk The EDRA project: Bringing Efficient Reconfigurable Architectures to the Amazon Cloud for Bioinformatics Applications | Dimitris Theodoropoulos {Dimitris Theodoropoulos Dblpdfxfaddyb}
-@talk AITIA: Embedded AI Techniques for Industrial Applications | Michael Huebner
+@talk AITIA: Embedded AI Techniques for Industrial Applications | Michael Huebner {Michael Hübner Dblpfgxcjaa}
 @talk Evolve Acceleration Infrastructure and Use cases | Konstantina Koliogeorgi {Konstantina Koliogeorgi Dblpcacxcjce}
 @talk JOINTER: Joining flexible monitors with heterogeneous architectures | Francesca Palumbo {Francesca Palumbo Dblpbdxbbfe}
 @talk FPGAs in LEGaTO project: Building a Low Energy Toolset for Heterogeneous Computing | Osman Unsal {Osman S. Unsal Dblphjxbiaj}

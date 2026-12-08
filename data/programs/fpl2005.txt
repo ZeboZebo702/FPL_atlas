@@ -2,9 +2,10 @@
 # source: https://dblp.org/db/conf/fpl/
 #   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-07)
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
-# GAP: no sessions or session chairs (the proceedings list the papers only); keynotes and tutorials are marked @keynote / @talk.
-# Short papers, posters, PhD forum papers and demos printed in the proceedings are counted as papers.
 # Left out: 0 records with no authors.
+# programme: https://web.archive.org/web/2005/http://fpl.cs.tut.fi/overview.html (read 2026-12-08)
+#   sessions, chairs, keynotes, panels, posters, PhD forum and demos added by tools/add_programme.py; 66 papers of the proceedings placed in their sessions, 1 items only in the programme, 82 papers of the proceedings not named in the programme (kept at the top)
+#   Preliminary technical programme (overview, posters and PhD forum pages of the conference site). The full-paper sessions page and the PDF programmes were not archived, so the papers of the 30 oral sessions are not placed in sessions; keynote 1 speaker and keynote 2 title are not in the overview; tutorials left out.
 CUSTARD - A Customisable Threaded FPGA Soft Processor and Tools | Robert G. Dimond {Robert G. Dimond Dblpeexdcji}; Oskar Mencer {Oskar Mencer Dblpaixdcf}; Wayne Luk {Wayne Luk Dblplxwayneluk}
 A Reconfigurable Instruction Memory Hierarchy for Embedded Systems | Zhiguo Ge {Zhiguo Ge Dblpbaxgddj}; Hock-Beng Lim {Hock-Beng Lim Dblpgjxgiji}; Weng-Fai Wong {Weng-Fai Wong Dblpdhxbbed}
 Low-Cost Fully Reconfigurable Data-Path for FPGA-Based Multimedia Processor | Marco Lanuzza {Marco Lanuzza Dblpadxffej}; Stefania Perri {Stefania Perri Dblpccxgejc}; Martin Margala {Martin Margala Dblpmxmartinmargala}; Pasquale Corsonello {Pasquale Corsonello Dblpfcxehbi}
@@ -87,6 +88,9 @@ A Low-Cost Scalable Pipelined Reconfigurable Architecture for Simulation of Digi
 An FPGA-based Soft Multiprocessor System for IPv4 Packet Forwarding | Kaushik Ravindran {Kaushik Ravindran Dblpeexfbhg}; Nadathur Satish {Nadathur Satish Dblpcjxbajb}; Yujia Jin {Yujia Jin Dblpjixbcjf}; Kurt Keutzer {Kurt Keutzer Dblpkxkurtkeutzer}
 Snort Offloader: A Reconfigurable Hardware NIDS Filter | Haoyu Song {Haoyu Song Dblpffxfefayb}; Todd S. Sproull {Todd S. Sproull Dblpffxiibc}; Michael Attig {Michael Attig Dblpfaxdcff}; John W. Lockwood {John W. Lockwood Dblpdbxbhbe}
 HAIL: A Hardware-Accelerated Algorithm for Language Identification | Charles M. Kastner {Charles M. Kastner Dblpfexbcfc}; G. Adam Covington {G. Adam Covington Dblpefxbief}; Andrew A. Levine {Andrew A. Levine Dblpijxdaj}; John W. Lockwood {John W. Lockwood Dblpdbxbhbe}
+@session Keynote 2 | 
+@keynote Keynote 2 of FPL 2005 (title not in the programme) | Misha Burich {Misha Burich Dblpbexcehe}
+@session Poster Session 1 | 
 A Run-Time Reconfigurable Hardware Infrastructure for IP-Core Evaluation and Test | Rawat Siripokarpirom {Rawat Siripokarpirom Dblpbhxdbai}
 A High Performance Hardware Architecture for an SAD Reuse based Hierarchical Motion Estimation Algorithm for H.264 Video Coding | Sinan Yalcin {Sinan Yalcin Dblphexbba}; Hasan F. Ates {Hasan F. Ates Dblphaxdjb}; Ilker Hamzaoglu {Ilker Hamzaoglu Dblpggxeejc}
 Statistical Power Estimation for FPGA | Elias Todorovich {Elias Todorovich Dblpegxgdba}; Fabian Angarita {Fabian Angarita Dblpdcxchfb}; Javier Valls {Javier Valls-Coquillat Dblpcexcddf}; Eduardo I. Boemo {Eduardo I. Boemo Dblphcxefd}
@@ -102,6 +106,7 @@ Optimization of Start-Up Time and Quiescent Power Consumption of FPGAs | Artur S
 QPF: Efficient Quadratic Placement for FPGAs | Yonghong Xu {Yonghong Xu Dblpgaxghhc}; Mohammed A. S. Khalid {Mohammed A. S. Khalid Dblpdexcgef}
 Safe PLD-based Programmable Controllers | Jacobo Álvarez {Jacobo Álvarez Dblpbcfxhafc}; Jorge Marcos {Jorge Marcos Dblpbdxcjdi}; Santiago Fernández {Santiago Fernández Dblpijxgdhc}
 Performance and Energy Analysis of Task-Level Graph Transformation Techniques for Dynamically Reconfigurable Architectures | Juanjo Noguera {Juanjo Noguera Dblpcexgfac}; Rosa M. Badia {Rosa M. Badia Dblpiixjcj}
+@session Poster Session 2 | 
 A Heuristic Approach to Schedule Periodic Real-Time Tasks on Reconfigurable Hardware | Klaus Danne {Klaus Danne Dblpjfxfgei}; Marco Platzner {Marco Platzner Dblpgixdhci}
 A Framework for ODE-Based Multimodel Biochemical Simulations on an FPGA | Yasunori Osana {Yasunori Osana Dblpbgxeb}; Yow Iwaoka {Yow Iwaoka Dblpjbxcfbc}; Tomonori Fukushima {Tomonori Fukushima Dblpjdxebbg}; Masato Yoshimi {Masato Yoshimi Dblpjbxefga}; Akira Funahashi {Akira Funahashi Dblpgbxefaa}; Noriko Hiroi {Noriko Hiroi Dblpffxchge}; Yuichiro Shibata {Yuichiro Shibata Dblphgxjja}; Naoki Iwanaga {Naoki Iwanaga Dblpjexbjfd}; Hiroaki Kitano {Hiroaki Kitano Dblphbxbgcc}; Hideharu Amano {Hideharu Amano Dblpfjxbffi}
 Area-Efficient 2-D Shift-Variant Convolvers for FPGA-based Digital Image Processing | Francisco Cardells-Tormo {Francisco Cardells-Tormo Dblpeixgcig}; Pep-Lluis Molinet {Pep-Lluis Molinet Dblpcfxeihf}; Jordi Sempere-Agulló {Jordi Sempere-Agulló Dblpcbxbbgd}; Luis Baldez {Luis Baldez Dblpcbxddgi}; Marc Bautista-Palacios {Marc Bautista-Palacios Dblpahxgdej}
@@ -117,6 +122,7 @@ Low Power Domain-Specific Reconfigurable Array for Discrete Wavelet Transforms T
 Mapping an H.264/AVC Decoder onto the ADRES Reconfigurable Architecture | Bingfeng Mei {Bingfeng Mei Dblphixdjda}; Francisco-Javier Veredas {Francisco-Javier Veredas Dblpebxegei}; Bart Masschelein {Bart Masschelein Dblpabxdjfc}
 Parameterized Logic Power Consumption Models for FPGA based Systems | Jonathan A. Clarke {Jonathan A. Clarke Dblpgfxgfef}; Altaf Abdul Gaffar {Altaf Abdul Gaffar Dblpdfxeh}; George A. Constantinides {George A. Constantinides Dblpdixbjgg}
 Performance Improvements using Coarse-Grain Reconfigurable Logic in Embedded SoCs | Grigoris Dimitroulakos {Grigoris Dimitroulakos Dblpafxcjbd}; Michalis D. Galanis {Michalis D. Galanis Dblpgdxcghd}; Costas E. Goutis {Constantinos E. Goutis Dblpgxcostasegoutis}
+@session Poster Session 3 | 
 A Configuration Memory Architecture for Fast Run-Time-Reconfiguration of FPGAs | Usama Malik {Usama Malik Dblpfjxfj}; Oliver Diessel {Oliver Diessel Dblpbcxdhhj}
 A Novel Toolset for the Development of FPGA-like Reconfigurable Logic | Alexander Danilin {Alexander Danilin Dblpabxehih}; Martijn T. Bennebroek {Martijn T. Bennebroek Dblpjbxgjgj}; Sergei Sawitzki {Sergei Sawitzki Dblphixche}
 A Reconfigurable Perfect-Hashing Scheme for Packet Inspection | Ioannis Sourdis {Ioannis Sourdis Dblpbixbfa}; Dionisios N. Pnevmatikatos {Dionisios N. Pnevmatikatos Dblpaexdgjg}; Stephan Wong {Stephan Wong Dblpbcxebec}; Stamatis Vassiliadis {Stamatis Vassiliadis Dblpvxsvassiliadis}
@@ -133,6 +139,7 @@ Mullet - A Parallel Multiplier Generator | Kuen Hung Tsoi {Kuen Hung Tsoi Dblpdj
 NetFlow Probe Intended for High-Speed Networks | Martin Zádník {Martin Zádník Dblpjdxcfhj}; Tomas Pecenka {Tomas Pecenka Dblpbbxeaia}; Jan Korenek {Jan Korenek Dblpbjxgea}
 Performance Tuning of Iterative Algorithms in Signal Processing | Zdenek Pohl {Zdenek Pohl Dblphaxgiha}; Premysl Sucha {Premysl Sucha Dblpcjxjhd}; Jiri Kadlec {Jiri Kadlec Dblpadxbagf}; Zdenek Hanzálek {Zdenek Hanzálek Dblpebxcgca}
 Run-Time Scheduling for Random Multi-Tasking in Reconfigurable Coprocessors | Pascal Benoit {Pascal Benoit Dblpjjxbdbd}; Jürgen Becker {Jürgen Becker Dblpbxjurgenbecker}; Michel Robert {Michel Robert Dblpcdxgcaj}; Lionel Torres {Lionel Torres Dblpgexgjge}; Gilles Sassatelli {Gilles Sassatelli Dblpiixfabe}; Gaston Cambon {Gaston Cambon Dblphfxfgfe}
+@session PhD Forum | 
 A Low-Energy FPGA: Architecture Design and Software-Supported Design Flow | Kostas Siozios {Kostas Siozios Dblpsxksiozios}; Dimitrios Soudris {Dimitrios Soudris Dblpsxdimitriossoudris}; Adonios Thanailakis {Adonios Thanailakis Dblptxadoniosthanailakis}
 A Power-Performance Scalable FPGA Using Configurable Voltage Domains and Design Mapping Tool | Frank Honoré {Frank Honoré Dblpffxebec}
 An Approach to Scalable Molecular Dynamics Simulation Using Supercomputing Adaptive Processing Elements | Luis E. Cordova {Luis E. Cordova Dblpacxjga}; Duncan A. Buell {Duncan A. Buell Dblpbxduncanabuell}

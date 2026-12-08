@@ -116,7 +116,7 @@ Large multipliers with fewer DSP blocks | Florent de Dinechin {Florent de Dinech
 Area estimation and optimisation of FPGA routing fabrics | Alastair M. Smith {Alastair M. Smith Dblpdjxfifb}; George A. Constantinides {George A. Constantinides Dblpdixbjgg}; Peter Y. K. Cheung {Peter Y. K. Cheung Dblpfexbacj}
 In field, energy-performance tunable FPGA architectures | Bita Nezamfar {Bita Nezamfar Dblpadxibcc}; Mark Horowitz {Mark Horowitz Dblphxmarkhorowitz}
 Static versus scheduled interconnect in Coarse-Grained Reconfigurable Arrays | Brian Van Essen {Brian Van Essen Dblpfhxddac}; Aaron Wood {Aaron Wood Dblpidxfdbg}; Allan Carroll {Allan Carroll Dblpbjxfbhi}; Stephen Friedman {Stephen Friedman Dblpbbxchfb}; Robin Panda {Robin Panda Dblpggxfgae}; Benjamin Ylvisaker {Benjamin Ylvisaker Dblpajxgih}; Carl Ebeling {Carl Ebeling Dblpexcarlebeling}; Scott Hauck {Scott Hauck Dblphxscotthauck}
-@session Session T2C: Image Processing Applications | Tom VanCourt
+@session Session T2C: Image Processing Applications | Tom VanCourt {Tom Van Court Dblpfcxgdhb}
 A fast parallel matrix multiplication reconfigurable unit utilized in face recognitions systems | Joannis Sotiropoulos {Joannis Sotiropoulos Dblpafxibcc}; Ioannis Papaefstathiou {Ioannis Papaefstathiou Dblpbjxeeij}
 Design space exploration of reconfigurable systems for calculating flying object's optimal noise reduction paths | Dimitrios Kontos {Dimitrios Kontos Dblpfaxibcc}; Ioannis Papaefstathiou {Ioannis Papaefstathiou Dblpbjxeeij}; Dionisios N. Pnevmatikatos {Dionisios N. Pnevmatikatos Dblpaexdgjg}
 Real-time processing of local contrast enhancement on FPGA | Kentaro Kokufuta {Kentaro Kokufuta Dblpgfxibcb}; Tsutomu Maruyama {Tsutomu Maruyama Dblpjbxegbg}

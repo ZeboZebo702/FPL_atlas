@@ -982,7 +982,7 @@
   {
    "title": "Session T2C: Image Processing Applications",
    "chairs": [
-    "Tom VanCourt"
+    "Tom VanCourt {Tom Van Court Dblpfcxgdhb}"
    ],
    "items": [
     {
@@ -1065,7 +1065,7 @@
      "kind": "poster",
      "title": "Compensating for Variability in FPGAs by Re-Mapping and Re-Placement",
      "authors": [
-      "Pete Sedcole",
+      "Pete Sedcole {N. Pete Sedcole Dblpjaxbbhi}",
       "Edward Stott {Edward A. Stott Dblpiixbabj}",
       "Peter Cheung {Peter Y. K. Cheung Dblpfexbacj}"
      ]
