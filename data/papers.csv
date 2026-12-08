@@ -131,415 +131,521 @@ edition,year,kind,title,people,session,programme
 5,1995,paper,Implementation Approaches for Reconfigurable Logic Applications,Brad L. Hutchings; Michael J. Wirthlin,,fpl1995.txt
 5,1995,paper,Use of Reconfigurability in Variable-Length Code Detection at Video Rates,Gordon J. Brebner; John Gray,,fpl1995.txt
 5,1995,paper,Classification and Performance of Reconfigurable Architectures,Steve Guccione; Mario J. Gonzalez,,fpl1995.txt
-6,1996,paper,Portable Pipeline Synthesis for FCCMs,Markus Weinhardt,,fpl1996.txt
-6,1996,paper,Performance-Directed Technology-Mapping for LUT-Based FPGAs - What Role Do Decomposition and Covering Play?,Christian Legl; Klaus Eckl; Bernd Wurth,,fpl1996.txt
-6,1996,paper,A Framework for Developing Parameterised FPGA Libraries,Wayne Luk; Shaori Guo; Nabeel Shirazi; N. Zhuang,,fpl1996.txt
-6,1996,paper,FACT: Co-evaluation Environment for FPGA Architecture and CAD System,Toshiaki Miyazaki; Akihiro Tsutsui; Kenji Ishii; Naohisa Ohta,,fpl1996.txt
-6,1996,paper,A Universal CLA Adder Generator for SRAM-Based FPGAs,Jörn Stohmann; Erich Barke,,fpl1996.txt
-6,1996,paper,An Emulation System of the WASMII: A Data Driven Computer on a Virtual Hardware,Yuichiro Shibata; Xiao-ping Ling; Hideharu Amano,,fpl1996.txt
-6,1996,paper,Custom Computing Machines vs. Hardware/Software Codesign: From a globalized point of view,Reiner W. Hartenstein; Jürgen Becker; Rainer Kress,,fpl1996.txt
-6,1996,paper,The Design of a Coprocessor Board Using Xilinx's XC6200 FPGA - An Experience Report,Stefan H.-M. Ludwig,,fpl1996.txt
-6,1996,paper,RACE: Reconfigurable and Adaptive Computing Environment,Doug Smith; Dinesh Bhatia,,fpl1996.txt
-6,1996,paper,Computing 2-D DFTs Using FPGAs,Chris Dick,,fpl1996.txt
-6,1996,paper,"CAPpartx: Computer Aided Prototyping Partitioning for Xilinx FPGAs, a Hierarchical Partitioning Tool for Rapid Prototyping",Ulrike Ober; Hans-Jürgen Herpel; Manfred Glesner,,fpl1996.txt
-6,1996,paper,Architectural Synthesis and Efficient Circuit Implementation for Field Programmable Gate Arrays,David W. Trainor; Roger F. Woods,,fpl1996.txt
-6,1996,paper,RaPiD - Reconfigurable Pipelined Datapath,Carl Ebeling; Darren C. Cronquist; Paul Franklin,,fpl1996.txt
-6,1996,paper,Solving Satisfiability Problems on FPGAs,Takayuki Suyama; Makoto Yokoo; Hiroshi Sawada,,fpl1996.txt
-6,1996,paper,FPGA Implementation of the Block-Matching Algorithm for Motion Estimation in Image Coding,César Sanz; Laura de Zulueta; Juan M. Meneses,,fpl1996.txt
-6,1996,paper,Parallel CRC Computation in FPGAs,Michael Braun; Jörg Friedrich; Thomas Grün; Josef Lembert,,fpl1996.txt
-6,1996,paper,Coherent Demodulation with FPGAs,Uwe Meyer-Bäse,,fpl1996.txt
-6,1996,paper,The Trianus System and Its Application to Custom Computing,Stephan W. Gehring; Stefan H.-M. Ludwig,,fpl1996.txt
-6,1996,paper,Logic Synthesis for FPGAs Using A Mixed Exclusive-/Inclusive-OR Form,Nigel Lester; Jonathan Saul,,fpl1996.txt
-6,1996,paper,Flexible Codesign Target Architecture for Early Prototyping of CMIST Systems,Kalle Tammemäe; Mattias O'Nils; Ahmed Hemani,,fpl1996.txt
-6,1996,paper,ATTEMPT-1: A Reconfigurable Multiprocessor Testbed,Keisuke Inoue; Toru Kisuki; Michitaka Okuno; Etsuko Shimizu; Takuya Terasawa; Hideharu Amano,,fpl1996.txt
-6,1996,paper,A Slow Motion Engine for the Analysis of FPGA-Based Prototypes,Nikolaj Janzen; Franz-Josef Rammig,,fpl1996.txt
-6,1996,paper,Implementing Reconfigurable Datapaths in FPGAs for Adaptive Filter Design,Alfred Hesener,,fpl1996.txt
-6,1996,paper,A Fast Constant Coefficient Multiplier for the XC6200,Tom Kean; Bernie New; Robert Slous,,fpl1996.txt
-6,1996,paper,Key Issues for User Acceptance of FPGA Design Tools,Albrecht Ditzinger; Ralph Remme,,fpl1996.txt
-6,1996,paper,Reconfigurable DSP Demonstrators for the Development of Spacecraft Payload Processors,B. L. Combridge; P. S. Cornfield; S. Naunton,,fpl1996.txt
-6,1996,paper,Reconfigurable Logic Based Fibre Channel Network Card With Sub 2 Micro-Second Raw Latency,Steve Casselman,,fpl1996.txt
-6,1996,paper,An Asynchronous Transfer Mode (ATM) Stream Demultiplexer and Switch,John R. Haddy; David J. Skellern,,fpl1996.txt
-6,1996,paper,Optically Reconfigurable FPGAs: Is this a Future Trend?,Milan Vasilko; Djamel Ait-Boudaoud,,fpl1996.txt
-6,1996,paper,CCSimP - An Instruction-level Custom-Configurable Processor for FPLDs,Zoran A. Salcic; R. Bruce Maunder,,fpl1996.txt
-6,1996,paper,Architectural Synthesis Techniques for Dynamically Reconfigurable Logic,Milan Vasilko; Djamel Ait-Boudaoud,,fpl1996.txt
-6,1996,paper,Fast Reconfigurable Crossbar Switching in FPGAs,Holger Eggers; Patrick Lysaght; Hugh Dick; Gordon Charles McGregor,,fpl1996.txt
-6,1996,paper,Growable FPGA Macro Generator,Gulsun Yasar; Julie Devins; Yelena Tsyrkina; Gregg Stadtlander; Eric Millham,,fpl1996.txt
 6,1996,paper,Architectural Strategies for Implementing an Image Processing Algorithm on XC6000 FPGA,Jean-Paul Heron; Roger F. Woods,,fpl1996.txt
-6,1996,paper,A Virtual Hardware Operating System for the Xilinx XC6200,Gordon J. Brebner,,fpl1996.txt
-6,1996,paper,An Experimental Programmable Environment for Prototyping Digital Circuits,Andrej Trost; Roman Kuznar; Andrej Zemva; Baldomir Zajc,,fpl1996.txt
-6,1996,paper,Migration from Schematic-Based Designs to a VHDL Synthesis Environment,Michael Gschwind; Christian Mautner,,fpl1996.txt
-6,1996,paper,ASIC Design and FPGA Design: A Unified Design Methodology Applied to Different Technologies,Alessandro Balboni; Loris Valenti,,fpl1996.txt
-6,1996,paper,FIR Filtering with FPGAs Using Quadrature Sigma-Delta Modulation Encoding,Chris Dick; Fred Harris,,fpl1996.txt
-6,1996,paper,A New FPGA Technology Mapping Approach by Cluster Merging,Kang Yi; Chu Shik Jhon,,fpl1996.txt
-6,1996,paper,An EPLD Based Transient Recorder for Simulation of Video Signal Processing Devices in an VHDL Environment Close to System Level Conditions,L. Larsson,,fpl1996.txt
-6,1996,paper,Convolutional Error Decoding with FPGAs,Uwe Meyer-Bäse,,fpl1996.txt
-6,1996,paper,Metastability Characteristics Testing for Programmable Logic Design,Branka Medved Rogina; Karolj Skala; Bozidar Vojnovic,,fpl1996.txt
-6,1996,paper,Implementing Sigma Delta Modulator Prototype Designs on an FPGA,Kevin Rowley; Colin Lyden,,fpl1996.txt
-6,1996,paper,Design of a VME Parametrized Library for FPGAs,José Luis Ruiz; Yago Torroja; José Luis García,,fpl1996.txt
-6,1996,paper,Development of a Telephone Answering Machine in a Lab - FPGAs in Education,Guido Schumacher; Bernhard Josko; Gerhard Wagner; Martin Radetzki,,fpl1996.txt
-6,1996,paper,FPGA Design Migration: Some Remarks,Vassilliy Tchoumatchenko; Tania Vassileva; R. Ribas; Alain Guyot,,fpl1996.txt
-6,1996,paper,Concurrent Design of Hardware/Software Dedicated Systems,Sébastien Pillement; Lionel Torres; Michel Robert; Gaston Cambon,,fpl1996.txt
-6,1996,paper,The Implementation of a Field Programmable Logic Based Co-Processor for the Acceleration of Discrete Event Simulators,Abdellah Touhafi; Wouter Brissinck; Erik F. Dirkx,,fpl1996.txt
-6,1996,paper,Computing Weight Distributions of Binary Linear Block Codes on a CCM,Markus Weinhardt,,fpl1996.txt
-7,1997,paper,Multicontext dynamic reconfiguration and real time probing on a novel mixed signal programmable device with on-chip microprocessor,Julio Faura; Juan Manuel Moreno; Miguel Angel Aguirre Echánove; Phuoc van Duong; Josep Maria Insenser,,fpl1997.txt
-7,1997,paper,CAD-oriented FPGA and dedicated CAD system for telecommunications,Toshiaki Miyazaki; Atsushi Takahara; Masaru Katayama; Takahiro Murooka; Takaki Ichimori; Ken-nosuke Fukami; Akihiro Tsutsui; Kazuhiro Hayashi,,fpl1997.txt
-7,1997,paper,"Rothko: A three dimensional FPGA architecture, its fabrication, and design tools",Miriam Leeser; Waleed Meleis; Mankuan Michael Vai; Paul M. Zavracky,,fpl1997.txt
-7,1997,paper,Extending dynamic circuit switching to meet the challenges of new FPGA architectures,Gordon Charles McGregor; Patrick Lysaght,,fpl1997.txt
-7,1997,paper,Performance evaluation of a full speed PCI initiator and target subsystem using FPGAs,David Robinson; Patrick Lysaght; Gordon Charles McGregor; Hugh Dick,,fpl1997.txt
-7,1997,paper,Implementation of pipelined multipliers on Xilinx FPGAs,Tien-Toan Do; Holger Kropp; Markus Schwiegershausen; Peter Pirsch,,fpl1997.txt
-7,1997,paper,The XC6200DS development system,Stuart Nisbet; Steve Guccione,,fpl1997.txt
-7,1997,paper,Thermal monitoring on FPGAs using ring-oscillators,Eduardo I. Boemo; Sergio López-Buedo,,fpl1997.txt
-7,1997,paper,A reconfigurable approach to low cost media processing,Igor Kostarnov; Steve Morley; Javed Osmany; Charlie Solomon,,fpl1997.txt
-7,1997,paper,Riley-2: A flexible platform for codesign and dynamic reconfigurable computing research,Patrick I. Mackinlay; Peter Y. K. Cheung; Wayne Luk; Richard Sandiford,,fpl1997.txt
-7,1997,paper,Stream synthesis for a wormhole run-time reconfigurable platform,Brian Kahne; Peter Athanas,,fpl1997.txt
-7,1997,paper,Pipeline morphing and virtual pipelines,Wayne Luk; Nabeel Shirazi; Shaori Guo; Peter Y. K. Cheung,,fpl1997.txt
-7,1997,paper,Parallel Graph colouring using FPGAs,Barry Rising; Max van Daalen; Peter Burge; John Shawe-Taylor,,fpl1997.txt
-7,1997,paper,Run-time compaction of FPGA designs,Oliver Diessel; Hossam A. ElGindy,,fpl1997.txt
-7,1997,paper,Partial reconfiguration of FPGA mapped designs with applications to fault tolerance and yield enhancement,John Marty Emmert; Dinesh Bhatia,,fpl1997.txt
-7,1997,paper,A case study of partially evaluated hardware circuits: Key-specific DES,Jason Leonard; William H. Mangione-Smith,,fpl1997.txt
-7,1997,paper,Run-time parameterised circuits for the Xilinx XC6200,Rob Payne,,fpl1997.txt
-7,1997,paper,Automatc identification of swappable logic units in XC6200 circuitry,Gordon J. Brebner,,fpl1997.txt
-7,1997,paper,Towards an expert system for a priori estimation of reconfiguration latency in dynamically reconfigurable logic,Patrick Lysaght,,fpl1997.txt
-7,1997,paper,Exploiting reconfigurability through domain-specific systems,Brad L. Hutchings,,fpl1997.txt
-7,1997,paper,Technology mapping by binate covering,Michal Servít; Kang Yi,,fpl1997.txt
-7,1997,paper,"VPR: A new packing, placement and routing tool for FPGA research",Vaughn Betz; Jonathan Rose,,fpl1997.txt
-7,1997,paper,Technology mapping of heterogeneous LUT-based FPGAs,Maurice Kilavuka Inuani; Jonathan Saul,,fpl1997.txt
-7,1997,paper,Technology-driven FSM partitioning for synthesis of large sequential circuits targeting lookup-table based FPGAs,Klaus Feske; Sven Mulka; Manfred Koegst; Günter Elst,,fpl1997.txt
-7,1997,paper,Technology mapping of LUT based FPGAs for delay optimisation,Xiaochun Lin; Erik L. Dagless; Aiguo Lu,,fpl1997.txt
-7,1997,paper,Automatic mapping of algorithms onto multiple FPGA-SRAM modules,S. J. B. Acock; Keith R. Dimond,,fpl1997.txt
-7,1997,paper,FPLD HDL synthesis employing high-level evolutionary algorithm optimisation,R. Bruce Maunder; Zoran A. Salcic; George G. Coghill,,fpl1997.txt
-7,1997,paper,A hardware/software partitioning algorithm for custom computing machines,Anton V. Chichkov; Carlos Beltrán Almeida,,fpl1997.txt
-7,1997,paper,The Java environment for reconfigurable computing,Eric Lechner; Steve Guccione,,fpl1997.txt
-7,1997,paper,Data scheduling to increase performance of parallel accelerators,Reiner W. Hartenstein; Jürgen Becker; Michael Herz; Ulrich Nageldinger,,fpl1997.txt
-7,1997,paper,An operating system for custom computing machines based on the Xputer paradigm,Rainer Kress; Reiner W. Hartenstein; Ulrich Nageldinger,,fpl1997.txt
-7,1997,paper,Fast parallel implementation of DFT using configurable devices,Andreas Dandalis; Viktor K. Prasanna,,fpl1997.txt
-7,1997,paper,Enhancing fixed point DSP processor performance by adding CPLDs as coprocessing elements,David Greenfield; Caleb Crome; Martin S. Won; Doug Amos,,fpl1997.txt
-7,1997,paper,A case study of algorithm implementation in reconfigurable hardware and software,Mark Shand,,fpl1997.txt
-7,1997,paper,A reconfigurable data-localised array for morphological algorithms,Anjit Sekhar Chaudhuri; Peter Y. K. Cheung; Wayne Luk,,fpl1997.txt
-7,1997,paper,Virtual radix array processors (V-RaAP),B. Bramer; D. Chauham; M. K. Ibrahim; Amar Aggoun,,fpl1997.txt
-7,1997,paper,An FPGA implementation of a matched filter detector for spread spectrum communications systems,T. Mathews; S. G. Gibb; Laurence E. Turner; Peter J. W. Graumann; Michel Fattouche,,fpl1997.txt
-7,1997,paper,An NTSC and PAL closed caption processor,Sayan Teerapnyawatt; Krit Athikulwongse,,fpl1997.txt
-7,1997,paper,A 800 Mpixel/sec reconfigurable image correlator on XC6216,Tom Kean; Ann Duncan,,fpl1997.txt
-7,1997,paper,A reconfigurable coprocessor for a PCI-based real time computer vision system,Ferran Lisa; Faustino Cuadrado; Dolores Rexachs; Jordi Carrabina,,fpl1997.txt
-7,1997,paper,Real-time stereopsis using FPGAs,Paul A. Dunn; Peter I. Corke,,fpl1997.txt
-7,1997,paper,FPGA implementation of a digital IQ demodulator using VHDL,Ching-Chuen Jong; Y. Y. H. Lam; L. S. Ng,,fpl1997.txt
-7,1997,paper,"Hardware compilation, configurable platforms and ASICs for self-validating sensors",Ian Page,,fpl1997.txt
-7,1997,paper,PostscriptTM rendering with virtual hardware,Satnam Singh; John W. Patterson; Jim Burns; Michael Winston Dales,,fpl1997.txt
-7,1997,paper,P4: A platform for FPGA implementation of protocol boosters,Ilija Hadzic; Jonathan M. Smith,,fpl1997.txt
-7,1997,paper,Satisfiability on reconfigurable hardware,Miron Abramovici; Daniel G. Saab,,fpl1997.txt
-7,1997,paper,Auto-configurable array for GCD computation,Tudor Jebelean,,fpl1997.txt
-7,1997,paper,Structural versus algorithmic approaches for efficient adders on Xilinx 5200 FPGA,Bernard Laurent; Gilles Bosco; Gabriele Saucier,,fpl1997.txt
-7,1997,paper,FPGA implementation of real-time digital controllers using on-line arithmetic,Arnaud Tisserand; Martin Dimmler,,fpl1997.txt
-7,1997,paper,A prototyping environment for fuzzy controllers,Thomas Hollstein; Andreas Kirschbaum; Manfred Glesner,,fpl1997.txt
-7,1997,paper,A reconfigurable sensor-data processing system for personal robots,Kazumasa Nukata; Yuichiro Shibata; Hideharu Amano; Yuichiro Anzai,,fpl1997.txt
-8,1998,paper,New CAD Framework Extends Simulation of Dynamically Reconfigurable Logic,David Robinson; Gordon Charles McGregor; Patrick Lysaght,,fpl1998.txt
-8,1998,paper,Pebble: A Language for Parametrised and Reconfigurable Hardware Design,Wayne Luk; Steve McKeever,,fpl1998.txt
-8,1998,paper,Integrated Development Environment for Logic Synthesis Based on Dynamically Reconfigurable FPGAs,Valery Sklyarov; Ricardo Sal Monteiro; Nuno Lau; Andreia Melo; Arnaldo S. R. Oliveira; Konstantin Kondratjuk,,fpl1998.txt
-8,1998,paper,Designing for Xilinx XC6200 FPGAs,Reiner W. Hartenstein; Michael Herz; Frank Gilbert,,fpl1998.txt
-8,1998,paper,"Perspectives of Reconfigurable Computing in Research, Industry and Education",Jürgen Becker; Andreas Kirschbaum; Frank-Michael Renner; Manfred Glesner,,fpl1998.txt
-8,1998,paper,Field-Programmable Logic: Catalyst for New Computing Paradigms,Gordon J. Brebner,,fpl1998.txt
-8,1998,paper,Run-Time Management of Dynamically Recongigurable Designs,Nabeel Shirazi; Wayne Luk; Peter Y. K. Cheung,,fpl1998.txt
-8,1998,paper,Acceleration of Satisfiability Algorithms by Reconfigurable Hardware,Marco Platzner; Giovanni De Micheli,,fpl1998.txt
-8,1998,paper,An Optimized Design Flow for Fast FPGA-Based Rapid Prototyping,Jörn Stohmann; Klaus Harbich; Markus Olbrich; Erich Barke,,fpl1998.txt
-8,1998,paper,A Knowledge-Based System for Prototyping on FPFAs,Helena Krupnova; Vu DucAnh Dinh; Gabriele Saucier,,fpl1998.txt
-8,1998,paper,JVX - A Rapid Prototyping System Based on Java and FPGAs,Robert Macketanz; Wolfgang Karl,,fpl1998.txt
-8,1998,paper,Prototyping New ILP Architectures Using FPGAs,Joy Shetler; Brian Hemme; Chia Yang; Christopher Hinsz,,fpl1998.txt
-8,1998,paper,CAD System for ASM and FSM Synthesis,Samary Baranov,,fpl1998.txt
-8,1998,paper,Fast Floorplanning for FPGAs,John Marty Emmert; Akash Randhar; Dinesh Bhatia,,fpl1998.txt
-8,1998,paper,SRAM-Based FPGAs: A Fault Model for the Configurable Logig Modules,Michel Renovell; Jean-Michel Portal; Joan Figueras; Yervant Zorian,,fpl1998.txt
-8,1998,paper,Reconfigurable Hardware as Shared Resource in Multipurpose Computers,Gunter Haug; Wolfgang Rosenstiel,,fpl1998.txt
-8,1998,paper,Reconfigurable Computer Array: The Bridge between High Speed Sensors and Low Speed Computing,Scott H. Robinson; Michael P. Caffrey; Mark E. Dunham,,fpl1998.txt
-8,1998,paper,A Reconfigurable Engine for Real-Time Video Processing,Wayne Luk; P. Andreou; Arran Derbyshire; Florent de Dinechin; J. Rice; Nabeel Shirazi; D. Siganos,,fpl1998.txt
-8,1998,paper,An FPFA Implementation of a Magnetic Bearing Controller for Mechatronic Applications,Frank-Michael Renner; Jürgen Becker; Manfred Glesner,,fpl1998.txt
-8,1998,paper,Exploiting Contemporary Memory Techniques in Reconfigurable Accelerators,Reiner W. Hartenstein; Michael Herz; Thomas Hoffmann; Ulrich Nageldinger,,fpl1998.txt
-8,1998,paper,Self Modifying Circuitry - A Platform for Tractable Virtual Circuitry,Adam Donlin,,fpl1998.txt
-8,1998,paper,REACT: Reactive Environment for Runtime Reconfiguration,Dinesh Bhatia; PariVallal Kannan; Kuldeep S. Simha; Karthikeya M. Gajjala Purna,,fpl1998.txt
-8,1998,paper,Evaluation of the XC6200-series Architecture for Cryptographic Applications,Stephen Charlwood; Philip James-Roxby,,fpl1998.txt
-8,1998,paper,An FPFA Based Object Recognition Machine,Ali Zakerolhosseini; Peter Lee; Ed Horne,,fpl1998.txt
-8,1998,paper,PCI-SCI Protocol Translations: Applying Microprogramming Concepts to FPGAs,Georg Acher; Wolfgang Karl; Markus Leberecht,,fpl1998.txt
-8,1998,paper,Instruction-Level Parallelism for Reconfigurable Computing,Timothy J. Callahan; John Wawrzynek,,fpl1998.txt
-8,1998,paper,A Hardwar/Software Co-design Environment for Reconfigurable Logic Systems,Gordon Charles McGregor; David Robinson; Patrick Lysaght,,fpl1998.txt
-8,1998,paper,Mapping Loops onto Reconfigurable Architectures,Kiran Bondalapati; Viktor K. Prasanna,,fpl1998.txt
-8,1998,paper,Speed Optimization of the ALR Circuit Using an FPGA with Embedded RAM: A Design Experience,Sameh W. Asaad; Kevin W. Warren,,fpl1998.txt
-8,1998,paper,High-Level Synthesis for Dynamically Reconfigurable Hardware/Software Systems,Rainer Kress; Andreas Pyttel,,fpl1998.txt
-8,1998,paper,Dynamic Specialisation of XC6200 FPGAs by Parial Evaluation,Nicholas McKay; Satnam Singh,,fpl1998.txt
-8,1998,paper,WebScope: A Circuit Debug Tool,Steve Guccione,,fpl1998.txt
-8,1998,paper,Computing Goldbach Partitions Using Pseudo-random Bit Generator Operators on a FPFA Systolic Array,Dominique Lavenier; Yannick Saouter,,fpl1998.txt
-8,1998,paper,Solving Boolean Satisfiability with Dynamic Hardware Configurations,Peixin Zhong; Margaret Martonosi; Pranav Ashar; Sharad Malik,,fpl1998.txt
-8,1998,paper,Modular Exponent Realization on FPGAs,Juri Põldre; Kalle Tammemäe; Marek Mandre,,fpl1998.txt
-8,1998,paper,Cost Effective 2×2 Inner Product Processors,Béla Fehér; Gábor Szedö,,fpl1998.txt
-8,1998,paper,A Field-Programmable Gate-Array System for Evolutionary Computation,Tsutomu Maruyama; Terunobu Funatsu; Tsutomu Hoshino,,fpl1998.txt
-8,1998,paper,A Transmutable Telecom System,Toshiaki Miyazaki; Kazuhiro Shirakawa; Masaru Katayama; Takahiro Murooka; Atsushi Takahara,,fpl1998.txt
+6,1996,session,Session 1: High-level Design I,,,fpl1996.txt
+6,1996,paper,Portable Pipeline Synthesis for FCCMs,Markus Weinhardt,Session 1: High-level Design I,fpl1996.txt
+6,1996,paper,Performance-Directed Technology-Mapping for LUT-Based FPGAs - What Role Do Decomposition and Covering Play?,Christian Legl; Klaus Eckl; Bernd Wurth,Session 1: High-level Design I,fpl1996.txt
+6,1996,session,Session 2: New SW and HW Development Tools,,,fpl1996.txt
+6,1996,paper,A Framework for Developing Parameterised FPGA Libraries,Wayne Luk; Shaori Guo; Nabeel Shirazi; N. Zhuang,Session 2: New SW and HW Development Tools,fpl1996.txt
+6,1996,paper,FACT: Co-evaluation Environment for FPGA Architecture and CAD System,Toshiaki Miyazaki; Akihiro Tsutsui; Kenji Ishii; Naohisa Ohta,Session 2: New SW and HW Development Tools,fpl1996.txt
+6,1996,paper,A Universal CLA Adder Generator for SRAM-Based FPGAs,Jörn Stohmann; Erich Barke,Session 2: New SW and HW Development Tools,fpl1996.txt
+6,1996,paper,An Emulation System of the WASMII: A Data Driven Computer on a Virtual Hardware,Yuichiro Shibata; Xiao-ping Ling; Hideharu Amano,Session 2: New SW and HW Development Tools,fpl1996.txt
+6,1996,session,Session 3: Custom Computers,,,fpl1996.txt
+6,1996,paper,Custom Computing Machines vs. Hardware/Software Codesign: From a globalized point of view,Reiner W. Hartenstein; Jürgen Becker; Rainer Kress,Session 3: Custom Computers,fpl1996.txt
+6,1996,paper,The Design of a Coprocessor Board Using Xilinx's XC6200 FPGA - An Experience Report,Stefan H.-M. Ludwig,Session 3: Custom Computers,fpl1996.txt
+6,1996,paper,RACE: Reconfigurable and Adaptive Computing Environment,Doug Smith; Dinesh Bhatia,Session 3: Custom Computers,fpl1996.txt
+6,1996,paper,Computing 2-D DFTs Using FPGAs,Chris Dick,Session 3: Custom Computers,fpl1996.txt
+6,1996,session,Session 4: High-level Design II,,,fpl1996.txt
+6,1996,paper,"CAPpartx: Computer Aided Prototyping Partitioning for Xilinx FPGAs, a Hierarchical Partitioning Tool for Rapid Prototyping",Ulrike Ober; Hans-Jürgen Herpel; Manfred Glesner,Session 4: High-level Design II,fpl1996.txt
+6,1996,paper,Architectural Synthesis and Efficient Circuit Implementation for Field Programmable Gate Arrays,David W. Trainor; Roger F. Woods,Session 4: High-level Design II,fpl1996.txt
+6,1996,paper,RaPiD - Reconfigurable Pipelined Datapath,Carl Ebeling; Darren C. Cronquist; Paul Franklin,Session 4: High-level Design II,fpl1996.txt
+6,1996,session,Session 5: Applications,,,fpl1996.txt
+6,1996,paper,Solving Satisfiability Problems on FPGAs,Takayuki Suyama; Makoto Yokoo; Hiroshi Sawada,Session 5: Applications,fpl1996.txt
+6,1996,paper,FPGA Implementation of the Block-Matching Algorithm for Motion Estimation in Image Coding,César Sanz; Laura de Zulueta; Juan M. Meneses,Session 5: Applications,fpl1996.txt
+6,1996,paper,Parallel CRC Computation in FPGAs,Michael Braun; Jörg Friedrich; Thomas Grün; Josef Lembert,Session 5: Applications,fpl1996.txt
+6,1996,paper,Coherent Demodulation with FPGAs,Uwe Meyer-Bäse,Session 5: Applications,fpl1996.txt
+6,1996,session,Session 6: Hardware/Software Co-Design,,,fpl1996.txt
+6,1996,paper,The Trianus System and Its Application to Custom Computing,Stephan W. Gehring; Stefan H.-M. Ludwig,Session 6: Hardware/Software Co-Design,fpl1996.txt
+6,1996,paper,Logic Synthesis for FPGAs Using A Mixed Exclusive-/Inclusive-OR Form,Nigel Lester; Jonathan Saul,Session 6: Hardware/Software Co-Design,fpl1996.txt
+6,1996,paper,Flexible Codesign Target Architecture for Early Prototyping of CMIST Systems,Kalle Tammemäe; Mattias O'Nils; Ahmed Hemani,Session 6: Hardware/Software Co-Design,fpl1996.txt
+6,1996,session,Session 7: ASIC Emulators etc.,,,fpl1996.txt
+6,1996,paper,ATTEMPT-1: A Reconfigurable Multiprocessor Testbed,Keisuke Inoue; Toru Kisuki; Michitaka Okuno; Etsuko Shimizu; Takuya Terasawa; Hideharu Amano,Session 7: ASIC Emulators etc.,fpl1996.txt
+6,1996,paper,A Slow Motion Engine for the Analysis of FPGA-Based Prototypes,Nikolaj Janzen; Franz-Josef Rammig,Session 7: ASIC Emulators etc.,fpl1996.txt
+6,1996,session,Session 9: Vendor session,,,fpl1996.txt
+6,1996,paper,Implementing Reconfigurable Datapaths in FPGAs for Adaptive Filter Design,Alfred Hesener,Session 9: Vendor session,fpl1996.txt
+6,1996,talk,Implementing Reconfigurable Datapaths in FPGAs for Adaptive Filter Design (second presentation),Alfred Hesener,Session 9: Vendor session,fpl1996.txt
+6,1996,paper,A Fast Constant Coefficient Multiplier for the XC6200,Tom Kean; Bernie New; Robert Slous,Session 9: Vendor session,fpl1996.txt
+6,1996,paper,Key Issues for User Acceptance of FPGA Design Tools,Albrecht Ditzinger; Ralph Remme,Session 9: Vendor session,fpl1996.txt
+6,1996,session,Session 10: Industrial Applications and Experiences,,,fpl1996.txt
+6,1996,paper,Reconfigurable DSP Demonstrators for the Development of Spacecraft Payload Processors,B. L. Combridge; P. S. Cornfield; S. Naunton,Session 10: Industrial Applications and Experiences,fpl1996.txt
+6,1996,paper,Reconfigurable Logic Based Fibre Channel Network Card With Sub 2 Micro-Second Raw Latency,Steve Casselman,Session 10: Industrial Applications and Experiences,fpl1996.txt
+6,1996,paper,An Asynchronous Transfer Mode (ATM) Stream Demultiplexer and Switch,John R. Haddy; David J. Skellern,Session 10: Industrial Applications and Experiences,fpl1996.txt
+6,1996,session,Session 11: Reconfiguration Aspects,,,fpl1996.txt
+6,1996,paper,Optically Reconfigurable FPGAs: Is this a Future Trend?,Milan Vasilko; Djamel Ait-Boudaoud,Session 11: Reconfiguration Aspects,fpl1996.txt
+6,1996,paper,CCSimP - An Instruction-level Custom-Configurable Processor for FPLDs,Zoran A. Salcic; R. Bruce Maunder,Session 11: Reconfiguration Aspects,fpl1996.txt
+6,1996,paper,Architectural Synthesis Techniques for Dynamically Reconfigurable Logic,Milan Vasilko; Djamel Ait-Boudaoud,Session 11: Reconfiguration Aspects,fpl1996.txt
+6,1996,paper,Fast Reconfigurable Crossbar Switching in FPGAs,Holger Eggers; Patrick Lysaght; Hugh Dick; Gordon Charles McGregor,Session 11: Reconfiguration Aspects,fpl1996.txt
+6,1996,session,Session 12: CAD user experiences,,,fpl1996.txt
+6,1996,paper,Growable FPGA Macro Generator,Gulsun Yasar; Julie Devins; Yelena Tsyrkina; Gregg Stadtlander; Eric Millham,Session 12: CAD user experiences,fpl1996.txt
+6,1996,paper,A Virtual Hardware Operating System for the Xilinx XC6200,Gordon J. Brebner,Session 12: CAD user experiences,fpl1996.txt
+6,1996,paper,An Experimental Programmable Environment for Prototyping Digital Circuits,Andrej Trost; Roman Kuznar; Andrej Zemva; Baldomir Zajc,Session 12: CAD user experiences,fpl1996.txt
+6,1996,paper,Migration from Schematic-Based Designs to a VHDL Synthesis Environment,Michael Gschwind; Christian Mautner,Session 12: CAD user experiences,fpl1996.txt
+6,1996,session,Poster session (Session 8),,,fpl1996.txt
+6,1996,poster,ASIC Design and FPGA Design: A Unified Design Methodology Applied to Different Technologies,Alessandro Balboni; Loris Valenti,Poster session (Session 8),fpl1996.txt
+6,1996,poster,FIR Filtering with FPGAs Using Quadrature Sigma-Delta Modulation Encoding,Chris Dick; Fred Harris,Poster session (Session 8),fpl1996.txt
+6,1996,poster,A New FPGA Technology Mapping Approach by Cluster Merging,Kang Yi; Chu Shik Jhon,Poster session (Session 8),fpl1996.txt
+6,1996,poster,An EPLD Based Transient Recorder for Simulation of Video Signal Processing Devices in an VHDL Environment Close to System Level Conditions,L. Larsson,Poster session (Session 8),fpl1996.txt
+6,1996,poster,Convolutional Error Decoding with FPGAs,Uwe Meyer-Bäse,Poster session (Session 8),fpl1996.txt
+6,1996,poster,Metastability Characteristics Testing for Programmable Logic Design,Branka Medved Rogina; Karolj Skala; Bozidar Vojnovic,Poster session (Session 8),fpl1996.txt
+6,1996,poster,Implementing Sigma Delta Modulator Prototype Designs on an FPGA,Kevin Rowley; Colin Lyden,Poster session (Session 8),fpl1996.txt
+6,1996,poster,Design of a VME Parametrized Library for FPGAs,José Luis Ruiz; Yago Torroja; José Luis García,Poster session (Session 8),fpl1996.txt
+6,1996,poster,Development of a Telephone Answering Machine in a Lab - FPGAs in Education,Guido Schumacher; Bernhard Josko; Gerhard Wagner; Martin Radetzki,Poster session (Session 8),fpl1996.txt
+6,1996,poster,FPGA Design Migration: Some Remarks,Vassilliy Tchoumatchenko; Tania Vassileva; R. Ribas; Alain Guyot,Poster session (Session 8),fpl1996.txt
+6,1996,poster,Concurrent Design of Hardware/Software Dedicated Systems,Sébastien Pillement; Lionel Torres; Michel Robert; Gaston Cambon,Poster session (Session 8),fpl1996.txt
+6,1996,poster,The Implementation of a Field Programmable Logic Based Co-Processor for the Acceleration of Discrete Event Simulators,Abdellah Touhafi; Wouter Brissinck; Erik F. Dirkx,Poster session (Session 8),fpl1996.txt
+6,1996,poster,Computing Weight Distributions of Binary Linear Block Codes on a CCM,Markus Weinhardt,Poster session (Session 8),fpl1996.txt
+7,1997,session,Session 1: Devices and Architectures,,,fpl1997.txt
+7,1997,paper,Multicontext dynamic reconfiguration and real time probing on a novel mixed signal programmable device with on-chip microprocessor,Julio Faura; Juan Manuel Moreno; Miguel Angel Aguirre Echánove; Phuoc van Duong; Josep Maria Insenser,Session 1: Devices and Architectures,fpl1997.txt
+7,1997,paper,CAD-oriented FPGA and dedicated CAD system for telecommunications,Toshiaki Miyazaki; Atsushi Takahara; Masaru Katayama; Takahiro Murooka; Takaki Ichimori; Ken-nosuke Fukami; Akihiro Tsutsui; Kazuhiro Hayashi,Session 1: Devices and Architectures,fpl1997.txt
+7,1997,paper,"Rothko: A three dimensional FPGA architecture, its fabrication, and design tools",Miriam Leeser; Waleed Meleis; Mankuan Michael Vai; Paul M. Zavracky,Session 1: Devices and Architectures,fpl1997.txt
+7,1997,session,Poster Session A,,,fpl1997.txt
+7,1997,poster,Extending dynamic circuit switching to meet the challenges of new FPGA architectures,Gordon Charles McGregor; Patrick Lysaght,Poster Session A,fpl1997.txt
+7,1997,poster,Performance evaluation of a full speed PCI initiator and target subsystem using FPGAs,David Robinson; Patrick Lysaght; Gordon Charles McGregor; Hugh Dick,Poster Session A,fpl1997.txt
+7,1997,poster,Implementation of pipelined multipliers on Xilinx FPGAs,Tien-Toan Do; Holger Kropp; Markus Schwiegershausen; Peter Pirsch,Poster Session A,fpl1997.txt
+7,1997,poster,The XC6200DS development system,Stuart Nisbet; Steve Guccione,Poster Session A,fpl1997.txt
+7,1997,session,Session 2: Devices and Systems,,,fpl1997.txt
+7,1997,paper,Thermal monitoring on FPGAs using ring-oscillators,Eduardo I. Boemo; Sergio López-Buedo,Session 2: Devices and Systems,fpl1997.txt
+7,1997,paper,A reconfigurable approach to low cost media processing,Igor Kostarnov; Steve Morley; Javed Osmany; Charlie Solomon,Session 2: Devices and Systems,fpl1997.txt
+7,1997,paper,Riley-2: A flexible platform for codesign and dynamic reconfigurable computing research,Patrick I. Mackinlay; Peter Y. K. Cheung; Wayne Luk; Richard Sandiford,Session 2: Devices and Systems,fpl1997.txt
+7,1997,session,Session 3: Reconfiguration I,,,fpl1997.txt
+7,1997,paper,Stream synthesis for a wormhole run-time reconfigurable platform,Brian Kahne; Peter Athanas,Session 3: Reconfiguration I,fpl1997.txt
+7,1997,paper,Pipeline morphing and virtual pipelines,Wayne Luk; Nabeel Shirazi; Shaori Guo; Peter Y. K. Cheung,Session 3: Reconfiguration I,fpl1997.txt
+7,1997,paper,Parallel Graph colouring using FPGAs,Barry Rising; Max van Daalen; Peter Burge; John Shawe-Taylor,Session 3: Reconfiguration I,fpl1997.txt
+7,1997,session,Poster Session B,,,fpl1997.txt
+7,1997,poster,Run-time compaction of FPGA designs,Oliver Diessel; Hossam A. ElGindy,Poster Session B,fpl1997.txt
+7,1997,poster,Partial reconfiguration of FPGA mapped designs with applications to fault tolerance and yield enhancement,John Marty Emmert; Dinesh Bhatia,Poster Session B,fpl1997.txt
+7,1997,poster,A case study of partially evaluated hardware circuits: Key-specific DES,Jason Leonard; William H. Mangione-Smith,Poster Session B,fpl1997.txt
+7,1997,poster,Run-time parameterised circuits for the Xilinx XC6200,Rob Payne,Poster Session B,fpl1997.txt
+7,1997,session,Session 4: Reconfiguration II,,,fpl1997.txt
+7,1997,paper,Automatc identification of swappable logic units in XC6200 circuitry,Gordon J. Brebner,Session 4: Reconfiguration II,fpl1997.txt
+7,1997,paper,Towards an expert system for a priori estimation of reconfiguration latency in dynamically reconfigurable logic,Patrick Lysaght,Session 4: Reconfiguration II,fpl1997.txt
+7,1997,paper,Exploiting reconfigurability through domain-specific systems,Brad L. Hutchings,Session 4: Reconfiguration II,fpl1997.txt
+7,1997,session,Session 5: Physical Design Tools,,,fpl1997.txt
+7,1997,paper,Technology mapping by binate covering,Michal Servít; Kang Yi,Session 5: Physical Design Tools,fpl1997.txt
+7,1997,paper,"VPR: A new packing, placement and routing tool for FPGA research",Vaughn Betz; Jonathan Rose,Session 5: Physical Design Tools,fpl1997.txt
+7,1997,paper,Technology mapping of heterogeneous LUT-based FPGAs,Maurice Kilavuka Inuani; Jonathan Saul,Session 5: Physical Design Tools,fpl1997.txt
+7,1997,session,Poster Session C,,,fpl1997.txt
+7,1997,poster,Technology-driven FSM partitioning for synthesis of large sequential circuits targeting lookup-table based FPGAs,Klaus Feske; Sven Mulka; Manfred Koegst; Günter Elst,Poster Session C,fpl1997.txt
+7,1997,poster,Technology mapping of LUT based FPGAs for delay optimisation,Xiaochun Lin; Erik L. Dagless; Aiguo Lu,Poster Session C,fpl1997.txt
+7,1997,poster,Automatic mapping of algorithms onto multiple FPGA-SRAM modules,S. J. B. Acock; Keith R. Dimond,Poster Session C,fpl1997.txt
+7,1997,poster,FPLD HDL synthesis employing high-level evolutionary algorithm optimisation,R. Bruce Maunder; Zoran A. Salcic; George G. Coghill,Poster Session C,fpl1997.txt
+7,1997,poster,A hardware/software partitioning algorithm for custom computing machines,Anton V. Chichkov; Carlos Beltrán Almeida,Poster Session C,fpl1997.txt
+7,1997,session,Session 6: Custom Computing and Codesign,,,fpl1997.txt
+7,1997,paper,The Java environment for reconfigurable computing,Eric Lechner; Steve Guccione,Session 6: Custom Computing and Codesign,fpl1997.txt
+7,1997,paper,Data scheduling to increase performance of parallel accelerators,Reiner W. Hartenstein; Jürgen Becker; Michael Herz; Ulrich Nageldinger,Session 6: Custom Computing and Codesign,fpl1997.txt
+7,1997,paper,An operating system for custom computing machines based on the Xputer paradigm,Rainer Kress; Reiner W. Hartenstein; Ulrich Nageldinger,Session 6: Custom Computing and Codesign,fpl1997.txt
+7,1997,session,Session 7: Signal Processing,,,fpl1997.txt
+7,1997,paper,Fast parallel implementation of DFT using configurable devices,Andreas Dandalis; Viktor K. Prasanna,Session 7: Signal Processing,fpl1997.txt
+7,1997,paper,Enhancing fixed point DSP processor performance by adding CPLDs as coprocessing elements,David Greenfield; Caleb Crome; Martin S. Won; Doug Amos,Session 7: Signal Processing,fpl1997.txt
+7,1997,paper,A case study of algorithm implementation in reconfigurable hardware and software,Mark Shand,Session 7: Signal Processing,fpl1997.txt
+7,1997,session,Poster Session D,,,fpl1997.txt
+7,1997,poster,A reconfigurable data-localised array for morphological algorithms,Anjit Sekhar Chaudhuri; Peter Y. K. Cheung; Wayne Luk,Poster Session D,fpl1997.txt
+7,1997,poster,Virtual radix array processors (V-RaAP),B. Bramer; D. Chauham; M. K. Ibrahim; Amar Aggoun,Poster Session D,fpl1997.txt
+7,1997,poster,An FPGA implementation of a matched filter detector for spread spectrum communications systems,T. Mathews; S. G. Gibb; Laurence E. Turner; Peter J. W. Graumann; Michel Fattouche,Poster Session D,fpl1997.txt
+7,1997,poster,An NTSC and PAL closed caption processor,Sayan Teerapnyawatt; Krit Athikulwongse,Poster Session D,fpl1997.txt
+7,1997,session,Session 8: Image and Video Processing,,,fpl1997.txt
+7,1997,paper,A 800 Mpixel/sec reconfigurable image correlator on XC6216,Tom Kean; Ann Duncan,Session 8: Image and Video Processing,fpl1997.txt
+7,1997,paper,A reconfigurable coprocessor for a PCI-based real time computer vision system,Ferran Lisa; Faustino Cuadrado; Dolores Rexachs; Jordi Carrabina,Session 8: Image and Video Processing,fpl1997.txt
+7,1997,paper,Real-time stereopsis using FPGAs,Paul A. Dunn; Peter I. Corke,Session 8: Image and Video Processing,fpl1997.txt
+7,1997,session,"Session 9: Communications, Sensors and Graphics",,,fpl1997.txt
+7,1997,paper,FPGA implementation of a digital IQ demodulator using VHDL,Ching-Chuen Jong; Y. Y. H. Lam; L. S. Ng,"Session 9: Communications, Sensors and Graphics",fpl1997.txt
+7,1997,paper,"Hardware compilation, configurable platforms and ASICs for self-validating sensors",Ian Page,"Session 9: Communications, Sensors and Graphics",fpl1997.txt
+7,1997,paper,PostscriptTM rendering with virtual hardware,Satnam Singh; John W. Patterson; Jim Burns; Michael Winston Dales,"Session 9: Communications, Sensors and Graphics",fpl1997.txt
+7,1997,paper,P4: A platform for FPGA implementation of protocol boosters,Ilija Hadzic; Jonathan M. Smith,"Session 9: Communications, Sensors and Graphics",fpl1997.txt
+7,1997,session,Poster Session E,,,fpl1997.txt
+7,1997,poster,Satisfiability on reconfigurable hardware,Miron Abramovici; Daniel G. Saab,Poster Session E,fpl1997.txt
+7,1997,poster,Auto-configurable array for GCD computation,Tudor Jebelean,Poster Session E,fpl1997.txt
+7,1997,poster,Structural versus algorithmic approaches for efficient adders on Xilinx 5200 FPGA,Bernard Laurent; Gilles Bosco; Gabriele Saucier,Poster Session E,fpl1997.txt
+7,1997,session,Session 10: Control and Robotics,,,fpl1997.txt
+7,1997,paper,FPGA implementation of real-time digital controllers using on-line arithmetic,Arnaud Tisserand; Martin Dimmler,Session 10: Control and Robotics,fpl1997.txt
+7,1997,paper,A prototyping environment for fuzzy controllers,Thomas Hollstein; Andreas Kirschbaum; Manfred Glesner,Session 10: Control and Robotics,fpl1997.txt
+7,1997,paper,A reconfigurable sensor-data processing system for personal robots,Kazumasa Nukata; Yuichiro Shibata; Hideharu Amano; Yuichiro Anzai,Session 10: Control and Robotics,fpl1997.txt
 8,1998,paper,A Survey of Reconfigurable Computing Architectures,Bozidar Radunovic; Veljko M. Milutinovic,,fpl1998.txt
-8,1998,paper,A Novel Field Programmable Gat Array Architecture for High Speed Arithmetic Processing,N. L. Miller; Steven F. Quigley,,fpl1998.txt
-8,1998,paper,Accelerating DTP with Reconfigurable Computing Engines,Donald MacVicar; Satnam Singh,,fpl1998.txt
-8,1998,paper,Hardware Mapping of a Parallel Algorithm for Matrix-Vector Multiplication Overlapping Communications and Computations,Carmen N. Ojeda-Guerra; Roberto Esper-Chaín; M. Estupiñán; Elsa M. Macías; Álvaro Suárez Sarmiento,,fpl1998.txt
-8,1998,paper,An Interactive Datasheet for the Xilinx XC6200,Gordon J. Brebner,,fpl1998.txt
-8,1998,paper,Fast Adaptive Image Processing in FPGAs Using Stack Filters,Neil Woolfries; Patrick Lysaght; Stephen Marshall; Gordon Charles McGregor; David Robinson,,fpl1998.txt
-8,1998,paper,Increasing Microprocessor Performance with Tightly-Coupled Reconfigurable Logic Arrays,Sergei Sawitzki; Achim Gratz; Rainer G. Spallek,,fpl1998.txt
-8,1998,paper,A High-Performance Computing Module for a Low Earth Orbit Satellite Using Reconfigurable Logic,Neil W. Bergmann; Peter R. Sutton,,fpl1998.txt
-8,1998,paper,Maestro-Link: A High Performance Interconnect for PC Cluster,Shinichi Yamagiwa; Masaaki Ono; Takeshi Yamazaki; Pusit Kulkasem; Masayuki Hirota; Koichi Wada,,fpl1998.txt
-8,1998,paper,A Hardware Implementation of Constraint Satisfaction Problem Based on New Reconfigurable LSI Architecture,Tsunemichi Shiozawa; Kiyoshi Oguri; Kouichi Nagami; Hideyuki Ito; Ryusuke Konishi; Norbert Imlig,,fpl1998.txt
-8,1998,paper,A Hardwar Operating System for Dynamic Reconfiguration of FPGAs,Pedro Merino; Juan Carlos López; Margarida F. Jacome,,fpl1998.txt
-8,1998,paper,High Speed Low Level Image Processing on FPGAs Using Distributed Arithmetic,Elena Cerro-Prada; Philip James-Roxby,,fpl1998.txt
-8,1998,paper,A Flexible Implementation of High-Performance FIR Filters on Xilinx FPGAs,Tien-Toan Do; Holger Kropp; Carsten Reuter; Peter Pirsch,,fpl1998.txt
-8,1998,paper,Implementing Processor Arrays on FPGAs,István Vassányi,,fpl1998.txt
-8,1998,paper,Reconfigurable Hardware - A Study in Codesign,Samuel Holmström; Kaisa Sere,,fpl1998.txt
-8,1998,paper,Statechart-Based HW/SW-Codesign of a Multi-FPGA-Board and a Microprocessor,Claude Ackad,,fpl1998.txt
-8,1998,paper,Simulation of ATM Switches Using Dynamically Reconfigurable FPGAs,Abdellah Touhafi; Wouter Brissinck; Erik F. Dirkx,,fpl1998.txt
-8,1998,paper,Fast Prototyping Using System Emulators,Tero Rissa; Tommi Mäkeläinen; Jarkko Niittylahti; Jouni Siirtola,,fpl1998.txt
-8,1998,paper,Space-efficient Mapping of 2D-DCT onto Dynamically Configurable Coarse-Grained Architectures,Andreas Dandalis; Viktor K. Prasanna,,fpl1998.txt
-8,1998,paper,XILINX4000 Architecture-Driven Synthesis for Speed,Igor Lemberski; M. Ratniece,,fpl1998.txt
-8,1998,paper,The PLD-Implementation of Boolean Function Characterized by Minimum Delay,Valeri Tomachev,,fpl1998.txt
-8,1998,paper,Reconfigurable PCI-Bus Interface (RPCI),A. Abo Shosha; P. Reinhart; F. Rongen,,fpl1998.txt
-8,1998,paper,Programmabel Prototyping System for Image Processing,Andrej Trost; Andrej Zemva; Baldomir Zajc,,fpl1998.txt
-8,1998,paper,A Co-simulation Concept for an Efficient Analysis of Complex Logic Designs,J. Fischer; C. Müller; H. Kurz,,fpl1998.txt
-8,1998,paper,Programming and Implementation of Reconfigurable Routers,Andreas C. Döring; Wolfgang Obelöer; Gunther Lustig,,fpl1998.txt
-8,1998,paper,Virtual Instruments Based on Reconfigurable Logic,María José Moure; María Dolores Valdés; Enrique Mandado,,fpl1998.txt
-8,1998,paper,The >S<puter: Introducing a Novel Concept for Dispatching Instructions Using Reconfigurable Hardware,Christian Siemers; Dietmar P. F. Möller,,fpl1998.txt
-8,1998,paper,A 6200 Model and Editor Based on Object Technology,Loïc Lagadec; Bernard Pottier,,fpl1998.txt
-8,1998,paper,Interfacing Hardware and Software,Michael Eisenring; Jürgen Teich,,fpl1998.txt
-8,1998,paper,Generating Layouts for Self-implementing Modules,James Hwang; Cameron Patterson; S. Mohan; Eric Dellinger; Sujoy Mitra; Ralph Wittig,,fpl1998.txt
-9,1999,paper,"Reconfigurable Processors for High-Performance, Embedded Digital Signal Processing",Paul S. Graham; Brent E. Nelson,,fpl1999.txt
-9,1999,paper,Auditory Signal Processing in Hardware: A Linear Gammatone Filterbank Design for a Model of the Auditory System,M. Brucke; Arne Schulz; Wolfgang Nebel,,fpl1999.txt
-9,1999,paper,SONIC - A Plug-In Architecture for Video Processing,Simon D. Haynes; Peter Y. K. Cheung; Wayne Luk; John Stone,,fpl1999.txt
-9,1999,paper,DRIVE: An Interpretive Simulation and Visualization Environment for Dynamically Reconfigurable Systems,Kiran Bondalapati; Viktor K. Prasanna,,fpl1999.txt
-9,1999,paper,Modelling and Synthesis of Configuration Controllers for Dynamically Reconfigurable Logic Systems Using the DCS CAD Framework,David Robinson; Patrick Lysaght,,fpl1999.txt
-9,1999,paper,Optimal Finite Field Multipliers for FPGAs,Gregory C. Ahlquist; Brent E. Nelson; Michael Rice,,fpl1999.txt
-9,1999,paper,Memory Access Optimization and RAM Inference for Pipeline Vectorization,Markus Weinhardt; Wayne Luk,,fpl1999.txt
-9,1999,paper,Analysis and Optimization of 3-D FPGA Design Parameters,Silviu M. S. A. Chiricescu; Mankuan Michael Vai,,fpl1999.txt
-9,1999,paper,Tabu Search: Ultra-Fast Placement for FPGAs,John Marty Emmert; Dinesh Bhatia,,fpl1999.txt
-9,1999,paper,Placement Optimization Based on Global Routing Updating for System Partitioning onto Multi-FPGA Mesh Topologies,Juan de Vicente; Juan Lanchares; Román Hermida,,fpl1999.txt
-9,1999,paper,Hierarchical Interactive Approach to Partition Large Designs into FPGAs,Helena Krupnova; Gabriele Saucier,,fpl1999.txt
-9,1999,paper,Logical-to-Physical Memory Mapping for FPGAs with Dual-Port Embedded Arrays,William K. C. Ho; Steven J. E. Wilton,,fpl1999.txt
-9,1999,paper,DYNASTY: A Temporal Floorplanning Based CAD Framework for Dynamically Reconfigurable Logic Systems,Milan Vasilko,,fpl1999.txt
-9,1999,paper,A Bipartitioning Algorithm for Dynamic Reconfigurable Programmable Logic,E. Cantó; Juan Manuel Moreno; Joan Cabestany; Julio Faura; Josep Maria Insenser,,fpl1999.txt
-9,1999,paper,Self Controlling Dynamic Reconfiguration: A Case Study,Gordon Charles McGregor; Patrick Lysaght,,fpl1999.txt
-9,1999,paper,An Internet Based Development Framework for Reconfigurable Computing,Reiner W. Hartenstein; Michael Herz; Ulrich Nageldinger; Thomas Hoffmann,,fpl1999.txt
-9,1999,paper,On Tool Integration in High-Performance FPGA Design Flows,Andreas Koch,,fpl1999.txt
-9,1999,paper,Hardware-Software Codesign for Dynamically Reconfigurable Architectures,Karam S. Chatha; Ranga Vemuri,,fpl1999.txt
-9,1999,paper,Serial Hardware Libraries for Reconfigurable Designs,Wayne Luk; Arran Derbyshire; Shaori Guo; D. Siganos,,fpl1999.txt
-9,1999,paper,Reconfigurable Computing in Remote and Harsh Environments,Gordon J. Brebner; Neil W. Bergmann,,fpl1999.txt
-9,1999,paper,Communication Synthesis for Reconfigurable Embedded Systems,Michael Eisenring; Marco Platzner; Lothar Thiele,,fpl1999.txt
-9,1999,paper,Run-Time Parameterizable Cores,Steve Guccione; Delon Levi,,fpl1999.txt
-9,1999,paper,Rendering Postscript Fonts on FPGAs,Donald MacVicar; John W. Patterson; Satnam Singh,,fpl1999.txt
-9,1999,paper,Implementing Photoshop Filters in Virtex,Stefan H.-M. Ludwig; Robert Slous; Satnam Singh,,fpl1999.txt
-9,1999,paper,Rapid FPGA Prototyping of a DAB Test Data Generator Using Protocol Compiler,Klaus Feske; Michael Scholz; Günther Döring; Denis Nareike,,fpl1999.txt
-9,1999,paper,Quantitative Analysis of Run-Time Reconfigurable Database Search,Nabeel Shirazi; Wayne Luk; Dan Benyamin; Peter Y. K. Cheung,,fpl1999.txt
-9,1999,paper,An On-Line Arithmetic Based FPGA for Low-Power Custom Computing,Arnaud Tisserand; Pierre Marchal; Christian Piguet,,fpl1999.txt
-9,1999,paper,A New Switch Block for Segmented FPGAs,M. Imran Masud; Steven J. E. Wilton,,fpl1999.txt
-9,1999,paper,PulseDSP - A Signal Processing Oriented Programmable Architecture,Gareth Jones,,fpl1999.txt
-9,1999,paper,FPGA Viruses,Ilija Hadzic; Sanjay Udani; Jonathan M. Smith,,fpl1999.txt
-9,1999,paper,Genetic Programming Using Self-Reconfigurable FPGAs,Reetinder P. S. Sidhu; Alessandro Mei; Viktor K. Prasanna,,fpl1999.txt
-9,1999,paper,"Specification, Implementation and Testing of HFSMs in Dynamically Reconfigurable FPGAs",Arnaldo S. R. Oliveira; Andreia Melo; Valery Sklyarov,,fpl1999.txt
-9,1999,paper,Synthia: Synthesis of Interacting Automata Targeting LUT-based FPGAs,George A. Constantinides; Peter Y. K. Cheung; Wayne Luk,,fpl1999.txt
-9,1999,paper,An FPGA-based Prototyping System for Real-Time Verification of Video Processing Schemes,Holger Kropp; Carsten Reuter; Matthias Wiege; Tien-Toan Do; Peter Pirsch,,fpl1999.txt
-9,1999,paper,An FPGA Implementation of Goertzel Algorithm,Tomás Dulík,,fpl1999.txt
-9,1999,paper,Pipelined Multipliers and FPGA Architectures,Mathew Wojko,,fpl1999.txt
-9,1999,paper,FPGA Design Trade-Offs for Solving the Key Equation in Reed-Solomon Decoding,Emanuel M. Popovici; Patrick Fitzpatrick; Colin C. Murphy,,fpl1999.txt
-9,1999,paper,Reconfigurable Multiplier for Virtex FPGA Family,Juri Põldre; Kalle Tammemäe,,fpl1999.txt
-9,1999,paper,Pipelined Floating Point Arithmetic Optimized for FPGA Architectures,Iakovos Stamoulis; Martin White; Paul F. Lister,,fpl1999.txt
-9,1999,paper,SL - A Structural Hardware Design Language,Samuel Holmström,,fpl1999.txt
-9,1999,paper,High-Level Hierachical HDL Synthesis of Pipelined FPGA-Based Circuits Using Synchronous Modules,R. Bruce Maunder; Zoran A. Salcic; George G. Coghill,,fpl1999.txt
-9,1999,paper,Mapping Applications onto Reconfigurable Kress Arrays,Reiner W. Hartenstein; Michael Herz; Thomas Hoffmann; Ulrich Nageldinger,,fpl1999.txt
-9,1999,paper,Global Routing Models,Martin Danek; Zdenek Muzikár,,fpl1999.txt
-9,1999,paper,Power Modelling in Field Programmable Gate Arrays (FPGA),Andrés D. García; Wayne P. Burleson; Jean-Luc Danger,,fpl1999.txt
-9,1999,paper,NEBULA: A Partially and Dynamically Reconfigurable Architecture,Dinesh Bhatia; Kuldeep S. Simha; PariVallal Kannan,,fpl1999.txt
-9,1999,paper,High Bandwidth Dynamically Reconfigurable Architectures Using Optical Interconnects,Keith J. Symington; John F. Snowdon; Heiko Schroeder,,fpl1999.txt
-9,1999,paper,AHA-GRAPE: Adaptive Hydrodynamic Architecture-GRAvity PipE,Torsten Kuberka; Andreas Kugel; Reinhard Männer; Holger Singpiel; Rainer Spurzem; Ralf Klessen,,fpl1999.txt
-9,1999,paper,DIME - The First Module Standard for FPGA Based High Performance Computing,Malachy Devlin; Allan J. Cantle,,fpl1999.txt
-9,1999,paper,The Proteus Processor - A Conventional CPU with Reconfigurable Functionality,Michael Winston Dales,,fpl1999.txt
-9,1999,paper,Logic Circuit Speeding up through Multiplexing,Valeri F. Tomashau,,fpl1999.txt
-9,1999,paper,A Wildcarding Mechanism for Acceleration of Partial Configurations,Philip James-Roxby; Elena Cerro-Prada,,fpl1999.txt
-9,1999,paper,Hardware Implementation Techniques for Recursive Calls and Loops,Tsutomu Maruyama; Masaaki Takagi; Tsutomu Hoshino,,fpl1999.txt
-9,1999,paper,A HW/SW Codesign-Based Reconfigurable Environment for Telecommunication Network Simulation,Juanjo Noguera; Rosa M. Badia; Jordi Domingo-Pascual; Josep Solé-Pareta,,fpl1999.txt
-9,1999,paper,An Alternative Solution for Reconfigurable Coprocessors Hardware and Interface Synthesis,María Dolores Valdés; María José Moure; Enrique Mandado; Angel Salaverría,,fpl1999.txt
-9,1999,paper,Reconfigurable Programming in the Large on Extendable Uniform Reconfigurable Computing Array's: An Integrated Approach Based on Reconfigurable Virtual Architectures,Abdellah Touhafi; Wouter Brissinck; Erik F. Dirkx,,fpl1999.txt
-9,1999,paper,A Concept for an Evaluation Framework for Reconfigurable Systems,Sergei Sawitzki; Rainer G. Spallek,,fpl1999.txt
-9,1999,paper,Debugging Application-Specific Programmable Products,Rainer Kress; Andreas Pyttel,,fpl1999.txt
-9,1999,paper,IP Validation for FPGAs Using Hardware Object Technology,Steve Casselman; John Schewel; Christophe Beaumont,,fpl1999.txt
-9,1999,paper,A Processor for Artificial Life Simulation,Matthias Böge; Andreas Koch,,fpl1999.txt
-9,1999,paper,"A Distributed, Scalable, Multi-layered Approach to Evolvable System Design Using FPGAs",Craig Slorach; Steve Fulton; Ken Sharman,,fpl1999.txt
-9,1999,paper,Dynamically Reconfigurable Reduced Crossbar: A Novel Approach to Large Scale Switching,Tri Caohuu; Thuy Trong Le; Manfred Glesner; Jürgen Becker,,fpl1999.txt
-9,1999,paper,A Reconfigurable Architecture for High Speed Computation by Pipeline Processing,Tsutomu Maruyama; Tsutomu Hoshino,,fpl1999.txt
-9,1999,paper,Seeking (the right) Problems for the Solutions of Reconfigurable Computing,Bernardo Kastrup; Jef L. van Meerbergen; Katarzyna Nowak,,fpl1999.txt
-9,1999,paper,A Runtime Reconfigurable Implementation of the GSAT Algorithm,Wong Hiu Yung; Wing Seung Yuen; Kin-Hong Lee; Philip Heng Wai Leong,,fpl1999.txt
-9,1999,paper,Accelerating Boolean Implications with FPGAs,Kolja Sulimma; Dominik Stoffel; Wolfgang Kunz,,fpl1999.txt
-10,2000,paper,The Rising Wave of Field Programmability,Tsugio Makimoto,,fpl2000.txt
-10,2000,paper,Tightly Integrated Design Space Exploration with Spatial and Temporal Partitioning in SPARCS,Sriram Govindarajan; Ranga Vemuri,,fpl2000.txt
-10,2000,paper,A Dynamically Reconfigurable FPGA-Based Content Addressable Memory for Internet Protocol Characterization,Johan Ditmar; Kjell Torkelsson; Axel Jantsch,,fpl2000.txt
-10,2000,paper,A Compiler Directed Approach to Hiding Configuration Latency in Chameleon Processors,Xinan Tang; Manning Aalsma; Raymond Jou,,fpl2000.txt
-10,2000,paper,Reconfigurable Network Processors Based on Field Programmable System Level Integrated Circuits,Marios Iliopoulos; Theodore Antonakopoulos,,fpl2000.txt
-10,2000,paper,Internet Connected FPL,Hamish Fallside; Michael John Sebastian Smith,,fpl2000.txt
-10,2000,paper,Field Programmable Communication Emulation and Optimization for Embedded System Design,Frank-Michael Renner; Jürgen Becker; Manfred Glesner,,fpl2000.txt
-10,2000,paper,FPGA-Based Emulation: Industrial and Custom Prototyping Solutions,Helena Krupnova; Gabriele Saucier,,fpl2000.txt
-10,2000,paper,FPGA-Based Prototyping for Product Definition,Rainer Kress; Andreas Pyttel; Alexander Sedlmeier,,fpl2000.txt
-10,2000,paper,Implementation of Virtual Circuits by Means of the FIPSOC Devices,E. Cantó; Juan Manuel Moreno; Joan Cabestany; Ignacio Lacadena; Josep Maria Insenser,,fpl2000.txt
-10,2000,paper,Static and Dynamic Reconfigurable Designs for a 2D Shape-Adaptive DCT,Jörn Gause; Peter Y. K. Cheung; Wayne Luk,,fpl2000.txt
-10,2000,paper,A Self-Reconfigurable Gate Array Architecture,Reetinder P. S. Sidhu; Sameer Wadhwa; Alessandro Mei; Viktor K. Prasanna,,fpl2000.txt
-10,2000,paper,Multitasking on FPGA Coprocessors,Harald Simmler; L. Levinson; Reinhard Männer,,fpl2000.txt
-10,2000,paper,Design Visualisation for Dynamically Reconfigurable Systems,Milan Vasilko,,fpl2000.txt
-10,2000,paper,Verification of Dynamically Reconfigurable Logic,David Robinson; Patrick Lysaght,,fpl2000.txt
-10,2000,paper,Design of a Fault Tolerant FPGA,Thomas Bartzick; Michael Henze; Jens Kickler; Kai Woska,,fpl2000.txt
-10,2000,paper,Real-Time Face Detection on a Configurable Hardware System,Rob McCready,,fpl2000.txt
-10,2000,paper,Multifunctional Programmable Single-Board CAN Monitoring Module,Petr Pfeifer,,fpl2000.txt
-10,2000,paper,Self-Testing of Linear Segments in User-Programmed FPGAs,Pawel Tomaszewicz,,fpl2000.txt
-10,2000,paper,Implementing a Fieldbus Interface Using an FPGA,G. Lías; María Dolores Valdés; Miguel A. Domínguez; María José Moure,,fpl2000.txt
-10,2000,paper,Area-Optimized Technology Mapping for Hybrid FPGAs,Srini Krishnamoorthy; Sriram Swaminathan; Russell Tessier,,fpl2000.txt
-10,2000,paper,CoMGen: Direct Mapping of Arbitrary Components into LUT-Based FPGAs,Joerg Abke; Erich Barke,,fpl2000.txt
-10,2000,paper,Efficient Embedding of Partitioned Circuits onto Multi-FPGA Boards,Sushil Chandra Jain; Anshul Kumar; Shashi Kumar,,fpl2000.txt
-10,2000,paper,A Placement Algorithm for FPGA Designs with Multiple I/O Standards,Jason Helge Anderson; Jim Saunders; Sudip Nag; Chari Madabhushi; Rajeev Jayaraman,,fpl2000.txt
-10,2000,paper,A Mapping Methodology for Code Trees onto LUT-Based FPGAs,Holger Kropp; Carsten Reuter,,fpl2000.txt
-10,2000,paper,Possibilities and Limitations of Applying Evolvable Hardware to Real-World Applications,Jim Tørresen,,fpl2000.txt
-10,2000,paper,A Co-processor System with a Virtex FPGA for Evolutionary Computation,Yoshiki Yamaguchi; Akira Miyashita; Tsutomu Maruyama; Tsutomu Hoshino,,fpl2000.txt
-10,2000,paper,System Design with Genetic Algorithms,Christine Bauer; Peter Zipf; Hans Wojtkowiak,,fpl2000.txt
-10,2000,paper,Implementing Kak Neural Networks on a Reconfigurable Computing Platform,Jihan Zhu; George J. Milne,,fpl2000.txt
-10,2000,paper,Compact Spiking Neural Network Implementation in FPGA,Selene Maya; M. Rocio Reynoso; César Torres-Huitzil; Miguel O. Arias-Estrada,,fpl2000.txt
-10,2000,paper,Silicon Platforms for the Next Generation Wireless Systems - What Role Does Reconfigurable Hardware Play?,Jan M. Rabaey,,fpl2000.txt
-10,2000,paper,"From Reconfigurability to Evolution in Construction Systems: Spanning the Electronic, Microfluidic and Biomolecular Domains",John S. McCaskill; Patrick Wagler,,fpl2000.txt
-10,2000,paper,A Specific Test Methodology for Symmetric SRAM-Based FPGAs,Michel Renovell,,fpl2000.txt
-10,2000,paper,DReAM: A Dynamically Reconfigurable Architecture for Future Mobile Communications Applications,Jürgen Becker; Thilo Pionteck; Manfred Glesner,,fpl2000.txt
-10,2000,paper,Fast Carrier and Phase Synchronization Units for Digital Receivers Based on Re-configurable Logic,Alfred Blaickner; O. Nagy; Herbert Grünbacher,,fpl2000.txt
-10,2000,paper,Software Radio Reconfigurable Hardware System (SHaRe),Xavier Revés; Antoni Gelonch; Ferran Casadevall; José L. García,,fpl2000.txt
-10,2000,paper,Analysis of RNS-FPL Synergy for High Throughput DSP Applications: Discrete Wavelet Transform,Javier Ramírez; Antonio García; Pedro G. Fernández; Luis Parrilla; Antonio Lloris-Ruíz,,fpl2000.txt
-10,2000,paper,Partial Run-Time Reconfiguration Using JRTR,Scott McMillan; Steve Guccione,,fpl2000.txt
-10,2000,paper,A Combined Approach to High-Level Synthesis for Dynamically Reconfigurable Systems,Xue-Jie Zhang; Kam-Wing Ng; Wayne Luk,,fpl2000.txt
-10,2000,paper,A Hybrid Prototyping Platform for Dynamically Reconfigurable Designs,Tero Rissa; Jarkko Niittylahti,,fpl2000.txt
-10,2000,paper,Task Rearrangement on Partially Reconfigurable FPGAs with Restricted Buffer,Hossam A. ElGindy; Martin Middendorf; Hartmut Schmeck; Bernd Schmidt,,fpl2000.txt
-10,2000,paper,Generation of Design Suggestions for Coarse-Grain Reconfigurable Architectures,Reiner W. Hartenstein; Michael Herz; Thomas Hoffmann; Ulrich Nageldinger,,fpl2000.txt
-10,2000,paper,Mapping of DSP Algorithms on Field Programmable Function Arrays,Paul M. Heysters; Jaap Smit; Gerard J. M. Smit; Paul J. M. Havinga,,fpl2000.txt
-10,2000,paper,On Availability of Bit-Narrow Operations in General-Purpose Applications,Darko Stefanovic; Margaret Martonosi,,fpl2000.txt
-10,2000,paper,A Comparison of FPGA Implementations of Bit-Level and Word-Level Matrix Multipliers,Radhika S. Grover; Weijia Shang; Qiang Li,,fpl2000.txt
-10,2000,paper,A New Floorplanning Method for FPGA Architectural Research,Frank Wolz; Reiner Kolla,,fpl2000.txt
-10,2000,paper,Efficient Self-Reconfigurable Implementations Using On-chip Memory,Sameer Wadhwa; Andreas Dandalis,,fpl2000.txt
-10,2000,paper,Design and Implementation of an XC6216 FPGA Model in Verilog,Alexander Glasmacher; Kai Woska,,fpl2000.txt
-10,2000,paper,Reusable DSP Functions in FPGAs,Jernej Andrejas; Andrej Trost,,fpl2000.txt
-10,2000,paper,A Parallel Pipelined SAT Solver for FPGAs,Mark Redekopp; Andreas Dandalis,,fpl2000.txt
-10,2000,paper,A Multi-node Dynamic Reconfigurable Computing System with Distributed Reconfiguration Controller,Abdellah Touhafi,,fpl2000.txt
-10,2000,paper,A Reconfigurable Stochastic Model Simulator for Analysis of Parallel Systems,Ou Yamamoto; Yuichiro Shibata; Hitoshi Kurosawa; Hideharu Amano,,fpl2000.txt
-10,2000,paper,A CORDIC Arctangent FPGA Implementation for a High-Speed 3D-Camera System,Stephen J. Bellis; William P. Marnane,,fpl2000.txt
-10,2000,paper,Reconfigurable Computing for Speech Recognition: Preliminary Findings,Stephen J. Melnikoff; Philip James-Roxby; Steven F. Quigley; Martin J. Russell,,fpl2000.txt
-10,2000,paper,Security Upgrade of Existing ISDN Devices by Using Reconfigurable Logic,Hagen Ploog; Mathias Schmalisch; Dirk Timmermann,,fpl2000.txt
-10,2000,paper,The Fastest Multiplier on FPGAs with Redundant Binary Representation,Takahiro Miomo; Koichi Yasuoka; Masanori Kanazawa,,fpl2000.txt
-10,2000,paper,High-Level Area and Performance Estimation of Hardware Building Blocks on FPGAs,Rolf Enzler; Tobias Jeger; Didier Cottet; Gerhard Tröster,,fpl2000.txt
-10,2000,paper,Balancing Logic Utilization and Area Efficiency in FPGAs,Russell Tessier; Heather Giza,,fpl2000.txt
-10,2000,paper,Performance Penalty for Fault Tolerance in Roving STARs,John Marty Emmert; Charles E. Stroud; Jason A. Cheatham; Andrew M. Taylor; Pankaj Kataria; Miron Abramovici,,fpl2000.txt
-10,2000,paper,Optimum Functional Decomposition for LUT-Based FPGA Synthesis,Jian Qiao; Makoto Ikeda; Kunihiro Asada,,fpl2000.txt
-10,2000,paper,Optimization of Run-Time Reconfigurable Embedded Systems,Michael Eisenring; Marco Platzner,,fpl2000.txt
-10,2000,paper,"It's FPL, Jim - But Not as We Know It! Opportunities for the New Commercial Architectures",Tom Kean,,fpl2000.txt
-10,2000,paper,Reconfigurable Systems: New Activities in Asia,Hideharu Amano; Yuichiro Shibata; Masaki Uno,,fpl2000.txt
-10,2000,paper,StReAm: Object-Oriented Programming of Stream Architectures Using PAM-Blox,Oskar Mencer; Heiko Hübert; Martin Morf; Michael J. Flynn,,fpl2000.txt
-10,2000,paper,Stream Computations Organized for Reconfigurable Execution (SCORE),Eylon Caspi; Michael Chu; Randy Huang; Joseph Yeh; John Wawrzynek; André DeHon,,fpl2000.txt
-10,2000,paper,Memory Access Schemes for Configurable Processors,Holger Lange; Andreas Koch,,fpl2000.txt
-10,2000,paper,Generating Addresses for Multi-dimensional Array Access in FPGA On-chip Memory,Andreas C. Döring; Gunther Lustig,,fpl2000.txt
-10,2000,paper,Combining Serialisation and Reconfiguration for FPGA Designs,Arran Derbyshire; Wayne Luk,,fpl2000.txt
+8,1998,session,Keynote,,,fpl1998.txt
+8,1998,keynote,Key Issues in Reconfigurable Computing,Veljko M. Milutinovic,Keynote,fpl1998.txt
+8,1998,session,Session 1: Design Methods,,,fpl1998.txt
+8,1998,paper,New CAD Framework Extends Simulation of Dynamically Reconfigurable Logic,David Robinson; Gordon Charles McGregor; Patrick Lysaght,Session 1: Design Methods,fpl1998.txt
+8,1998,paper,Pebble: A Language for Parametrised and Reconfigurable Hardware Design,Wayne Luk; Steve McKeever,Session 1: Design Methods,fpl1998.txt
+8,1998,paper,Integrated Development Environment for Logic Synthesis Based on Dynamically Reconfigurable FPGAs,Valery Sklyarov; Ricardo Sal Monteiro; Nuno Lau; Andreia Melo; Arnaldo S. R. Oliveira; Konstantin Kondratjuk,Session 1: Design Methods,fpl1998.txt
+8,1998,paper,Designing for Xilinx XC6200 FPGAs,Reiner W. Hartenstein; Michael Herz; Frank Gilbert,Session 1: Design Methods,fpl1998.txt
+8,1998,session,Session 2: General Aspects,,,fpl1998.txt
+8,1998,paper,"Perspectives of Reconfigurable Computing in Research, Industry and Education",Jürgen Becker; Andreas Kirschbaum; Frank-Michael Renner; Manfred Glesner,Session 2: General Aspects,fpl1998.txt
+8,1998,paper,Field-Programmable Logic: Catalyst for New Computing Paradigms,Gordon J. Brebner,Session 2: General Aspects,fpl1998.txt
+8,1998,paper,Run-Time Management of Dynamically Recongigurable Designs,Nabeel Shirazi; Wayne Luk; Peter Y. K. Cheung,Session 2: General Aspects,fpl1998.txt
+8,1998,paper,Acceleration of Satisfiability Algorithms by Reconfigurable Hardware,Marco Platzner; Giovanni De Micheli,Session 2: General Aspects,fpl1998.txt
+8,1998,session,Session 3: Prototyping / Simulation,,,fpl1998.txt
+8,1998,paper,An Optimized Design Flow for Fast FPGA-Based Rapid Prototyping,Jörn Stohmann; Klaus Harbich; Markus Olbrich; Erich Barke,Session 3: Prototyping / Simulation,fpl1998.txt
+8,1998,paper,A Knowledge-Based System for Prototyping on FPFAs,Helena Krupnova; Vu DucAnh Dinh; Gabriele Saucier,Session 3: Prototyping / Simulation,fpl1998.txt
+8,1998,paper,JVX - A Rapid Prototyping System Based on Java and FPGAs,Robert Macketanz; Wolfgang Karl,Session 3: Prototyping / Simulation,fpl1998.txt
+8,1998,paper,Prototyping New ILP Architectures Using FPGAs,Joy Shetler; Brian Hemme; Chia Yang; Christopher Hinsz,Session 3: Prototyping / Simulation,fpl1998.txt
+8,1998,session,Session 4: Development Methods,,,fpl1998.txt
+8,1998,paper,CAD System for ASM and FSM Synthesis,Samary Baranov,Session 4: Development Methods,fpl1998.txt
+8,1998,paper,Fast Floorplanning for FPGAs,John Marty Emmert; Akash Randhar; Dinesh Bhatia,Session 4: Development Methods,fpl1998.txt
+8,1998,paper,SRAM-Based FPGAs: A Fault Model for the Configurable Logig Modules,Michel Renovell; Jean-Michel Portal; Joan Figueras; Yervant Zorian,Session 4: Development Methods,fpl1998.txt
+8,1998,paper,Reconfigurable Hardware as Shared Resource in Multipurpose Computers,Gunter Haug; Wolfgang Rosenstiel,Session 4: Development Methods,fpl1998.txt
+8,1998,session,Session 5: Accelerators,,,fpl1998.txt
+8,1998,paper,Reconfigurable Computer Array: The Bridge between High Speed Sensors and Low Speed Computing,Scott H. Robinson; Michael P. Caffrey; Mark E. Dunham,Session 5: Accelerators,fpl1998.txt
+8,1998,paper,A Reconfigurable Engine for Real-Time Video Processing,Wayne Luk; P. Andreou; Arran Derbyshire; Florent de Dinechin; J. Rice; Nabeel Shirazi; D. Siganos,Session 5: Accelerators,fpl1998.txt
+8,1998,paper,An FPFA Implementation of a Magnetic Bearing Controller for Mechatronic Applications,Frank-Michael Renner; Jürgen Becker; Manfred Glesner,Session 5: Accelerators,fpl1998.txt
+8,1998,session,Session 6: System Architectures,,,fpl1998.txt
+8,1998,paper,Exploiting Contemporary Memory Techniques in Reconfigurable Accelerators,Reiner W. Hartenstein; Michael Herz; Thomas Hoffmann; Ulrich Nageldinger,Session 6: System Architectures,fpl1998.txt
+8,1998,paper,Self Modifying Circuitry - A Platform for Tractable Virtual Circuitry,Adam Donlin,Session 6: System Architectures,fpl1998.txt
+8,1998,paper,REACT: Reactive Environment for Runtime Reconfiguration,Dinesh Bhatia; PariVallal Kannan; Kuldeep S. Simha; Karthikeya M. Gajjala Purna,Session 6: System Architectures,fpl1998.txt
+8,1998,session,Session 7: Applications,,,fpl1998.txt
+8,1998,paper,Evaluation of the XC6200-series Architecture for Cryptographic Applications,Stephen Charlwood; Philip James-Roxby,Session 7: Applications,fpl1998.txt
+8,1998,paper,An FPFA Based Object Recognition Machine,Ali Zakerolhosseini; Peter Lee; Ed Horne,Session 7: Applications,fpl1998.txt
+8,1998,paper,PCI-SCI Protocol Translations: Applying Microprogramming Concepts to FPGAs,Georg Acher; Wolfgang Karl; Markus Leberecht,Session 7: Applications,fpl1998.txt
+8,1998,paper,Instruction-Level Parallelism for Reconfigurable Computing,Timothy J. Callahan; John Wawrzynek,Session 7: Applications,fpl1998.txt
+8,1998,session,Session 8: Posters,,,fpl1998.txt
+8,1998,poster,A Novel Field Programmable Gat Array Architecture for High Speed Arithmetic Processing,N. L. Miller; Steven F. Quigley,Session 8: Posters,fpl1998.txt
+8,1998,poster,Accelerating DTP with Reconfigurable Computing Engines,Donald MacVicar; Satnam Singh,Session 8: Posters,fpl1998.txt
+8,1998,poster,Hardware Mapping of a Parallel Algorithm for Matrix-Vector Multiplication Overlapping Communications and Computations,Carmen N. Ojeda-Guerra; Roberto Esper-Chaín; M. Estupiñán; Elsa M. Macías; Álvaro Suárez Sarmiento,Session 8: Posters,fpl1998.txt
+8,1998,poster,An Interactive Datasheet for the Xilinx XC6200,Gordon J. Brebner,Session 8: Posters,fpl1998.txt
+8,1998,poster,Fast Adaptive Image Processing in FPGAs Using Stack Filters,Neil Woolfries; Patrick Lysaght; Stephen Marshall; Gordon Charles McGregor; David Robinson,Session 8: Posters,fpl1998.txt
+8,1998,poster,Increasing Microprocessor Performance with Tightly-Coupled Reconfigurable Logic Arrays,Sergei Sawitzki; Achim Gratz; Rainer G. Spallek,Session 8: Posters,fpl1998.txt
+8,1998,poster,A High-Performance Computing Module for a Low Earth Orbit Satellite Using Reconfigurable Logic,Neil W. Bergmann; Peter R. Sutton,Session 8: Posters,fpl1998.txt
+8,1998,poster,Maestro-Link: A High Performance Interconnect for PC Cluster,Shinichi Yamagiwa; Masaaki Ono; Takeshi Yamazaki; Pusit Kulkasem; Masayuki Hirota; Koichi Wada,Session 8: Posters,fpl1998.txt
+8,1998,poster,A Hardware Implementation of Constraint Satisfaction Problem Based on New Reconfigurable LSI Architecture,Tsunemichi Shiozawa; Kiyoshi Oguri; Kouichi Nagami; Hideyuki Ito; Ryusuke Konishi; Norbert Imlig,Session 8: Posters,fpl1998.txt
+8,1998,poster,A Hardwar Operating System for Dynamic Reconfiguration of FPGAs,Pedro Merino; Juan Carlos López; Margarida F. Jacome,Session 8: Posters,fpl1998.txt
+8,1998,poster,High Speed Low Level Image Processing on FPGAs Using Distributed Arithmetic,Elena Cerro-Prada; Philip James-Roxby,Session 8: Posters,fpl1998.txt
+8,1998,poster,A Flexible Implementation of High-Performance FIR Filters on Xilinx FPGAs,Tien-Toan Do; Holger Kropp; Carsten Reuter; Peter Pirsch,Session 8: Posters,fpl1998.txt
+8,1998,poster,Implementing Processor Arrays on FPGAs,István Vassányi,Session 8: Posters,fpl1998.txt
+8,1998,poster,Reconfigurable Hardware - A Study in Codesign,Samuel Holmström; Kaisa Sere,Session 8: Posters,fpl1998.txt
+8,1998,poster,Statechart-Based HW/SW-Codesign of a Multi-FPGA-Board and a Microprocessor,Claude Ackad,Session 8: Posters,fpl1998.txt
+8,1998,session,Session 9: Hardware/Software Codesign,,,fpl1998.txt
+8,1998,paper,A Hardwar/Software Co-design Environment for Reconfigurable Logic Systems,Gordon Charles McGregor; David Robinson; Patrick Lysaght,Session 9: Hardware/Software Codesign,fpl1998.txt
+8,1998,paper,Mapping Loops onto Reconfigurable Architectures,Kiran Bondalapati; Viktor K. Prasanna,Session 9: Hardware/Software Codesign,fpl1998.txt
+8,1998,paper,Speed Optimization of the ALR Circuit Using an FPGA with Embedded RAM: A Design Experience,Sameh W. Asaad; Kevin W. Warren,Session 9: Hardware/Software Codesign,fpl1998.txt
+8,1998,session,Session 10: System Development,,,fpl1998.txt
+8,1998,paper,High-Level Synthesis for Dynamically Reconfigurable Hardware/Software Systems,Rainer Kress; Andreas Pyttel,Session 10: System Development,fpl1998.txt
+8,1998,paper,Dynamic Specialisation of XC6200 FPGAs by Parial Evaluation,Nicholas McKay; Satnam Singh,Session 10: System Development,fpl1998.txt
+8,1998,paper,WebScope: A Circuit Debug Tool,Steve Guccione,Session 10: System Development,fpl1998.txt
+8,1998,session,Session 11: Algorithms on FPGAs,,,fpl1998.txt
+8,1998,paper,Computing Goldbach Partitions Using Pseudo-random Bit Generator Operators on a FPFA Systolic Array,Dominique Lavenier; Yannick Saouter,Session 11: Algorithms on FPGAs,fpl1998.txt
+8,1998,paper,Solving Boolean Satisfiability with Dynamic Hardware Configurations,Peixin Zhong; Margaret Martonosi; Pranav Ashar; Sharad Malik,Session 11: Algorithms on FPGAs,fpl1998.txt
+8,1998,paper,Modular Exponent Realization on FPGAs,Juri Põldre; Kalle Tammemäe; Marek Mandre,Session 11: Algorithms on FPGAs,fpl1998.txt
+8,1998,paper,Cost Effective 2×2 Inner Product Processors,Béla Fehér; Gábor Szedö,Session 11: Algorithms on FPGAs,fpl1998.txt
+8,1998,session,Session 12: Posters,,,fpl1998.txt
+8,1998,poster,Simulation of ATM Switches Using Dynamically Reconfigurable FPGAs,Abdellah Touhafi; Wouter Brissinck; Erik F. Dirkx,Session 12: Posters,fpl1998.txt
+8,1998,poster,Fast Prototyping Using System Emulators,Tero Rissa; Tommi Mäkeläinen; Jarkko Niittylahti; Jouni Siirtola,Session 12: Posters,fpl1998.txt
+8,1998,poster,Space-efficient Mapping of 2D-DCT onto Dynamically Configurable Coarse-Grained Architectures,Andreas Dandalis; Viktor K. Prasanna,Session 12: Posters,fpl1998.txt
+8,1998,poster,XILINX4000 Architecture-Driven Synthesis for Speed,Igor Lemberski; M. Ratniece,Session 12: Posters,fpl1998.txt
+8,1998,poster,The PLD-Implementation of Boolean Function Characterized by Minimum Delay,Valeri Tomachev,Session 12: Posters,fpl1998.txt
+8,1998,poster,Reconfigurable PCI-Bus Interface (RPCI),A. Abo Shosha; P. Reinhart; F. Rongen,Session 12: Posters,fpl1998.txt
+8,1998,poster,Programmabel Prototyping System for Image Processing,Andrej Trost; Andrej Zemva; Baldomir Zajc,Session 12: Posters,fpl1998.txt
+8,1998,poster,A Co-simulation Concept for an Efficient Analysis of Complex Logic Designs,J. Fischer; C. Müller; H. Kurz,Session 12: Posters,fpl1998.txt
+8,1998,poster,Programming and Implementation of Reconfigurable Routers,Andreas C. Döring; Wolfgang Obelöer; Gunther Lustig,Session 12: Posters,fpl1998.txt
+8,1998,poster,Virtual Instruments Based on Reconfigurable Logic,María José Moure; María Dolores Valdés; Enrique Mandado,Session 12: Posters,fpl1998.txt
+8,1998,poster,The >S<puter: Introducing a Novel Concept for Dispatching Instructions Using Reconfigurable Hardware,Christian Siemers; Dietmar P. F. Möller,Session 12: Posters,fpl1998.txt
+8,1998,poster,A 6200 Model and Editor Based on Object Technology,Loïc Lagadec; Bernard Pottier,Session 12: Posters,fpl1998.txt
+8,1998,poster,Interfacing Hardware and Software,Michael Eisenring; Jürgen Teich,Session 12: Posters,fpl1998.txt
+8,1998,poster,Generating Layouts for Self-implementing Modules,James Hwang; Cameron Patterson; S. Mohan; Eric Dellinger; Sujoy Mitra; Ralph Wittig,Session 12: Posters,fpl1998.txt
+8,1998,poster,A Field-Programmable Gate-Array System for Evolutionary Computation,Tsutomu Maruyama; Terunobu Funatsu; Tsutomu Hoshino,Session 12: Posters,fpl1998.txt
+8,1998,poster,A Transmutable Telecom System,Toshiaki Miyazaki; Kazuhiro Shirakawa; Masaru Katayama; Takahiro Murooka; Atsushi Takahara,Session 12: Posters,fpl1998.txt
+9,1999,session,Session 1: Signal Processing,,,fpl1999.txt
+9,1999,paper,"Reconfigurable Processors for High-Performance, Embedded Digital Signal Processing",Paul S. Graham; Brent E. Nelson,Session 1: Signal Processing,fpl1999.txt
+9,1999,paper,Auditory Signal Processing in Hardware: A Linear Gammatone Filterbank Design for a Model of the Auditory System,M. Brucke; Arne Schulz; Wolfgang Nebel,Session 1: Signal Processing,fpl1999.txt
+9,1999,paper,SONIC - A Plug-In Architecture for Video Processing,Simon D. Haynes; Peter Y. K. Cheung; Wayne Luk; John Stone,Session 1: Signal Processing,fpl1999.txt
+9,1999,session,Session 2: CAD Tools for DRL,,,fpl1999.txt
+9,1999,paper,DRIVE: An Interpretive Simulation and Visualization Environment for Dynamically Reconfigurable Systems,Kiran Bondalapati; Viktor K. Prasanna,Session 2: CAD Tools for DRL,fpl1999.txt
+9,1999,paper,Modelling and Synthesis of Configuration Controllers for Dynamically Reconfigurable Logic Systems Using the DCS CAD Framework,David Robinson; Patrick Lysaght,Session 2: CAD Tools for DRL,fpl1999.txt
+9,1999,session,Session 3: Optimization Studies,,,fpl1999.txt
+9,1999,paper,Optimal Finite Field Multipliers for FPGAs,Gregory C. Ahlquist; Brent E. Nelson; Michael Rice,Session 3: Optimization Studies,fpl1999.txt
+9,1999,paper,Memory Access Optimization and RAM Inference for Pipeline Vectorization,Markus Weinhardt; Wayne Luk,Session 3: Optimization Studies,fpl1999.txt
+9,1999,paper,Analysis and Optimization of 3-D FPGA Design Parameters,Silviu M. S. A. Chiricescu; Mankuan Michael Vai,Session 3: Optimization Studies,fpl1999.txt
+9,1999,session,Session 4: Physical Design,,,fpl1999.txt
+9,1999,paper,Tabu Search: Ultra-Fast Placement for FPGAs,John Marty Emmert; Dinesh Bhatia,Session 4: Physical Design,fpl1999.txt
+9,1999,paper,Placement Optimization Based on Global Routing Updating for System Partitioning onto Multi-FPGA Mesh Topologies,Juan de Vicente; Juan Lanchares; Román Hermida,Session 4: Physical Design,fpl1999.txt
+9,1999,paper,Hierarchical Interactive Approach to Partition Large Designs into FPGAs,Helena Krupnova; Gabriele Saucier,Session 4: Physical Design,fpl1999.txt
+9,1999,paper,Logical-to-Physical Memory Mapping for FPGAs with Dual-Port Embedded Arrays,William K. C. Ho; Steven J. E. Wilton,Session 4: Physical Design,fpl1999.txt
+9,1999,session,Session 5: Dynamically Reconfigurable Logic,,,fpl1999.txt
+9,1999,paper,DYNASTY: A Temporal Floorplanning Based CAD Framework for Dynamically Reconfigurable Logic Systems,Milan Vasilko,Session 5: Dynamically Reconfigurable Logic,fpl1999.txt
+9,1999,paper,A Bipartitioning Algorithm for Dynamic Reconfigurable Programmable Logic,E. Cantó; Juan Manuel Moreno; Joan Cabestany; Julio Faura; Josep Maria Insenser,Session 5: Dynamically Reconfigurable Logic,fpl1999.txt
+9,1999,paper,Self Controlling Dynamic Reconfiguration: A Case Study,Gordon Charles McGregor; Patrick Lysaght,Session 5: Dynamically Reconfigurable Logic,fpl1999.txt
+9,1999,session,Session 6: Design Tools,,,fpl1999.txt
+9,1999,paper,An Internet Based Development Framework for Reconfigurable Computing,Reiner W. Hartenstein; Michael Herz; Ulrich Nageldinger; Thomas Hoffmann,Session 6: Design Tools,fpl1999.txt
+9,1999,paper,On Tool Integration in High-Performance FPGA Design Flows,Andreas Koch,Session 6: Design Tools,fpl1999.txt
+9,1999,paper,Hardware-Software Codesign for Dynamically Reconfigurable Architectures,Karam S. Chatha; Ranga Vemuri,Session 6: Design Tools,fpl1999.txt
+9,1999,session,Session 7: Reconfigurable Computing,,,fpl1999.txt
+9,1999,paper,Serial Hardware Libraries for Reconfigurable Designs,Wayne Luk; Arran Derbyshire; Shaori Guo; D. Siganos,Session 7: Reconfigurable Computing,fpl1999.txt
+9,1999,paper,Reconfigurable Computing in Remote and Harsh Environments,Gordon J. Brebner; Neil W. Bergmann,Session 7: Reconfigurable Computing,fpl1999.txt
+9,1999,paper,Communication Synthesis for Reconfigurable Embedded Systems,Michael Eisenring; Marco Platzner; Lothar Thiele,Session 7: Reconfigurable Computing,fpl1999.txt
+9,1999,paper,Run-Time Parameterizable Cores,Steve Guccione; Delon Levi,Session 7: Reconfigurable Computing,fpl1999.txt
+9,1999,session,Session 8: Applications,,,fpl1999.txt
+9,1999,paper,Rendering Postscript Fonts on FPGAs,Donald MacVicar; John W. Patterson; Satnam Singh,Session 8: Applications,fpl1999.txt
+9,1999,paper,Implementing Photoshop Filters in Virtex,Stefan H.-M. Ludwig; Robert Slous; Satnam Singh,Session 8: Applications,fpl1999.txt
+9,1999,paper,Rapid FPGA Prototyping of a DAB Test Data Generator Using Protocol Compiler,Klaus Feske; Michael Scholz; Günther Döring; Denis Nareike,Session 8: Applications,fpl1999.txt
+9,1999,paper,Quantitative Analysis of Run-Time Reconfigurable Database Search,Nabeel Shirazi; Wayne Luk; Dan Benyamin; Peter Y. K. Cheung,Session 8: Applications,fpl1999.txt
+9,1999,session,Session 9: Novel Architectures,,,fpl1999.txt
+9,1999,paper,An On-Line Arithmetic Based FPGA for Low-Power Custom Computing,Arnaud Tisserand; Pierre Marchal; Christian Piguet,Session 9: Novel Architectures,fpl1999.txt
+9,1999,paper,A New Switch Block for Segmented FPGAs,M. Imran Masud; Steven J. E. Wilton,Session 9: Novel Architectures,fpl1999.txt
+9,1999,paper,PulseDSP - A Signal Processing Oriented Programmable Architecture,Gareth Jones,Session 9: Novel Architectures,fpl1999.txt
+9,1999,session,Session 10: Machine Applications,,,fpl1999.txt
+9,1999,paper,FPGA Viruses,Ilija Hadzic; Sanjay Udani; Jonathan M. Smith,Session 10: Machine Applications,fpl1999.txt
+9,1999,paper,Genetic Programming Using Self-Reconfigurable FPGAs,Reetinder P. S. Sidhu; Alessandro Mei; Viktor K. Prasanna,Session 10: Machine Applications,fpl1999.txt
+9,1999,paper,"Specification, Implementation and Testing of HFSMs in Dynamically Reconfigurable FPGAs",Arnaldo S. R. Oliveira; Andreia Melo; Valery Sklyarov,Session 10: Machine Applications,fpl1999.txt
+9,1999,paper,Synthia: Synthesis of Interacting Automata Targeting LUT-based FPGAs,George A. Constantinides; Peter Y. K. Cheung; Wayne Luk,Session 10: Machine Applications,fpl1999.txt
+9,1999,session,Poster Session 1,,,fpl1999.txt
+9,1999,poster,An FPGA-based Prototyping System for Real-Time Verification of Video Processing Schemes,Holger Kropp; Carsten Reuter; Matthias Wiege; Tien-Toan Do; Peter Pirsch,Poster Session 1,fpl1999.txt
+9,1999,poster,An FPGA Implementation of Goertzel Algorithm,Tomás Dulík,Poster Session 1,fpl1999.txt
+9,1999,poster,Pipelined Multipliers and FPGA Architectures,Mathew Wojko,Poster Session 1,fpl1999.txt
+9,1999,poster,FPGA Design Trade-Offs for Solving the Key Equation in Reed-Solomon Decoding,Emanuel M. Popovici; Patrick Fitzpatrick; Colin C. Murphy,Poster Session 1,fpl1999.txt
+9,1999,poster,Reconfigurable Multiplier for Virtex FPGA Family,Juri Põldre; Kalle Tammemäe,Poster Session 1,fpl1999.txt
+9,1999,poster,Pipelined Floating Point Arithmetic Optimized for FPGA Architectures,Iakovos Stamoulis; Martin White; Paul F. Lister,Poster Session 1,fpl1999.txt
+9,1999,session,Poster Session 2,,,fpl1999.txt
+9,1999,poster,SL - A Structural Hardware Design Language,Samuel Holmström,Poster Session 2,fpl1999.txt
+9,1999,poster,High-Level Hierachical HDL Synthesis of Pipelined FPGA-Based Circuits Using Synchronous Modules,R. Bruce Maunder; Zoran A. Salcic; George G. Coghill,Poster Session 2,fpl1999.txt
+9,1999,poster,Mapping Applications onto Reconfigurable Kress Arrays,Reiner W. Hartenstein; Michael Herz; Thomas Hoffmann; Ulrich Nageldinger,Poster Session 2,fpl1999.txt
+9,1999,poster,Global Routing Models,Martin Danek; Zdenek Muzikár,Poster Session 2,fpl1999.txt
+9,1999,poster,Power Modelling in Field Programmable Gate Arrays (FPGA),Andrés D. García; Wayne P. Burleson; Jean-Luc Danger,Poster Session 2,fpl1999.txt
+9,1999,session,Poster Session 3,,,fpl1999.txt
+9,1999,poster,NEBULA: A Partially and Dynamically Reconfigurable Architecture,Dinesh Bhatia; Kuldeep S. Simha; PariVallal Kannan,Poster Session 3,fpl1999.txt
+9,1999,poster,High Bandwidth Dynamically Reconfigurable Architectures Using Optical Interconnects,Keith J. Symington; John F. Snowdon; Heiko Schroeder,Poster Session 3,fpl1999.txt
+9,1999,poster,AHA-GRAPE: Adaptive Hydrodynamic Architecture-GRAvity PipE,Torsten Kuberka; Andreas Kugel; Reinhard Männer; Holger Singpiel; Rainer Spurzem; Ralf Klessen,Poster Session 3,fpl1999.txt
+9,1999,poster,DIME - The First Module Standard for FPGA Based High Performance Computing,Malachy Devlin; Allan J. Cantle,Poster Session 3,fpl1999.txt
+9,1999,poster,The Proteus Processor - A Conventional CPU with Reconfigurable Functionality,Michael Winston Dales,Poster Session 3,fpl1999.txt
+9,1999,poster,Logic Circuit Speeding up through Multiplexing,Valeri F. Tomashau,Poster Session 3,fpl1999.txt
+9,1999,poster,A Wildcarding Mechanism for Acceleration of Partial Configurations,Philip James-Roxby; Elena Cerro-Prada,Poster Session 3,fpl1999.txt
+9,1999,session,Poster Session 4,,,fpl1999.txt
+9,1999,poster,Hardware Implementation Techniques for Recursive Calls and Loops,Tsutomu Maruyama; Masaaki Takagi; Tsutomu Hoshino,Poster Session 4,fpl1999.txt
+9,1999,poster,A HW/SW Codesign-Based Reconfigurable Environment for Telecommunication Network Simulation,Juanjo Noguera; Rosa M. Badia; Jordi Domingo-Pascual; Josep Solé-Pareta,Poster Session 4,fpl1999.txt
+9,1999,poster,An Alternative Solution for Reconfigurable Coprocessors Hardware and Interface Synthesis,María Dolores Valdés; María José Moure; Enrique Mandado; Angel Salaverría,Poster Session 4,fpl1999.txt
+9,1999,poster,Reconfigurable Programming in the Large on Extendable Uniform Reconfigurable Computing Array's: An Integrated Approach Based on Reconfigurable Virtual Architectures,Abdellah Touhafi; Wouter Brissinck; Erik F. Dirkx,Poster Session 4,fpl1999.txt
+9,1999,poster,A Concept for an Evaluation Framework for Reconfigurable Systems,Sergei Sawitzki; Rainer G. Spallek,Poster Session 4,fpl1999.txt
+9,1999,poster,Debugging Application-Specific Programmable Products,Rainer Kress; Andreas Pyttel,Poster Session 4,fpl1999.txt
+9,1999,poster,IP Validation for FPGAs Using Hardware Object Technology,Steve Casselman; John Schewel; Christophe Beaumont,Poster Session 4,fpl1999.txt
+9,1999,session,Poster Session 5,,,fpl1999.txt
+9,1999,poster,A Processor for Artificial Life Simulation,Matthias Böge; Andreas Koch,Poster Session 5,fpl1999.txt
+9,1999,poster,"A Distributed, Scalable, Multi-layered Approach to Evolvable System Design Using FPGAs",Craig Slorach; Steve Fulton; Ken Sharman,Poster Session 5,fpl1999.txt
+9,1999,poster,Dynamically Reconfigurable Reduced Crossbar: A Novel Approach to Large Scale Switching,Tri Caohuu; Thuy Trong Le; Manfred Glesner; Jürgen Becker,Poster Session 5,fpl1999.txt
+9,1999,poster,A Reconfigurable Architecture for High Speed Computation by Pipeline Processing,Tsutomu Maruyama; Tsutomu Hoshino,Poster Session 5,fpl1999.txt
+9,1999,poster,Seeking (the right) Problems for the Solutions of Reconfigurable Computing,Bernardo Kastrup; Jef L. van Meerbergen; Katarzyna Nowak,Poster Session 5,fpl1999.txt
+9,1999,poster,A Runtime Reconfigurable Implementation of the GSAT Algorithm,Wong Hiu Yung; Wing Seung Yuen; Kin-Hong Lee; Philip Heng Wai Leong,Poster Session 5,fpl1999.txt
+9,1999,poster,Accelerating Boolean Implications with FPGAs,Kolja Sulimma; Dominik Stoffel; Wolfgang Kunz,Poster Session 5,fpl1999.txt
 10,2000,paper,Multiple-Wordlength Resource Binding,George A. Constantinides; Peter Y. K. Cheung; Wayne Luk,,fpl2000.txt
-10,2000,paper,Automatic Temporal Floorplanning with Guaranteed Solution Feasibility,Milan Vasilko; Graham Benyon-Tinker,,fpl2000.txt
-10,2000,paper,A Threshold Logic-Based Reconfigurable Logic Element with a New Programming Technology,Kazuo Aoyama; Hiroshi Sawada; Akira Nagoya; Kazuo Nakajima,,fpl2000.txt
-10,2000,paper,Exploiting Reconfigurability for Effective Detection of Delay Faults in LUT-Based FPFAs,Andrzej Krasniewski,,fpl2000.txt
-10,2000,paper,"Dataflow Partitioning and Scheduling Algorithms for WASMII, a Virtual Hardware",Atsushi Takayama; Yuichiro Shibata; Keisuke Iwai; Hideharu Amano,,fpl2000.txt
-10,2000,paper,Compiling Applications for ConCISe: An Example of Automatic HW/SW Partitioning and Synthesis,Bernardo Kastrup; Jeroen Trum; Orlando Moreira; Jan Hoogerbrugge; Jef L. van Meerbergen,,fpl2000.txt
-10,2000,paper,Behavioural Language Compilation with Virtual Hardware Management,Oliver Diessel; George J. Milne,,fpl2000.txt
-10,2000,paper,Synthesis and Implementation of RAM-Based Finite State Machines in FPGAs,Valery Sklyarov,,fpl2000.txt
-10,2000,paper,Evaluation of Accelerator Designs for Subgraph Isomorphism Problem,Shuichi Ichikawa; Hidemitsu Saito; Lerdtanaseangtham Udorn; Kouji Konishi,,fpl2000.txt
-10,2000,paper,The Implementation of Synchronous Dataflow Graphs Using Reconfigurable Hardware,Martyn Edwards; Peter Green,,fpl2000.txt
 10,2000,paper,Multiplexer Based Reconfiguration for Virtex Multipliers,Tim Courtney; Richard H. Turner; Roger F. Woods,,fpl2000.txt
-10,2000,paper,Efficient Building of Word Recongnizer in FPGAs for Term-Document Matrices Construction,Christophe Bobda; Thomas Lehmann,,fpl2000.txt
-10,2000,paper,Reconfigurable Computing between Classifications and Metrics - The Approach of Space/Time-Scheduling,Christian Siemers,,fpl2000.txt
-10,2000,paper,FPGA Implementation of a Prototype WDM On-Line Scheduler,Winnie W. Cheng; Steven J. E. Wilton; Babak Hamidzadeh,,fpl2000.txt
-10,2000,paper,An FPFA Based Scheduling Coprocessor for Dynamic Priority Scheduling in Hard-Time Systems,Jens Hildebrandt; Dirk Timmermann,,fpl2000.txt
-10,2000,paper,Formal Verification of a Reconfigurable Microprocessor,Sergei Sawitzki; Jens Schönherr; Rainer G. Spallek; Bernd Straube,,fpl2000.txt
-10,2000,paper,The Role of the Embedded Memories in the Implementation of Artificial Neural Networks,Rafael Gadea Gironés; Vicente Herrero-Bosch; Angel Sebastiá; Antonio Mocholí Salcedo,,fpl2000.txt
-10,2000,paper,Programmable System Level Integration Brings System-on-Chip Design to the Desktop,Guy Lecurieux Lafayette,,fpl2000.txt
-10,2000,paper,On Applying Software Development Best Practice to FPFAs in Safety Critical Systems,A. Hilton; J. Hall,,fpl2000.txt
-10,2000,paper,Pre-route Assistant: A Routing Tool for Run-Time Reconfiguration,Brandon Blodget,,fpl2000.txt
-10,2000,paper,High Speed Computation of Lattice gas Automata with FPFA,Tomoyoshi Kobori; Tsutomu Maruyama; Tsutomu Hoshino,,fpl2000.txt
-10,2000,paper,An Implementation of Longest Prefix Matching for IP Router on Plastic Cell Architecture,Tsunemichi Shiozawa; Norbert Imlig; Kouichi Nagami; Kiyoshi Oguri; Akira Nagoya; Hiroshi Nakada,,fpl2000.txt
-10,2000,paper,FPGA Implementation of an Extended Binary GCD Algorithm for Systolic Reduction of Rational Numbers,Bogdan Matasaru; Tudor Jebelean,,fpl2000.txt
-10,2000,paper,Toward Uniform Approach to Design of Evolvable Hardware Based Systems,Lukás Sekanina; Azeddien M. Sllame,,fpl2000.txt
-10,2000,paper,Educational Programmable Hardware Prototyping and Verification System,Andrej Trost; Andrej Zemva; Baldomir Zajc,,fpl2000.txt
-10,2000,paper,A Stream Processor Architecture Based on the Configurable CEPRA-S,Rolf Hoffmann; Bernd Ulmann; Klaus-Peter Völkmann; Stefan Waldschmidt,,fpl2000.txt
-10,2000,paper,An Innovative Approach to Couple EDA Tools with Reconfigurable Hardware,Uwe Hatnik; Jürgen Haufe; Peter Schwarz,,fpl2000.txt
-10,2000,paper,FPL Curriculum at Tallinn Technical University,Kalle Tammemäe; T. Evartson,,fpl2000.txt
-10,2000,paper,"The Modular Architecture of SYNTHUP, FPFA Based PCI Board for Real-Time Sound Synthesis and Digital Signal Processing",Jean-Michel Raczinski; Stéphane Sladek,,fpl2000.txt
-10,2000,paper,A Rapid Prototyping Environment for Microprocessor Based System-on-Chips and Its Application to the Development of a Network Processor,André Brinkmann; Dominik Langen; Ulrich Rückert,,fpl2000.txt
-10,2000,paper,Configuration Prefetching for Non-deterministic Event Driven Multi-context Schedulers,Juanjo Noguera; Rosa M. Badia,,fpl2000.txt
 10,2000,paper,Wireless Base Station Design Using a Reconfigurable Communications Processor,Chris Phillips,,fpl2000.txt
-10,2000,paper,Placement of Linear Arrays,Erwan Fabiani; Dominique Lavenier,,fpl2000.txt
-11,2001,paper,Technology Trends and Adaptive Computing,Michael J. Flynn; Albert A. Liddicoat,,fpl2001.txt
-11,2001,paper,Prototyping Framework for Reconfigurable Processors,Sergei Sawitzki; Steffen Köhler; Rainer G. Spallek,,fpl2001.txt
-11,2001,paper,An Emulator for Exploring RaPiD Configurable Computing Architectures,Chris Fisher; Kevin Rennie; Guanbin Xing; Stefan G. Berg; Kevin Bolding; John H. Naegle; Daniel Parshall; Dmitriy Portnov; Adnan Sulejmanpasic; Carl Ebeling,,fpl2001.txt
-11,2001,paper,A New Placement Method for Direct Mapping into LUT-Based FPGAs,Joerg Abke; Erich Barke,,fpl2001.txt
-11,2001,paper,fGREP - Fast Generic Routing Demand Estimation for Placed FPGA Circuits,PariVallal Kannan; Shankar Balachandran; Dinesh Bhatia,,fpl2001.txt
-11,2001,paper,Macrocell Architectures for Product Term Embedded Memory Arrays,Ernie Lin; Steven J. E. Wilton,,fpl2001.txt
-11,2001,paper,Gigahertz Reconfigurable Computing Using SiGe HBT BiCMOS FPGAs,Bryan S. Goda; Russell P. Kraft; Steven R. Carlough; Thomas W. Krawczyk Jr.; John F. McDonald,,fpl2001.txt
-11,2001,paper,Memory Synthesis for FPGA-Based Reconfigurable Computers,Amit Kasat; Iyad Ouaiss; Ranga Vemuri,,fpl2001.txt
-11,2001,paper,Implementing a Hidden Markov Model Speech Recognition System in Programmable Logic,Stephen J. Melnikoff; Steven F. Quigley; Martin J. Russell,,fpl2001.txt
-11,2001,paper,Implementation of (Normalised) RLS Lattice on Virtex,Felix Albu; Jiri Kadlec; Christopher I. Softley; Rudolf Matousek; Antonin Hermanek; Nick Coleman; Anthony D. Fagan,,fpl2001.txt
-11,2001,paper,Accelerating Matrix Product on Reconfigurable Hardware for Signal Processing,Abbes Amira; Ahmed Bouridane; Peter Milligan,,fpl2001.txt
-11,2001,paper,Static Profile-Driven Compilation for FPGAs,Srihari Cadambi; Seth Copen Goldstein,,fpl2001.txt
-11,2001,paper,Synthesizing RTL Hardware from Java Byte Codes,Michael J. Wirthlin; Brad L. Hutchings; Carl D. Worth,,fpl2001.txt
-11,2001,paper,PuMA++: From Behavioral Specification to Multi-FPGA-Prototype,Klaus Harbich; Erich Barke,,fpl2001.txt
-11,2001,paper,Secure Configuration of Field Programmable Gate Arrays,Tom Kean,,fpl2001.txt
-11,2001,paper,Single-Chip FPGA Implementation of the Advanced Encryption Standard Algorithm,Máire O'Neill; John V. McCanny,,fpl2001.txt
-11,2001,paper,JBitsTM Implementations of the Advanced Encryption Standard (Rijndael),Scott McMillan; Cameron Patterson,,fpl2001.txt
-11,2001,paper,Task-Parallel Programming of Reconfigurable Systems,Markus Weinhardt; Wayne Luk,,fpl2001.txt
-11,2001,paper,Chip-Based Reconfigurable Task Management,Gordon J. Brebner; Oliver Diessel,,fpl2001.txt
-11,2001,paper,Configuration Caching and Swapping,Suraj Sudhir; Suman Nath; Seth Copen Goldstein,,fpl2001.txt
-11,2001,paper,Multiple Stereo Matching Using an Extended Architecture,Miguel O. Arias-Estrada; Juan M. Xicoténcatl Pérez,,fpl2001.txt
-11,2001,paper,Implementation of a NURBS to Bézier Conversor with Constant Latency,Paula N. Mallón; Montserrat Bóo; Javier D. Bruguera,,fpl2001.txt
-11,2001,paper,Reconfigurable Frame-Grabber for Real-Time Automated Visual Inspection (RT-AVI) Systems,Sergio A. Cuenca; Francisco Ibarra; Rafael Álvarez,,fpl2001.txt
-11,2001,paper,Processing Models for the Next Generation Network [Abstract],Jeff Lawrence,,fpl2001.txt
-11,2001,paper,Tightly Integrated Placement and Routing for FPGAs,PariVallal Kannan; Dinesh Bhatia,,fpl2001.txt
-11,2001,paper,Gambit: A Tool for the Simultaneous Placement and Detailed Routing of Gate-Arrays,John Karro; James P. Cohoon,,fpl2001.txt
-11,2001,paper,Reconfigurable Router Modules Using Network Protocol Wrappers,Florian Braun; John W. Lockwood; Marcel Waldvogel,,fpl2001.txt
-11,2001,paper,Development of a Design Framework for Platform-Independent Networked Reconfiguration of Software and Hardware,Yajun Ha; Bingfeng Mei; Patrick Schaumont; Serge Vernalde; Rudy Lauwereins; Hugo De Man,,fpl2001.txt
-11,2001,paper,The MOLEN rho-mu-Coded Processor,Stamatis Vassiliadis; Stephan Wong; Sorin Cotofana,,fpl2001.txt
-11,2001,paper,Run-Time Optimized Reconfiguration Using Instruction Forecasting,Marios Iliopoulos; Theodore Antonakopoulos,,fpl2001.txt
-11,2001,paper,CRISP: A Template for Reconfigurable Instruction Set Processors,Pieter Op de Beeck; Francisco Barat; Murali Jayapala; Rudy Lauwereins,,fpl2001.txt
-11,2001,paper,Evaluation of an FPGA Implementation of the Discrete Element Method,Benjamin Carrión Schäfer; Steven F. Quigley; Andrew H. C. Chan,,fpl2001.txt
-11,2001,paper,Run-Time Performance Optimization of an FPGA-Based Deduction Engine for SAT Solvers,Andreas Dandalis; Viktor K. Prasanna; Bharani Thiruvengadam,,fpl2001.txt
-11,2001,paper,A Reconfigurable Embedded Input Device for Kinetically Challenged Persons,Apostolos Dollas; Kyprianos Papademetriou; Nikolaos Aslanides; Tom Kean,,fpl2001.txt
-11,2001,paper,Bubble Partitioning for LUT-Based Sequential Circuits,Frank Wolz; Reiner Kolla,,fpl2001.txt
-11,2001,paper,Rapid Construction of Partial Configuration Datastreams from High-Level Constructs Using JBits,Satnam Singh; Philip James-Roxby,,fpl2001.txt
-11,2001,paper,"Placing, Routing, and Editing Virtual FPGAs",Loïc Lagadec; Dominique Lavenier; Erwan Fabiani; Bernard Pottier,,fpl2001.txt
-11,2001,paper,Virtex Implementation of Pipelined Adaptive LMS Predictor in Electronic Support Measures Receiver,Lok-Kee Ting; Roger F. Woods; Colin Cowan,,fpl2001.txt
-11,2001,paper,A Music Synthesizer on FPGA,Takashi Saito; Tsutomu Maruyama; Tsutomu Hoshino; Saburo Hirano,,fpl2001.txt
-11,2001,paper,Motivation from a Full-Rate Specific Design to a DSP Core Approach for GSM Vocoders,Shervin Sheidaei; Hamid Noori; Ahmad Akbari; Hossein Pedram,,fpl2001.txt
-11,2001,paper,Loop Tiling for Reconfigurable Accelerators,Steven Derrien; Sanjay V. Rajopadhye,,fpl2001.txt
-11,2001,paper,The Systolic Ring: A Dynamically Reconfigurable Architecture for Embedded Systems,Gilles Sassatelli; Lionel Torres; Jérôme Galy; Gaston Cambon; Camille Diou,,fpl2001.txt
-11,2001,paper,A n-Bit Reconfigurable Scalar Quantiser,Oswaldo Cadenas; Graham M. Megson,,fpl2001.txt
-11,2001,paper,Real Time Morphological Image Contrast Enhancement in Virtex FPGA,Jerzy Kasperek,,fpl2001.txt
-11,2001,paper,Demonstrating Real-Time JPEG Image Compression-Decompression Using Standard Component IP Cores on a Programmable Logic Based Platform for DSP and Image Processing,Albert Simpson; Jill K. Hunter; Moira Wylie; Yi Hu; David Mann,,fpl2001.txt
-11,2001,paper,Design and Implementation of an Accelerated Gabor Filter Bank Using Parallel Hardware,Nikolaus Voß; Bärbel Mertsching,,fpl2001.txt
-11,2001,paper,"The Evolution of Programmable Logic: Past, Present, and Future Predictions [Abstract]",Bill Carter,,fpl2001.txt
-11,2001,paper,Dynamically Reconfigurable Cores,John MacBeth; Patrick Lysaght,,fpl2001.txt
-11,2001,paper,Reconfigurable Breakpoints for Co-debug,Tim Price; Cameron Patterson,,fpl2001.txt
-11,2001,paper,Using Design-Level Scan to Improve FPGA Design Observability and Controllability for Functional Verification,Timothy Wheeler; Paul S. Graham; Brent E. Nelson; Brad L. Hutchings,,fpl2001.txt
-11,2001,paper,FPGA-Based Fault Injection Techniques for Fast Evaluation of Fault Tolerance in VLSI Circuits,Pierluigi Civera; Luca Macchiarulo; Maurizio Rebaudengo; Matteo Sonza Reorda; Massimo Violante,,fpl2001.txt
-11,2001,paper,A Generic Library for Adaptive Computing Environments,Tilman Neumann; Andreas Koch,,fpl2001.txt
-11,2001,paper,Generative Development System for FPGA Processors with Active Components,Stephan Rühl; Peter Dillinger; Stefan Hezel; Reinhard Männer,,fpl2001.txt
-11,2001,paper,Compilation Increasing the Scheduling Scope for Multi-memory-FPGA-Based Custom Computing Machines,João M. P. Cardoso; Horácio C. Neto,,fpl2001.txt
-11,2001,paper,System Level Tools for DSP in FPGAs,James Hwang; Brent Milne; Nabeel Shirazi; Jeffrey D. Stroomer,,fpl2001.txt
-11,2001,paper,Parameterized Function Evaluation for FPGAs,Oskar Mencer; Nicolas Boullis; Wayne Luk; Henry Styles,,fpl2001.txt
-11,2001,paper,Efficient Constant Coefficient Multiplication Using Advanced FPGA Architectures,Michael J. Wirthlin; Brian McMurtrey,,fpl2001.txt
-11,2001,paper,A Digit-Serial Structure for Reconfigurable Multipliers,Chakkapas Visavakul; Peter Y. K. Cheung; Wayne Luk,,fpl2001.txt
-11,2001,paper,FPGA Resource Reduction Through Truncated Multiplication,Kent E. Wires; Michael J. Schulte; Don McCarley,,fpl2001.txt
-11,2001,paper,Efficient Mapping of Pre-synthesized IP-Cores onto Dynamically Reconfigurable Array Architectures,Jürgen Becker; Nicolas Liebau; Thilo Pionteck; Manfred Glesner,,fpl2001.txt
-11,2001,paper,An FPGA-Based Syntactic Parser for Real-Life Almost Unrestricted Context-Free Grammars,Cristian Ciressan; Eduardo Sanchez; Martin Rajman; Jean-Cédric Chappelier,,fpl2001.txt
-11,2001,paper,Hardware-Software Partitioning: A Reconfigurable and Evolutionary Computing Approach,Jim Harkin; T. Martin McGinnity; Liam P. Maguire,,fpl2001.txt
-11,2001,paper,An Approach to Real-Time Visualization of PIV Method with FPGA,Tsutomu Maruyama; Yoshiki Yamaguchi; Atsushi Kawase,,fpl2001.txt
-11,2001,paper,FPGA-Based Discrete Wavelet Transforms System,Mokhtar Nibouche; Ahmed Bouridane; Fionn Murtagh; Omar Nibouche,,fpl2001.txt
-11,2001,paper,X-MatchPRO: A ProASIC-Based 200 Mbytes/s Full-Duplex Lossless Data Compressor,José Luis Núñez; Claudia Feregrino; Simon R. Jones; Stephen Bateman,,fpl2001.txt
-11,2001,paper,Arithmetic Operation Oriented Reconfigurable Chip: RHW,Tsukasa Yamauchi; Shogo Nakaya; Takeshi Inuo; Nobuki Kajihara,,fpl2001.txt
-11,2001,paper,Initial Analysis of the Proteus Architecture,Michael Winston Dales,,fpl2001.txt
-11,2001,paper,Building Asynchronous Circuits with JBits,Eric Keller,,fpl2001.txt
-11,2001,paper,Case Study of Integration of Reconfigurable Logic as a Coprocessor into a SCI-Cluster under RT-Linux,Thomas Lehmann; Andreas Schreckenberg,,fpl2001.txt
-11,2001,paper,A Reconfigurable Approach to Packet Filtering,Raymond Sinnappan; Scott Hazelhurst,,fpl2001.txt
-11,2001,paper,FPGA-Based Modelling Unit for High Speed Lossless Arithmetic Coding,Riad Stefo; José Luis Núñez; Claudia Feregrino; Sudipta Mahapatra; Simon R. Jones,,fpl2001.txt
-11,2001,paper,A Data Re-use Based Compiler Optimization for FPGAs,Ram Subramanian; Santosh Pande,,fpl2001.txt
-11,2001,paper,Dijkstra's Shortest Path Routing Algorithm in Reconfigurable Hardware,Matti Tommiska; Jorma Skyttä,,fpl2001.txt
-11,2001,paper,A System on Chip for Power Line Communications According to European Home Systems Specifications,Isidoro Urriza; José I. García-Nicolás; Alfredo Sanz; Antonio Valdovinos,,fpl2001.txt
+10,2000,session,Plenary session 1,,,fpl2000.txt
+10,2000,keynote,The Rising Wave of Field Programmability,Tsugio Makimoto,Plenary session 1,fpl2000.txt
+10,2000,paper,Tightly Integrated Design Space Exploration with Spatial and Temporal Partitioning in SPARCS,Sriram Govindarajan; Ranga Vemuri,Plenary session 1,fpl2000.txt
+10,2000,session,Network Processors,,,fpl2000.txt
+10,2000,paper,A Dynamically Reconfigurable FPGA-Based Content Addressable Memory for Internet Protocol Characterization,Johan Ditmar; Kjell Torkelsson; Axel Jantsch,Network Processors,fpl2000.txt
+10,2000,paper,A Compiler Directed Approach to Hiding Configuration Latency in Chameleon Processors,Xinan Tang; Manning Aalsma; Raymond Jou,Network Processors,fpl2000.txt
+10,2000,paper,Programmable System Level Integration Brings System-on-Chip Design to the Desktop,Guy Lecurieux Lafayette,Network Processors,fpl2000.txt
+10,2000,paper,Reconfigurable Network Processors Based on Field Programmable System Level Integrated Circuits,Marios Iliopoulos; Theodore Antonakopoulos,Network Processors,fpl2000.txt
+10,2000,paper,Internet Connected FPL,Hamish Fallside; Michael John Sebastian Smith,Network Processors,fpl2000.txt
+10,2000,session,Prototyping,,,fpl2000.txt
+10,2000,paper,Field Programmable Communication Emulation and Optimization for Embedded System Design,Frank-Michael Renner; Jürgen Becker; Manfred Glesner,Prototyping,fpl2000.txt
+10,2000,paper,FPGA-Based Emulation: Industrial and Custom Prototyping Solutions,Helena Krupnova; Gabriele Saucier,Prototyping,fpl2000.txt
+10,2000,paper,FPGA-Based Prototyping for Product Definition,Rainer Kress; Andreas Pyttel; Alexander Sedlmeier,Prototyping,fpl2000.txt
+10,2000,paper,Implementation of Virtual Circuits by Means of the FIPSOC Devices,E. Cantó; Juan Manuel Moreno; Joan Cabestany; Ignacio Lacadena; Josep Maria Insenser,Prototyping,fpl2000.txt
+10,2000,session,Dynamically Reconfigurable I,,,fpl2000.txt
+10,2000,paper,Static and Dynamic Reconfigurable Designs for a 2D Shape-Adaptive DCT,Jörn Gause; Peter Y. K. Cheung; Wayne Luk,Dynamically Reconfigurable I,fpl2000.txt
+10,2000,paper,A Self-Reconfigurable Gate Array Architecture,Reetinder P. S. Sidhu; Sameer Wadhwa; Alessandro Mei; Viktor K. Prasanna,Dynamically Reconfigurable I,fpl2000.txt
+10,2000,paper,Multitasking on FPGA Coprocessors,Harald Simmler; L. Levinson; Reinhard Männer,Dynamically Reconfigurable I,fpl2000.txt
+10,2000,paper,Design Visualisation for Dynamically Reconfigurable Systems,Milan Vasilko,Dynamically Reconfigurable I,fpl2000.txt
+10,2000,paper,Verification of Dynamically Reconfigurable Logic,David Robinson; Patrick Lysaght,Dynamically Reconfigurable I,fpl2000.txt
+10,2000,session,Student Papers I,,,fpl2000.txt
+10,2000,paper,Design of a Fault Tolerant FPGA,Thomas Bartzick; Michael Henze; Jens Kickler; Kai Woska,Student Papers I,fpl2000.txt
+10,2000,paper,Real-Time Face Detection on a Configurable Hardware System,Rob McCready,Student Papers I,fpl2000.txt
+10,2000,paper,Multifunctional Programmable Single-Board CAN Monitoring Module,Petr Pfeifer,Student Papers I,fpl2000.txt
+10,2000,paper,Self-Testing of Linear Segments in User-Programmed FPGAs,Pawel Tomaszewicz,Student Papers I,fpl2000.txt
+10,2000,paper,Implementing a Fieldbus Interface Using an FPGA,G. Lías; María Dolores Valdés; Miguel A. Domínguez; María José Moure,Student Papers I,fpl2000.txt
+10,2000,session,Technology Mapping and R&P,,,fpl2000.txt
+10,2000,paper,Area-Optimized Technology Mapping for Hybrid FPGAs,Srini Krishnamoorthy; Sriram Swaminathan; Russell Tessier,Technology Mapping and R&P,fpl2000.txt
+10,2000,paper,CoMGen: Direct Mapping of Arbitrary Components into LUT-Based FPGAs,Joerg Abke; Erich Barke,Technology Mapping and R&P,fpl2000.txt
+10,2000,paper,Efficient Embedding of Partitioned Circuits onto Multi-FPGA Boards,Sushil Chandra Jain; Anshul Kumar; Shashi Kumar,Technology Mapping and R&P,fpl2000.txt
+10,2000,paper,A Placement Algorithm for FPGA Designs with Multiple I/O Standards,Jason Helge Anderson; Jim Saunders; Sudip Nag; Chari Madabhushi; Rajeev Jayaraman,Technology Mapping and R&P,fpl2000.txt
+10,2000,paper,A Mapping Methodology for Code Trees onto LUT-Based FPGAs,Holger Kropp; Carsten Reuter,Technology Mapping and R&P,fpl2000.txt
+10,2000,session,Biologically Inspired Methods,,,fpl2000.txt
+10,2000,paper,Possibilities and Limitations of Applying Evolvable Hardware to Real-World Applications,Jim Tørresen,Biologically Inspired Methods,fpl2000.txt
+10,2000,paper,A Co-processor System with a Virtex FPGA for Evolutionary Computation,Yoshiki Yamaguchi; Akira Miyashita; Tsutomu Maruyama; Tsutomu Hoshino,Biologically Inspired Methods,fpl2000.txt
+10,2000,paper,System Design with Genetic Algorithms,Christine Bauer; Peter Zipf; Hans Wojtkowiak,Biologically Inspired Methods,fpl2000.txt
+10,2000,paper,Implementing Kak Neural Networks on a Reconfigurable Computing Platform,Jihan Zhu; George J. Milne,Biologically Inspired Methods,fpl2000.txt
+10,2000,paper,Compact Spiking Neural Network Implementation in FPGA,Selene Maya; M. Rocio Reynoso; César Torres-Huitzil; Miguel O. Arias-Estrada,Biologically Inspired Methods,fpl2000.txt
+10,2000,session,Plenary session 2,,,fpl2000.txt
+10,2000,keynote,Silicon Platforms for the Next Generation Wireless Systems - What Role Does Reconfigurable Hardware Play?,Jan M. Rabaey,Plenary session 2,fpl2000.txt
+10,2000,invited,"From Reconfigurability to Evolution in Construction Systems: Spanning the Electronic, Microfluidic and Biomolecular Domains",John S. McCaskill; Patrick Wagler,Plenary session 2,fpl2000.txt
+10,2000,invited,A Specific Test Methodology for Symmetric SRAM-Based FPGAs,Michel Renovell,Plenary session 2,fpl2000.txt
+10,2000,session,Mobile Communication,,,fpl2000.txt
+10,2000,paper,DReAM: A Dynamically Reconfigurable Architecture for Future Mobile Communications Applications,Jürgen Becker; Thilo Pionteck; Manfred Glesner,Mobile Communication,fpl2000.txt
+10,2000,paper,Fast Carrier and Phase Synchronization Units for Digital Receivers Based on Re-configurable Logic,Alfred Blaickner; O. Nagy; Herbert Grünbacher,Mobile Communication,fpl2000.txt
+10,2000,paper,Software Radio Reconfigurable Hardware System (SHaRe),Xavier Revés; Antoni Gelonch; Ferran Casadevall; José L. García,Mobile Communication,fpl2000.txt
+10,2000,paper,Analysis of RNS-FPL Synergy for High Throughput DSP Applications: Discrete Wavelet Transform,Javier Ramírez; Antonio García; Pedro G. Fernández; Luis Parrilla; Antonio Lloris-Ruíz,Mobile Communication,fpl2000.txt
+10,2000,session,Dynamically Reconfigurable II,,,fpl2000.txt
+10,2000,paper,Partial Run-Time Reconfiguration Using JRTR,Scott McMillan; Steve Guccione,Dynamically Reconfigurable II,fpl2000.txt
+10,2000,paper,A Combined Approach to High-Level Synthesis for Dynamically Reconfigurable Systems,Xue-Jie Zhang; Kam-Wing Ng; Wayne Luk,Dynamically Reconfigurable II,fpl2000.txt
+10,2000,paper,A Hybrid Prototyping Platform for Dynamically Reconfigurable Designs,Tero Rissa; Jarkko Niittylahti,Dynamically Reconfigurable II,fpl2000.txt
+10,2000,paper,Task Rearrangement on Partially Reconfigurable FPGAs with Restricted Buffer,Hossam A. ElGindy; Martin Middendorf; Hartmut Schmeck; Bernd Schmidt,Dynamically Reconfigurable II,fpl2000.txt
+10,2000,session,Design Space Exploration,,,fpl2000.txt
+10,2000,paper,Generation of Design Suggestions for Coarse-Grain Reconfigurable Architectures,Reiner W. Hartenstein; Michael Herz; Thomas Hoffmann; Ulrich Nageldinger,Design Space Exploration,fpl2000.txt
+10,2000,paper,Mapping of DSP Algorithms on Field Programmable Function Arrays,Paul M. Heysters; Jaap Smit; Gerard J. M. Smit; Paul J. M. Havinga,Design Space Exploration,fpl2000.txt
+10,2000,paper,On Availability of Bit-Narrow Operations in General-Purpose Applications,Darko Stefanovic; Margaret Martonosi,Design Space Exploration,fpl2000.txt
+10,2000,paper,A Comparison of FPGA Implementations of Bit-Level and Word-Level Matrix Multipliers,Radhika S. Grover; Weijia Shang; Qiang Li,Design Space Exploration,fpl2000.txt
+10,2000,paper,A New Floorplanning Method for FPGA Architectural Research,Frank Wolz; Reiner Kolla,Design Space Exploration,fpl2000.txt
+10,2000,session,Student Papers II,,,fpl2000.txt
+10,2000,paper,Efficient Self-Reconfigurable Implementations Using On-chip Memory,Sameer Wadhwa; Andreas Dandalis,Student Papers II,fpl2000.txt
+10,2000,paper,Design and Implementation of an XC6216 FPGA Model in Verilog,Alexander Glasmacher; Kai Woska,Student Papers II,fpl2000.txt
+10,2000,paper,Reusable DSP Functions in FPGAs,Jernej Andrejas; Andrej Trost,Student Papers II,fpl2000.txt
+10,2000,paper,A Parallel Pipelined SAT Solver for FPGAs,Mark Redekopp; Andreas Dandalis,Student Papers II,fpl2000.txt
+10,2000,paper,A Multi-node Dynamic Reconfigurable Computing System with Distributed Reconfiguration Controller,Abdellah Touhafi,Student Papers II,fpl2000.txt
+10,2000,session,Applications I,,,fpl2000.txt
+10,2000,paper,A Reconfigurable Stochastic Model Simulator for Analysis of Parallel Systems,Ou Yamamoto; Yuichiro Shibata; Hitoshi Kurosawa; Hideharu Amano,Applications I,fpl2000.txt
+10,2000,paper,A CORDIC Arctangent FPGA Implementation for a High-Speed 3D-Camera System,Stephen J. Bellis; William P. Marnane,Applications I,fpl2000.txt
+10,2000,paper,Reconfigurable Computing for Speech Recognition: Preliminary Findings,Stephen J. Melnikoff; Philip James-Roxby; Steven F. Quigley; Martin J. Russell,Applications I,fpl2000.txt
+10,2000,paper,Security Upgrade of Existing ISDN Devices by Using Reconfigurable Logic,Hagen Ploog; Mathias Schmalisch; Dirk Timmermann,Applications I,fpl2000.txt
+10,2000,paper,The Fastest Multiplier on FPGAs with Redundant Binary Representation,Takahiro Miomo; Koichi Yasuoka; Masanori Kanazawa,Applications I,fpl2000.txt
+10,2000,session,Optimization,,,fpl2000.txt
+10,2000,paper,High-Level Area and Performance Estimation of Hardware Building Blocks on FPGAs,Rolf Enzler; Tobias Jeger; Didier Cottet; Gerhard Tröster,Optimization,fpl2000.txt
+10,2000,paper,Balancing Logic Utilization and Area Efficiency in FPGAs,Russell Tessier; Heather Giza,Optimization,fpl2000.txt
+10,2000,paper,Performance Penalty for Fault Tolerance in Roving STARs,John Marty Emmert; Charles E. Stroud; Jason A. Cheatham; Andrew M. Taylor; Pankaj Kataria; Miron Abramovici,Optimization,fpl2000.txt
+10,2000,paper,Optimum Functional Decomposition for LUT-Based FPGA Synthesis,Jian Qiao; Makoto Ikeda; Kunihiro Asada,Optimization,fpl2000.txt
+10,2000,paper,Optimization of Run-Time Reconfigurable Embedded Systems,Michael Eisenring; Marco Platzner,Optimization,fpl2000.txt
+10,2000,session,Plenary session 3,,,fpl2000.txt
+10,2000,keynote,"It's FPL, Jim - But Not as We Know It! Opportunities for the New Commercial Architectures",Tom Kean,Plenary session 3,fpl2000.txt
+10,2000,invited,Reconfigurable Systems: New Activities in Asia,Hideharu Amano; Yuichiro Shibata; Masaki Uno,Plenary session 3,fpl2000.txt
+10,2000,paper,StReAm: Object-Oriented Programming of Stream Architectures Using PAM-Blox,Oskar Mencer; Heiko Hübert; Martin Morf; Michael J. Flynn,Plenary session 3,fpl2000.txt
+10,2000,session,Architectures,,,fpl2000.txt
+10,2000,paper,Stream Computations Organized for Reconfigurable Execution (SCORE),Eylon Caspi; Michael Chu; Randy Huang; Joseph Yeh; John Wawrzynek; André DeHon,Architectures,fpl2000.txt
+10,2000,paper,Memory Access Schemes for Configurable Processors,Holger Lange; Andreas Koch,Architectures,fpl2000.txt
+10,2000,paper,Generating Addresses for Multi-dimensional Array Access in FPGA On-chip Memory,Andreas C. Döring; Gunther Lustig,Architectures,fpl2000.txt
+10,2000,paper,Combining Serialisation and Reconfiguration for FPGA Designs,Arran Derbyshire; Wayne Luk,Architectures,fpl2000.txt
+10,2000,session,Methodology and Technology,,,fpl2000.txt
+10,2000,paper,Automatic Temporal Floorplanning with Guaranteed Solution Feasibility,Milan Vasilko; Graham Benyon-Tinker,Methodology and Technology,fpl2000.txt
+10,2000,paper,A Threshold Logic-Based Reconfigurable Logic Element with a New Programming Technology,Kazuo Aoyama; Hiroshi Sawada; Akira Nagoya; Kazuo Nakajima,Methodology and Technology,fpl2000.txt
+10,2000,paper,Exploiting Reconfigurability for Effective Detection of Delay Faults in LUT-Based FPFAs,Andrzej Krasniewski,Methodology and Technology,fpl2000.txt
+10,2000,session,Compilation and Related Issues,,,fpl2000.txt
+10,2000,paper,"Dataflow Partitioning and Scheduling Algorithms for WASMII, a Virtual Hardware",Atsushi Takayama; Yuichiro Shibata; Keisuke Iwai; Hideharu Amano,Compilation and Related Issues,fpl2000.txt
+10,2000,paper,Compiling Applications for ConCISe: An Example of Automatic HW/SW Partitioning and Synthesis,Bernardo Kastrup; Jeroen Trum; Orlando Moreira; Jan Hoogerbrugge; Jef L. van Meerbergen,Compilation and Related Issues,fpl2000.txt
+10,2000,paper,Behavioural Language Compilation with Virtual Hardware Management,Oliver Diessel; George J. Milne,Compilation and Related Issues,fpl2000.txt
+10,2000,paper,Synthesis and Implementation of RAM-Based Finite State Machines in FPGAs,Valery Sklyarov,Compilation and Related Issues,fpl2000.txt
+10,2000,session,Applications II,,,fpl2000.txt
+10,2000,paper,Evaluation of Accelerator Designs for Subgraph Isomorphism Problem,Shuichi Ichikawa; Hidemitsu Saito; Lerdtanaseangtham Udorn; Kouji Konishi,Applications II,fpl2000.txt
+10,2000,paper,The Implementation of Synchronous Dataflow Graphs Using Reconfigurable Hardware,Martyn Edwards; Peter Green,Applications II,fpl2000.txt
+10,2000,paper,Efficient Building of Word Recongnizer in FPGAs for Term-Document Matrices Construction,Christophe Bobda; Thomas Lehmann,Applications II,fpl2000.txt
+10,2000,session,Posters Monday,,,fpl2000.txt
+10,2000,poster,Reconfigurable Computing between Classifications and Metrics - The Approach of Space/Time-Scheduling,Christian Siemers,Posters Monday,fpl2000.txt
+10,2000,poster,FPGA Implementation of a Prototype WDM On-Line Scheduler,Winnie W. Cheng; Steven J. E. Wilton; Babak Hamidzadeh,Posters Monday,fpl2000.txt
+10,2000,poster,An FPFA Based Scheduling Coprocessor for Dynamic Priority Scheduling in Hard-Time Systems,Jens Hildebrandt; Dirk Timmermann,Posters Monday,fpl2000.txt
+10,2000,poster,Formal Verification of a Reconfigurable Microprocessor,Sergei Sawitzki; Jens Schönherr; Rainer G. Spallek; Bernd Straube,Posters Monday,fpl2000.txt
+10,2000,poster,The Role of the Embedded Memories in the Implementation of Artificial Neural Networks,Rafael Gadea Gironés; Vicente Herrero-Bosch; Angel Sebastiá; Antonio Mocholí Salcedo,Posters Monday,fpl2000.txt
+10,2000,poster,On Applying Software Development Best Practice to FPFAs in Safety Critical Systems,A. Hilton; J. Hall,Posters Monday,fpl2000.txt
+10,2000,poster,Pre-route Assistant: A Routing Tool for Run-Time Reconfiguration,Brandon Blodget,Posters Monday,fpl2000.txt
+10,2000,poster,High Speed Computation of Lattice gas Automata with FPFA,Tomoyoshi Kobori; Tsutomu Maruyama; Tsutomu Hoshino,Posters Monday,fpl2000.txt
+10,2000,poster,An Implementation of Longest Prefix Matching for IP Router on Plastic Cell Architecture,Tsunemichi Shiozawa; Norbert Imlig; Kouichi Nagami; Kiyoshi Oguri; Akira Nagoya; Hiroshi Nakada,Posters Monday,fpl2000.txt
+10,2000,poster,FPGA Implementation of an Extended Binary GCD Algorithm for Systolic Reduction of Rational Numbers,Bogdan Matasaru; Tudor Jebelean,Posters Monday,fpl2000.txt
+10,2000,session,Posters Tuesday,,,fpl2000.txt
+10,2000,poster,Toward Uniform Approach to Design of Evolvable Hardware Based Systems,Lukás Sekanina; Azeddien M. Sllame,Posters Tuesday,fpl2000.txt
+10,2000,poster,Educational Programmable Hardware Prototyping and Verification System,Andrej Trost; Andrej Zemva; Baldomir Zajc,Posters Tuesday,fpl2000.txt
+10,2000,poster,A Stream Processor Architecture Based on the Configurable CEPRA-S,Rolf Hoffmann; Bernd Ulmann; Klaus-Peter Völkmann; Stefan Waldschmidt,Posters Tuesday,fpl2000.txt
+10,2000,poster,An Innovative Approach to Couple EDA Tools with Reconfigurable Hardware,Uwe Hatnik; Jürgen Haufe; Peter Schwarz,Posters Tuesday,fpl2000.txt
+10,2000,poster,FPL Curriculum at Tallinn Technical University,Kalle Tammemäe; T. Evartson,Posters Tuesday,fpl2000.txt
+10,2000,poster,"The Modular Architecture of SYNTHUP, FPFA Based PCI Board for Real-Time Sound Synthesis and Digital Signal Processing",Jean-Michel Raczinski; Stéphane Sladek,Posters Tuesday,fpl2000.txt
+10,2000,poster,A Rapid Prototyping Environment for Microprocessor Based System-on-Chips and Its Application to the Development of a Network Processor,André Brinkmann; Dominik Langen; Ulrich Rückert,Posters Tuesday,fpl2000.txt
+10,2000,poster,Configuration Prefetching for Non-deterministic Event Driven Multi-context Schedulers,Juanjo Noguera; Rosa M. Badia,Posters Tuesday,fpl2000.txt
+10,2000,poster,Placement of Linear Arrays,Erwan Fabiani; Dominique Lavenier,Posters Tuesday,fpl2000.txt
+11,2001,session,Plenary session 1,Roger F. Woods; Gordon J. Brebner,,fpl2001.txt
+11,2001,keynote,Technology Trends and Adaptive Computing,Michael J. Flynn; Albert A. Liddicoat,Plenary session 1,fpl2001.txt
+11,2001,session,Session 1: Architecture Frameworks,Tom Kean,,fpl2001.txt
+11,2001,paper,Prototyping Framework for Reconfigurable Processors,Sergei Sawitzki; Steffen Köhler; Rainer G. Spallek,Session 1: Architecture Frameworks,fpl2001.txt
+11,2001,paper,An Emulator for Exploring RaPiD Configurable Computing Architectures,Chris Fisher; Kevin Rennie; Guanbin Xing; Stefan G. Berg; Kevin Bolding; John H. Naegle; Daniel Parshall; Dmitriy Portnov; Adnan Sulejmanpasic; Carl Ebeling,Session 1: Architecture Frameworks,fpl2001.txt
+11,2001,session,Session 2: Place and route 1,Andreas Koch,,fpl2001.txt
+11,2001,paper,A New Placement Method for Direct Mapping into LUT-Based FPGAs,Joerg Abke; Erich Barke,Session 2: Place and route 1,fpl2001.txt
+11,2001,paper,fGREP - Fast Generic Routing Demand Estimation for Placed FPGA Circuits,PariVallal Kannan; Shankar Balachandran; Dinesh Bhatia,Session 2: Place and route 1,fpl2001.txt
+11,2001,session,Session 3: Architecture,Reiner W. Hartenstein,,fpl2001.txt
+11,2001,paper,Macrocell Architectures for Product Term Embedded Memory Arrays,Ernie Lin; Steven J. E. Wilton,Session 3: Architecture,fpl2001.txt
+11,2001,paper,Gigahertz Reconfigurable Computing Using SiGe HBT BiCMOS FPGAs,Bryan S. Goda; Russell P. Kraft; Steven R. Carlough; Thomas W. Krawczyk Jr.; John F. McDonald,Session 3: Architecture,fpl2001.txt
+11,2001,paper,Memory Synthesis for FPGA-Based Reconfigurable Computers,Amit Kasat; Iyad Ouaiss; Ranga Vemuri,Session 3: Architecture,fpl2001.txt
+11,2001,session,Session 4: DSP 1,Peter Y. K. Cheung,,fpl2001.txt
+11,2001,paper,Implementing a Hidden Markov Model Speech Recognition System in Programmable Logic,Stephen J. Melnikoff; Steven F. Quigley; Martin J. Russell,Session 4: DSP 1,fpl2001.txt
+11,2001,paper,Implementation of (Normalised) RLS Lattice on Virtex,Felix Albu; Jiri Kadlec; Christopher I. Softley; Rudolf Matousek; Antonin Hermanek; Nick Coleman; Anthony D. Fagan,Session 4: DSP 1,fpl2001.txt
+11,2001,paper,Accelerating Matrix Product on Reconfigurable Hardware for Signal Processing,Abbes Amira; Ahmed Bouridane; Peter Milligan,Session 4: DSP 1,fpl2001.txt
+11,2001,session,Session 5: Synthesis,Iyad Ouaiss,,fpl2001.txt
+11,2001,paper,Static Profile-Driven Compilation for FPGAs,Srihari Cadambi; Seth Copen Goldstein,Session 5: Synthesis,fpl2001.txt
+11,2001,paper,Synthesizing RTL Hardware from Java Byte Codes,Michael J. Wirthlin; Brad L. Hutchings; Carl D. Worth,Session 5: Synthesis,fpl2001.txt
+11,2001,paper,PuMA++: From Behavioral Specification to Multi-FPGA-Prototype,Klaus Harbich; Erich Barke,Session 5: Synthesis,fpl2001.txt
+11,2001,session,Session 6: Encryption,Kjell Torkelsson,,fpl2001.txt
+11,2001,paper,Secure Configuration of Field Programmable Gate Arrays,Tom Kean,Session 6: Encryption,fpl2001.txt
+11,2001,paper,Single-Chip FPGA Implementation of the Advanced Encryption Standard Algorithm,Máire O'Neill; John V. McCanny,Session 6: Encryption,fpl2001.txt
+11,2001,paper,JBitsTM Implementations of the Advanced Encryption Standard (Rijndael),Scott McMillan; Cameron Patterson,Session 6: Encryption,fpl2001.txt
+11,2001,session,Session 7: Runtime reconfiguration 1,Satnam Singh,,fpl2001.txt
+11,2001,paper,Task-Parallel Programming of Reconfigurable Systems,Markus Weinhardt; Wayne Luk,Session 7: Runtime reconfiguration 1,fpl2001.txt
+11,2001,paper,Chip-Based Reconfigurable Task Management,Gordon J. Brebner; Oliver Diessel,Session 7: Runtime reconfiguration 1,fpl2001.txt
+11,2001,paper,Configuration Caching and Swapping,Suraj Sudhir; Suman Nath; Seth Copen Goldstein,Session 7: Runtime reconfiguration 1,fpl2001.txt
+11,2001,talk,"Ashby Building, Stranmillis Rd., Belfast, BT9 5AH",N. Ireland,Session 7: Runtime reconfiguration 1,fpl2001.txt
+11,2001,session,Session 8: Graphics and vision,John Schewel,,fpl2001.txt
+11,2001,paper,Multiple Stereo Matching Using an Extended Architecture,Miguel O. Arias-Estrada; Juan M. Xicoténcatl Pérez,Session 8: Graphics and vision,fpl2001.txt
+11,2001,paper,Implementation of a NURBS to Bézier Conversor with Constant Latency,Paula N. Mallón; Montserrat Bóo; Javier D. Bruguera,Session 8: Graphics and vision,fpl2001.txt
+11,2001,paper,Reconfigurable Frame-Grabber for Real-Time Automated Visual Inspection (RT-AVI) Systems,Sergio A. Cuenca; Francisco Ibarra; Rafael Álvarez,Session 8: Graphics and vision,fpl2001.txt
+11,2001,session,Plenary session 2,,,fpl2001.txt
+11,2001,keynote,Processing Models for the Next Generation Network [Abstract],Jeff Lawrence,Plenary session 2,fpl2001.txt
+11,2001,session,Session 9: Place and route 2,Dinesh Bhatia,,fpl2001.txt
+11,2001,paper,Tightly Integrated Placement and Routing for FPGAs,PariVallal Kannan; Dinesh Bhatia,Session 9: Place and route 2,fpl2001.txt
+11,2001,paper,Gambit: A Tool for the Simultaneous Placement and Detailed Routing of Gate-Arrays,John Karro; James P. Cohoon,Session 9: Place and route 2,fpl2001.txt
+11,2001,session,Session 10: Networking,Wayne Luk,,fpl2001.txt
+11,2001,paper,Reconfigurable Router Modules Using Network Protocol Wrappers,Florian Braun; John W. Lockwood; Marcel Waldvogel,Session 10: Networking,fpl2001.txt
+11,2001,paper,Development of a Design Framework for Platform-Independent Networked Reconfiguration of Software and Hardware,Yajun Ha; Bingfeng Mei; Patrick Schaumont; Serge Vernalde; Rudy Lauwereins; Hugo De Man,Session 10: Networking,fpl2001.txt
+11,2001,session,Session 11: Processor Interaction,Patrick Lysaght,,fpl2001.txt
+11,2001,paper,The MOLEN rho-mu-Coded Processor,Stamatis Vassiliadis; Stephan Wong; Sorin Cotofana,Session 11: Processor Interaction,fpl2001.txt
+11,2001,paper,Run-Time Optimized Reconfiguration Using Instruction Forecasting,Marios Iliopoulos; Theodore Antonakopoulos,Session 11: Processor Interaction,fpl2001.txt
+11,2001,paper,CRISP: A Template for Reconfigurable Instruction Set Processors,Pieter Op de Beeck; Francisco Barat; Murali Jayapala; Rudy Lauwereins,Session 11: Processor Interaction,fpl2001.txt
+11,2001,session,Session 12: Applications,Carl Ebeling,,fpl2001.txt
+11,2001,paper,Evaluation of an FPGA Implementation of the Discrete Element Method,Benjamin Carrión Schäfer; Steven F. Quigley; Andrew H. C. Chan,Session 12: Applications,fpl2001.txt
+11,2001,paper,Run-Time Performance Optimization of an FPGA-Based Deduction Engine for SAT Solvers,Andreas Dandalis; Viktor K. Prasanna; Bharani Thiruvengadam,Session 12: Applications,fpl2001.txt
+11,2001,paper,A Reconfigurable Embedded Input Device for Kinetically Challenged Persons,Apostolos Dollas; Kyprianos Papademetriou; Nikolaos Aslanides; Tom Kean,Session 12: Applications,fpl2001.txt
+11,2001,session,Session 13: Methodology 1,Manfred Glesner,,fpl2001.txt
+11,2001,paper,Bubble Partitioning for LUT-Based Sequential Circuits,Frank Wolz; Reiner Kolla,Session 13: Methodology 1,fpl2001.txt
+11,2001,paper,Rapid Construction of Partial Configuration Datastreams from High-Level Constructs Using JBits,Satnam Singh; Philip James-Roxby,Session 13: Methodology 1,fpl2001.txt
+11,2001,paper,"Placing, Routing, and Editing Virtual FPGAs",Loïc Lagadec; Dominique Lavenier; Erwan Fabiani; Bernard Pottier,Session 13: Methodology 1,fpl2001.txt
+11,2001,session,Session 14: DSP 2,Yoshiaki Hagiwara,,fpl2001.txt
+11,2001,paper,Virtex Implementation of Pipelined Adaptive LMS Predictor in Electronic Support Measures Receiver,Lok-Kee Ting; Roger F. Woods; Colin Cowan,Session 14: DSP 2,fpl2001.txt
+11,2001,paper,A Music Synthesizer on FPGA,Takashi Saito; Tsutomu Maruyama; Tsutomu Hoshino; Saburo Hirano,Session 14: DSP 2,fpl2001.txt
+11,2001,paper,Motivation from a Full-Rate Specific Design to a DSP Core Approach for GSM Vocoders,Shervin Sheidaei; Hamid Noori; Ahmad Akbari; Hossein Pedram,Session 14: DSP 2,fpl2001.txt
+11,2001,session,Session 15: Loops and Systolic,Gordon J. Brebner,,fpl2001.txt
+11,2001,paper,Loop Tiling for Reconfigurable Accelerators,Steven Derrien; Sanjay V. Rajopadhye,Session 15: Loops and Systolic,fpl2001.txt
+11,2001,paper,The Systolic Ring: A Dynamically Reconfigurable Architecture for Embedded Systems,Gilles Sassatelli; Lionel Torres; Jérôme Galy; Gaston Cambon; Camille Diou,Session 15: Loops and Systolic,fpl2001.txt
+11,2001,paper,A n-Bit Reconfigurable Scalar Quantiser,Oswaldo Cadenas; Graham M. Megson,Session 15: Loops and Systolic,fpl2001.txt
+11,2001,talk,"Ashby Building, Stranmillis Rd., Belfast, BT9 5AH",N. Ireland,Session 15: Loops and Systolic,fpl2001.txt
+11,2001,session,Session 16: Image Processing,Roger F. Woods,,fpl2001.txt
+11,2001,paper,Real Time Morphological Image Contrast Enhancement in Virtex FPGA,Jerzy Kasperek,Session 16: Image Processing,fpl2001.txt
+11,2001,paper,Demonstrating Real-Time JPEG Image Compression-Decompression Using Standard Component IP Cores on a Programmable Logic Based Platform for DSP and Image Processing,Albert Simpson; Jill K. Hunter; Moira Wylie; Yi Hu; David Mann,Session 16: Image Processing,fpl2001.txt
+11,2001,paper,Design and Implementation of an Accelerated Gabor Filter Bank Using Parallel Hardware,Nikolaus Voß; Bärbel Mertsching,Session 16: Image Processing,fpl2001.txt
+11,2001,session,Plenary session 3,,,fpl2001.txt
+11,2001,keynote,"The Evolution of Programmable Logic: Past, Present, and Future Predictions [Abstract]",Bill Carter,Plenary session 3,fpl2001.txt
+11,2001,session,Session 17: Runtime Reconfiguration 2,Michael J. Wirthlin,,fpl2001.txt
+11,2001,paper,Dynamically Reconfigurable Cores,John MacBeth; Patrick Lysaght,Session 17: Runtime Reconfiguration 2,fpl2001.txt
+11,2001,paper,Reconfigurable Breakpoints for Co-debug,Tim Price; Cameron Patterson,Session 17: Runtime Reconfiguration 2,fpl2001.txt
+11,2001,session,Session 18: Faults,Michel Renovell,,fpl2001.txt
+11,2001,paper,Using Design-Level Scan to Improve FPGA Design Observability and Controllability for Functional Verification,Timothy Wheeler; Paul S. Graham; Brent E. Nelson; Brad L. Hutchings,Session 18: Faults,fpl2001.txt
+11,2001,paper,FPGA-Based Fault Injection Techniques for Fast Evaluation of Fault Tolerance in VLSI Circuits,Pierluigi Civera; Luca Macchiarulo; Maurizio Rebaudengo; Matteo Sonza Reorda; Massimo Violante,Session 18: Faults,fpl2001.txt
+11,2001,session,Session 19: Methodology 2,Stephen Smith,,fpl2001.txt
+11,2001,paper,A Generic Library for Adaptive Computing Environments,Tilman Neumann; Andreas Koch,Session 19: Methodology 2,fpl2001.txt
+11,2001,paper,Generative Development System for FPGA Processors with Active Components,Stephan Rühl; Peter Dillinger; Stefan Hezel; Reinhard Männer,Session 19: Methodology 2,fpl2001.txt
+11,2001,paper,Compilation Increasing the Scheduling Scope for Multi-memory-FPGA-Based Custom Computing Machines,João M. P. Cardoso; Horácio C. Neto,Session 19: Methodology 2,fpl2001.txt
+11,2001,paper,System Level Tools for DSP in FPGAs,James Hwang; Brent Milne; Nabeel Shirazi; Jeffrey D. Stroomer,Session 19: Methodology 2,fpl2001.txt
+11,2001,session,Session 20: Arithmetic,Sakir Sezer,,fpl2001.txt
+11,2001,paper,Parameterized Function Evaluation for FPGAs,Oskar Mencer; Nicolas Boullis; Wayne Luk; Henry Styles,Session 20: Arithmetic,fpl2001.txt
+11,2001,paper,Efficient Constant Coefficient Multiplication Using Advanced FPGA Architectures,Michael J. Wirthlin; Brian McMurtrey,Session 20: Arithmetic,fpl2001.txt
+11,2001,paper,A Digit-Serial Structure for Reconfigurable Multipliers,Chakkapas Visavakul; Peter Y. K. Cheung; Wayne Luk,Session 20: Arithmetic,fpl2001.txt
+11,2001,paper,FPGA Resource Reduction Through Truncated Multiplication,Kent E. Wires; Michael J. Schulte; Don McCarley,Session 20: Arithmetic,fpl2001.txt
+11,2001,session,Poster session 1 (Monday),,,fpl2001.txt
+11,2001,poster,Efficient Mapping of Pre-synthesized IP-Cores onto Dynamically Reconfigurable Array Architectures,Jürgen Becker; Nicolas Liebau; Thilo Pionteck; Manfred Glesner,Poster session 1 (Monday),fpl2001.txt
+11,2001,poster,An FPGA-Based Syntactic Parser for Real-Life Almost Unrestricted Context-Free Grammars,Cristian Ciressan; Eduardo Sanchez; Martin Rajman; Jean-Cédric Chappelier,Poster session 1 (Monday),fpl2001.txt
+11,2001,poster,Hardware-Software Partitioning: A Reconfigurable and Evolutionary Computing Approach,Jim Harkin; T. Martin McGinnity; Liam P. Maguire,Poster session 1 (Monday),fpl2001.txt
+11,2001,poster,An Approach to Real-Time Visualization of PIV Method with FPGA,Tsutomu Maruyama; Yoshiki Yamaguchi; Atsushi Kawase,Poster session 1 (Monday),fpl2001.txt
+11,2001,poster,FPGA-Based Discrete Wavelet Transforms System,Mokhtar Nibouche; Ahmed Bouridane; Fionn Murtagh; Omar Nibouche,Poster session 1 (Monday),fpl2001.txt
+11,2001,poster,X-MatchPRO: A ProASIC-Based 200 Mbytes/s Full-Duplex Lossless Data Compressor,José Luis Núñez; Claudia Feregrino; Simon R. Jones; Stephen Bateman,Poster session 1 (Monday),fpl2001.txt
+11,2001,poster,Arithmetic Operation Oriented Reconfigurable Chip: RHW,Tsukasa Yamauchi; Shogo Nakaya; Takeshi Inuo; Nobuki Kajihara,Poster session 1 (Monday),fpl2001.txt
+11,2001,session,Poster session 2 (Tuesday),,,fpl2001.txt
+11,2001,poster,Initial Analysis of the Proteus Architecture,Michael Winston Dales,Poster session 2 (Tuesday),fpl2001.txt
+11,2001,poster,Building Asynchronous Circuits with JBits,Eric Keller,Poster session 2 (Tuesday),fpl2001.txt
+11,2001,poster,Case Study of Integration of Reconfigurable Logic as a Coprocessor into a SCI-Cluster under RT-Linux,Thomas Lehmann; Andreas Schreckenberg,Poster session 2 (Tuesday),fpl2001.txt
+11,2001,poster,A Reconfigurable Approach to Packet Filtering,Raymond Sinnappan; Scott Hazelhurst,Poster session 2 (Tuesday),fpl2001.txt
+11,2001,poster,FPGA-Based Modelling Unit for High Speed Lossless Arithmetic Coding,Riad Stefo; José Luis Núñez; Claudia Feregrino; Sudipta Mahapatra; Simon R. Jones,Poster session 2 (Tuesday),fpl2001.txt
+11,2001,poster,A Data Re-use Based Compiler Optimization for FPGAs,Ram Subramanian; Santosh Pande,Poster session 2 (Tuesday),fpl2001.txt
+11,2001,poster,Dijkstra's Shortest Path Routing Algorithm in Reconfigurable Hardware,Matti Tommiska; Jorma Skyttä,Poster session 2 (Tuesday),fpl2001.txt
+11,2001,poster,A System on Chip for Power Line Communications According to European Home Systems Specifications,Isidoro Urriza; José I. García-Nicolás; Alfredo Sanz; Antonio Valdovinos,Poster session 2 (Tuesday),fpl2001.txt
+11,2001,poster,"Ashby Building, Stranmillis Rd., Belfast, BT9 5AH",N. Ireland,Poster session 2 (Tuesday),fpl2001.txt
 12,2002,paper,Disruptive Trends by Data-Stream-Based Computing,Reiner W. Hartenstein,,fpl2002.txt
 12,2002,paper,A Cryptanalytic Time-Memory Tradeoff: First FPGA Implementation,Jean-Jacques Quisquater; François-Xavier Standaert; Gaël Rouvroy; Jean-Pierre David; Jean-Didier Legat,,fpl2002.txt
 12,2002,paper,An FPGA Implementation of the Linear Cryptanalysis,François Koeune; Gaël Rouvroy; François-Xavier Standaert; Jean-Jacques Quisquater; Jean-Pierre David; Jean-Didier Legat,,fpl2002.txt
